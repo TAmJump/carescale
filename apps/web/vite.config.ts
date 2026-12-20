@@ -20,7 +20,7 @@ function serviceWorker(): Plugin {
         }
       };
       walk(dist);
-      const precache = files.filter((f) => !/^\/(sw\.js|_headers|_redirects|robots\.txt)$/.test(f));
+      const precache = files.filter((f) => !/^\/(sw\.js|_headers|robots\.txt)$/.test(f));
       const hash = crypto.createHash("sha256");
       for (const f of precache) hash.update(f + fs.readFileSync(path.join(dist, f)).length);
       const version = hash.digest("hex").slice(0, 12);
