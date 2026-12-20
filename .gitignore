@@ -6,3 +6,4 @@ apps/web/public/content/
 .env*
 !.env.example
 content/permissions/
+docs/spec/
