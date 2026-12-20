@@ -1,0 +1,43 @@
+{
+  "id": "T078",
+  "slug": "t078",
+  "category": "emergency",
+  "type": "FLOW",
+  "status": "draft",
+  "title": {
+    "ja": "成人BLS参照"
+  },
+  "summary": {
+    "ja": "最新版公式ガイド、施設手順優先"
+  },
+  "roles": [
+    "care",
+    "nurse",
+    "ems"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "RCP NEWS2／JRC／救急医学関連学会／地域プロトコル",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

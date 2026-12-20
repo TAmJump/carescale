@@ -1,0 +1,41 @@
+{
+  "id": "T054",
+  "slug": "t054",
+  "category": "lab",
+  "type": "CALC",
+  "status": "draft",
+  "title": {
+    "ja": "点滴滴下数計算"
+  },
+  "summary": {
+    "ja": "入力単位・機器条件、投与指示にしない"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "JCCLS／採血関連ガイドライン／PMDA／機器添付文書",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

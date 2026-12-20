@@ -1,0 +1,43 @@
+{
+  "id": "T075",
+  "slug": "t075",
+  "category": "emergency",
+  "type": "VISUAL",
+  "status": "draft",
+  "title": {
+    "ja": "出血所見の参照"
+  },
+  "summary": {
+    "ja": "外観だけで出血量を断定しない"
+  },
+  "roles": [
+    "care",
+    "nurse",
+    "ems"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "RCP NEWS2／JRC／救急医学関連学会／地域プロトコル",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

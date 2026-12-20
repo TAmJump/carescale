@@ -1,0 +1,41 @@
+{
+  "id": "T004",
+  "slug": "t004",
+  "category": "skin",
+  "type": "CHOICE",
+  "status": "draft",
+  "title": {
+    "ja": "OHスケール"
+  },
+  "summary": {
+    "ja": "褥瘡発生リスク"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "日本褥瘡学会／NPIAP／日本皮膚科学会／ISTAP 等",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

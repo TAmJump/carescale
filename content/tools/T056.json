@@ -1,0 +1,41 @@
+{
+  "id": "T056",
+  "slug": "t056",
+  "category": "lab",
+  "type": "TABLE",
+  "status": "draft",
+  "title": {
+    "ja": "針・カテーテル規格"
+  },
+  "summary": {
+    "ja": "製造元資料、適応判断は別"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "JCCLS／採血関連ガイドライン／PMDA／機器添付文書",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

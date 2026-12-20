@@ -1,0 +1,41 @@
+{
+  "id": "T051",
+  "slug": "t051",
+  "category": "lab",
+  "type": "TABLE",
+  "status": "draft",
+  "title": {
+    "ja": "凝固検査参考値"
+  },
+  "summary": {
+    "ja": "検査法と施設差"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "JCCLS／採血関連ガイドライン／PMDA／機器添付文書",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

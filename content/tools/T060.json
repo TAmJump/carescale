@@ -1,0 +1,41 @@
+{
+  "id": "T060",
+  "slug": "t060",
+  "category": "rehab",
+  "type": "VISUAL",
+  "status": "draft",
+  "title": {
+    "ja": "ROM"
+  },
+  "summary": {
+    "ja": "測定部位・肢位の参照"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "日本リハビリテーション医学会／原著／利用条件",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

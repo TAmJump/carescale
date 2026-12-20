@@ -1,0 +1,42 @@
+{
+  "id": "T099",
+  "slug": "t099",
+  "category": "special",
+  "type": "CHOICE",
+  "status": "draft",
+  "title": {
+    "ja": "小児意識評価参照"
+  },
+  "summary": {
+    "ja": "年齢適用・版確認"
+  },
+  "roles": [
+    "nurse",
+    "ems"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "各原著／関連学会／公式ライセンス",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

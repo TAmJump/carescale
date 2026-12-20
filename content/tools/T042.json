@@ -1,0 +1,42 @@
+{
+  "id": "T042",
+  "slug": "t042",
+  "category": "neuro",
+  "type": "CHOICE",
+  "status": "draft",
+  "title": {
+    "ja": "NIHSS"
+  },
+  "summary": {
+    "ja": "訓練・許諾・適用条件が前提"
+  },
+  "roles": [
+    "nurse",
+    "ems"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "GCS公式／日本のJCS資料／脳卒中・神経関連学会",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

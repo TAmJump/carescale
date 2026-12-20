@@ -1,0 +1,43 @@
+{
+  "id": "T026",
+  "slug": "t026",
+  "category": "circulation",
+  "type": "VISUAL",
+  "status": "draft",
+  "title": {
+    "ja": "呼吸パターン"
+  },
+  "summary": {
+    "ja": "外観・用語"
+  },
+  "roles": [
+    "care",
+    "nurse",
+    "ems"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "日本循環器学会／日本呼吸器学会／JRC／原典・施設資料",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

@@ -1,0 +1,89 @@
+# CARE SCALE.
+
+看護・介護・救急の観察・評価・確認基準を参照するツール（運営：株式会社GMS）。
+Web版（PWA）とネイティブアプリ（iOS / Android, Expo）で、判定エンジン・データ形式・コンテンツを共用する。
+
+> カルテ・看護記録・介護記録・診断システムではない。入力・写真・結果は保存も送信もしない。
+> 仕様の原本：`docs/spec/CARE_SCALE_SE_spec_v1.0.html`
+
+## 構成
+
+```
+apps/web/          React + Vite の PWA（S01〜S10、カメラ比較、オフライン）
+apps/mobile/       Expo（expo-router）のネイティブアプリ。core / schema / content を共用
+packages/core/     判定エンジン（DOM非依存）：合計点・判定表・許可済み計算式・検索
+packages/schema/   コンテンツのスキーマ（zod）
+content/tools/     収録候補 T001〜T100（すべて draft。監修・許諾が済むまで公開しない）
+content/demo/      架空のデモデータ（DEMO-001〜008。デモ版ビルドにだけ入る）
+content/references 出典の台帳
+scripts/           公開ゲート（build-content.ts）、モバイル同梱（sync-mobile-content.mjs）
+services/assist/   AI Gateway（初期は常に無効）
+tests/             判定エンジン・公開ゲートのテスト
+docs/catalog.csv   収録候補100件の台帳
+```
+
+## コマンド
+
+```bash
+npm install
+npm run dev          # デモ版で起動（http://localhost:5173）
+npm run build        # デモ版ビルド（ステージング用）
+npm run build:prod   # 本番ビルド（公開承認済みのツールだけ）
+npm test             # 判定エンジン・公開ゲートのテスト
+npm run typecheck
+```
+
+ネイティブアプリ：
+
+```bash
+npm run build                 # 先に Web 側でマニフェストを作る
+cd apps/mobile && npm install
+npm run sync-content          # マニフェストと素材をアプリに同梱
+npx expo start                # 開発
+npx eas-cli@latest build --platform all --profile preview   # テスト配布用ビルド
+```
+
+## 公開ゲート（scripts/build-content.ts）
+
+本番ビルドに入る条件（1つでも欠けると出さない）：
+
+1. `status: "published"`
+2. `rights.status` が `approved` または `not_required`
+3. `clinicalReview.status: "approved"`
+4. 判定系（CHOICE / CALC）は `formula.validated: true` かつゴールデンケースあり
+5. ゴールデンケース全件一致（不一致ならビルド失敗）
+6. 素材がすべて `approvalId` 付き・医療監修済み
+
+`draft` はどのモードでも出力しない（検索・オフライン一覧にも出ない）。デモ版ビルドだけ `status: "demo"` の架空データを含める。
+
+## ツールの追加・公開の手順
+
+1. `content/tools/T0xx.json` に原典どおりの項目・選択肢・点数・判定表を入力（独自の点数・閾値は作らない）
+2. 原典の採点例を `testCases` に入れる（境界値・欠測・適用不可を含める）
+3. 出典を `content/references/references.json` に登録し `referenceIds` で紐づけ
+4. 医療監修者の承認 → `clinicalReview`、利用許諾の確認 → `rights` を更新
+5. `status: "published"` にして PR。`npm test` と `npm run build:prod` が通ること
+
+## 誤りが見つかったとき（失効・ロールバック）
+
+対象ツールの `status` を `retired` にして本番ビルド・デプロイ。新しいマニフェストを配信した時点で表示から外れる。
+オフライン端末は次に通信したときに反映される。マニフェストには有効期限（180日）があり、期限切れの端末は計算機能を止めて案内を出す。
+
+## 機能フラグ
+
+`apps/web/src/lib/flags.ts`：`camera_local=true`、`ai_reference=false`、`ai_vision_eval=false`、`ai_clinical_image=false`。
+AI系はサーバー側（`services/assist`）でも拒否する。
+
+## デプロイ（Cloudflare Pages）
+
+- ビルドコマンド：`npm install && npm run build`（本番は `npm run build:prod`）
+- 出力ディレクトリ：`apps/web/dist`
+- セキュリティヘッダは `apps/web/public/_headers`（CSP・HSTS・Permissions-Policy: camera=(self)）
+- ステージングは `robots.txt` で検索除外済み
+
+## 未実装・今後
+
+- 正式コンテンツ（T001〜T100）の入力 — 医療監修・利用許諾の確認待ち
+- 撮影画像のトリミング（現状は拡大・移動で代替）、ネイティブ版の端末画像選択
+- 英語表示、AI基準ナビ（承認後）
+- 正式な利用規約・プライバシーポリシー

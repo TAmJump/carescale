@@ -1,0 +1,42 @@
+{
+  "id": "T081",
+  "slug": "t081",
+  "category": "nutrition",
+  "type": "TABLE",
+  "status": "draft",
+  "title": {
+    "ja": "食事摂取量観察"
+  },
+  "summary": {
+    "ja": "評価用語・観察項目"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "MNA公式／摂食嚥下関連学会／各スケール権利元",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

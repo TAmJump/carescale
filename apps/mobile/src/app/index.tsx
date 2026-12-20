@@ -1,0 +1,53 @@
+import { useState } from "react";
+import { Pressable, Text, TextInput, View, useWindowDimensions } from "react-native";
+import { Link, router } from "expo-router";
+import { CATEGORY_LABEL } from "@carescale/schema";
+import { useContent } from "../lib/content";
+import { useSettings } from "../lib/store";
+import { C, R } from "../lib/theme";
+import { H, List, RoleFilter, Screen, T } from "../components/ui";
+
+export default function Home() {
+  const { manifest } = useContent();
+  const st = useSettings();
+  const [q, setQ] = useState("");
+  const { width } = useWindowDimensions();
+  const cols = width >= 768 ? 4 : 2;
+  const visible = manifest.tools.filter((t) => !st.role || t.roles.includes(st.role as never));
+  const favs = st.favorites.map((id) => manifest.tools.find((t) => t.id === id)).filter((t) => !!t);
+
+  return (
+    <Screen>
+      <View style={{ flexDirection: "row", alignItems: "center", backgroundColor: C.surface, borderRadius: 14, paddingHorizontal: 14, minHeight: 52, gap: 8 }}>
+        <Text style={{ color: C.muted, fontSize: 18 }}>⌕</Text>
+        <TextInput
+          value={q} onChangeText={setQ} placeholder="褥瘡、便、瞳孔、心電図…" placeholderTextColor={C.muted}
+          returnKeyType="search" onSubmitEditing={() => router.push({ pathname: "/search", params: { q } })}
+          accessibilityLabel="評価ツールを検索" autoCorrect={false} style={{ flex: 1, fontSize: 17, color: C.ink, minHeight: 44 }}
+        />
+      </View>
+      <RoleFilter />
+      <H>評価ツール</H>
+      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 10 }}>
+        {Object.entries(CATEGORY_LABEL).map(([id, c]) => {
+          const n = visible.filter((t) => t.category === id).length;
+          return (
+            <Link key={id} href={`/category/${id}`} asChild>
+              <Pressable style={{ width: `${100 / cols - 3}%`, flexGrow: 1, minHeight: 108, borderWidth: 1, borderColor: C.line, borderRadius: R, alignItems: "center", justifyContent: "center", padding: 10, gap: 2 }}>
+                <Text style={{ fontSize: 28, color: n ? C.red : "#C9CFD6" }}>{c.glyph}</Text>
+                <T b style={{ color: n ? C.ink : C.muted, textAlign: "center" }}>{c.ja}</T>
+                <T small muted>{n ? `${n}件` : "準備中"}</T>
+              </Pressable>
+            </Link>
+          );
+        })}
+      </View>
+      {favs.length > 0 && (<><H>お気に入り</H><List tools={favs} /></>)}
+      {manifest.mode === "demo" && (
+        <View style={{ borderLeftWidth: 3, borderLeftColor: C.red, paddingLeft: 12 }}>
+          <T small muted>デモ版：表示しているツールはすべて架空のデータです。医学的な評価基準は、医療監修と利用許諾の確認が済んだものから順に収録します。</T>
+        </View>
+      )}
+    </Screen>
+  );
+}

@@ -1,0 +1,57 @@
+// 公開マニフェストの生成（公開ゲート）
+//   production: status=published かつ 権利承認 かつ 医療監修承認 かつ（計算系は）validated=true かつ ゴールデンケース全件一致
+//   demo:       上記に加え、status=demo の架空データを含める（ステージング・動作確認用）
+// draft は どちらのモードでも出力しない（検索・オフライン一覧にも出ない）。
+import fs from "node:fs";
+import path from "node:path";
+import crypto from "node:crypto";
+import { Tool, Reference } from "../packages/schema/src/index.ts";
+import { runTestCases } from "../packages/core/src/index.ts";
+
+const mode = process.env.CONTENT_MODE === "production" ? "production" : "demo";
+const root = path.resolve(import.meta.dirname, "..");
+const readDir = (d: string) =>
+  fs.existsSync(d) ? fs.readdirSync(d).filter((f) => f.endsWith(".json")).map((f) => ({ f: path.join(d, f), raw: JSON.parse(fs.readFileSync(path.join(d, f), "utf8")) })) : [];
+
+const errors: string[] = [];
+const included: Tool[] = [];
+const excluded: string[] = [];
+const files = [...readDir(path.join(root, "content/tools")), ...(mode === "demo" ? readDir(path.join(root, "content/demo")) : [])];
+const ids = new Set<string>();
+
+for (const { f, raw } of files) {
+  const p = Tool.safeParse(raw);
+  if (!p.success) { errors.push(`${path.basename(f)}: ${p.error.issues.map((i) => i.path.join(".") + " " + i.message).join("; ")}`); continue; }
+  const t = p.data;
+  if (ids.has(t.id)) errors.push(`duplicate id ${t.id}`);
+  ids.add(t.id);
+  const scored = t.type === "CHOICE" || t.type === "CALC";
+  const publishable =
+    t.status === "published" && t.rights.status !== "pending" && t.rights.status !== "denied" &&
+    t.clinicalReview.status === "approved" && (!scored || t.formula.validated) &&
+    t.assets.every((a) => a.approvalId && a.clinicalReviewed);
+  const ok = publishable || (mode === "demo" && t.status === "demo");
+  if (!ok) { excluded.push(`${t.id}(${t.status})`); continue; }
+  if (scored && t.testCases.length === 0) errors.push(`${t.id}: 判定系ツールにゴールデンケースがありません`);
+  const fails = runTestCases(t);
+  errors.push(...fails);
+  for (const a of t.assets) if (a.publicPath && !fs.existsSync(path.join(root, "apps/web/public", a.publicPath))) errors.push(`${t.id}: asset missing ${a.publicPath}`);
+  included.push(t);
+}
+
+const references = Reference.array().parse(JSON.parse(fs.readFileSync(path.join(root, "content/references/references.json"), "utf8")));
+if (errors.length) { console.error("✗ content gate failed:\n  " + errors.join("\n  ")); process.exit(1); }
+
+included.sort((a, b) => a.id.localeCompare(b.id));
+const body = JSON.stringify({ tools: included, references });
+const hash = crypto.createHash("sha256").update(body).digest("hex").slice(0, 12);
+const now = new Date();
+const manifest = {
+  mode, contentVersion: `${now.toISOString().slice(0, 10)}-${hash}`, builtAt: now.toISOString(),
+  expiresAt: new Date(now.getTime() + 1000 * 60 * 60 * 24 * 180).toISOString(), // オフライン利用の期限（180日）
+  hash, tools: included, references,
+};
+const out = path.join(root, "apps/web/public/content");
+fs.mkdirSync(out, { recursive: true });
+fs.writeFileSync(path.join(out, "manifest.json"), JSON.stringify(manifest));
+console.log(`✓ content (${mode}): ${included.length} tools published, ${excluded.length} withheld (draft/未承認)`);

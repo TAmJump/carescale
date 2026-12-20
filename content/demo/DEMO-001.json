@@ -1,0 +1,257 @@
+{
+  "contentVersion": "0.1-demo",
+  "assets": [],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "status": "demo",
+  "testCases": [
+    {
+      "name": "all zero",
+      "values": {
+        "a": "a0",
+        "b": "b0",
+        "c": "c0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0,
+        "label": "区分Ⅰ（架空）"
+      }
+    },
+    {
+      "name": "boundary 2",
+      "values": {
+        "a": "a1",
+        "b": "b1",
+        "c": "c0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 2,
+        "label": "区分Ⅱ（架空）"
+      }
+    },
+    {
+      "name": "max",
+      "values": {
+        "a": "a2",
+        "b": "b3",
+        "c": "c1"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 6,
+        "label": "区分Ⅲ（架空）"
+      }
+    },
+    {
+      "name": "missing",
+      "values": {
+        "a": "a1"
+      },
+      "expect": {
+        "status": "incomplete"
+      }
+    },
+    {
+      "name": "unknown not zero",
+      "values": {
+        "a": "a1",
+        "b": "__unknown",
+        "c": "c0"
+      },
+      "expect": {
+        "status": "not_assessable"
+      }
+    },
+    {
+      "name": "na",
+      "values": {
+        "a": "a1",
+        "b": "b1",
+        "c": "__na"
+      },
+      "expect": {
+        "status": "not_assessable"
+      }
+    },
+    {
+      "name": "bad value",
+      "values": {
+        "a": "zz",
+        "b": "b1",
+        "c": "c0"
+      },
+      "expect": {
+        "status": "invalid"
+      }
+    }
+  ],
+  "cautions": [],
+  "id": "DEMO-001",
+  "slug": "demo-choice",
+  "category": "skin",
+  "type": "CHOICE",
+  "title": {
+    "ja": "デモ｜選択式スケール（合計点）"
+  },
+  "summary": {
+    "ja": "CHOICE型の動作確認用。3項目を選び合計点を出す架空スケール"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [
+    "褥瘡",
+    "じょくそう",
+    "皮膚",
+    "デモ",
+    "choice"
+  ],
+  "target": {
+    "ja": "動作確認用（架空）"
+  },
+  "exclusions": {
+    "ja": "実際の患者評価"
+  },
+  "observationPoints": [
+    {
+      "ja": "各項目を観察し、該当する段階を1つ選ぶ"
+    },
+    {
+      "ja": "観察できない項目は「測定不能」を選ぶ"
+    }
+  ],
+  "fields": [
+    {
+      "id": "a",
+      "label": {
+        "ja": "項目A（架空）"
+      },
+      "type": "enum",
+      "choices": [
+        {
+          "value": "a0",
+          "label": {
+            "ja": "段階0"
+          },
+          "score": 0
+        },
+        {
+          "value": "a1",
+          "label": {
+            "ja": "段階1"
+          },
+          "score": 1
+        },
+        {
+          "value": "a2",
+          "label": {
+            "ja": "段階2"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "label": {
+        "ja": "項目B（架空）"
+      },
+      "type": "enum",
+      "choices": [
+        {
+          "value": "b0",
+          "label": {
+            "ja": "段階0"
+          },
+          "score": 0
+        },
+        {
+          "value": "b1",
+          "label": {
+            "ja": "段階1"
+          },
+          "score": 1
+        },
+        {
+          "value": "b3",
+          "label": {
+            "ja": "段階3"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "label": {
+        "ja": "項目C（架空）"
+      },
+      "type": "enum",
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "c0",
+          "label": {
+            "ja": "なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "c1",
+          "label": {
+            "ja": "あり"
+          },
+          "score": 1
+        }
+      ]
+    }
+  ],
+  "formula": {
+    "kind": "sum",
+    "validated": true,
+    "bands": [
+      {
+        "min": 0,
+        "max": 1,
+        "label": {
+          "ja": "区分Ⅰ（架空）"
+        },
+        "level": "info"
+      },
+      {
+        "min": 2,
+        "max": 4,
+        "label": {
+          "ja": "区分Ⅱ（架空）"
+        },
+        "level": "caution"
+      },
+      {
+        "min": 5,
+        "label": {
+          "ja": "区分Ⅲ（架空）"
+        },
+        "note": {
+          "ja": "実在の基準では、ここに施設手順・専門職確認の案内が入ります"
+        },
+        "level": "alert"
+      }
+    ]
+  }
+}

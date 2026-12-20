@@ -1,0 +1,114 @@
+[
+  {
+    "id": "REF-JSPU",
+    "title": "日本褥瘡学会 改定DESIGN-R®2020",
+    "url": "https://jspu.org/medical/design-r/",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "評価基準・原典確認。商用電子化条件は別途照会。"
+  },
+  {
+    "id": "REF-JSPU-DOC",
+    "title": "改定DESIGN-R®2020 コンセンサス・ドキュメント",
+    "url": "https://jspu.org/medical/books/docs/design-r2020_doc.pdf",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "採点・利用条件確認。掲載素材の権利照会。"
+  },
+  {
+    "id": "REF-NPIAP",
+    "title": "NPIAP Licensing Content",
+    "url": "https://npiap.com/page/licensing-content",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "画像等の利用許諾手続。"
+  },
+  {
+    "id": "REF-RCP",
+    "title": "Royal College of Physicians NEWS2",
+    "url": "https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "原版・対象・採点・転載条件。"
+  },
+  {
+    "id": "REF-MHLW",
+    "title": "厚生労働省 医療機器プログラムについて",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000179749_00004.html",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "医療機器該当性、相談窓口。"
+  },
+  {
+    "id": "REF-PMDA",
+    "title": "PMDA プログラム医療機器総合相談",
+    "url": "https://www.pmda.go.jp/review-services/f2f-pre/strategies/0011.html",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "機能の該当性等の確認。"
+  },
+  {
+    "id": "REF-PPC",
+    "title": "個人情報保護委員会 医療・介護の要配慮個人情報",
+    "url": "https://www.ppc.go.jp/all_faq_index/faq3-q2-4/",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "患者の身体・病状等の健康情報。"
+  },
+  {
+    "id": "REF-PHOTO",
+    "title": "個人情報保護委員会 写真に関するFAQ",
+    "url": "https://www.ppc.go.jp/all_faq_index/faq3-qb4-15/",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "識別可能な画像は個人情報。"
+  },
+  {
+    "id": "REF-MDN-CAM",
+    "title": "MDN getUserMedia",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "HTTPS・カメラ許可・利用条件。"
+  },
+  {
+    "id": "REF-MDN-SW",
+    "title": "MDN Service Workers",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "オフラインキャッシュ設計。"
+  },
+  {
+    "id": "REF-APPLE",
+    "title": "Apple App Review Guidelines",
+    "url": "https://developer.apple.com/jp/app-store/review/guidelines/",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "医療用途・アプリの最低機能要件等。"
+  },
+  {
+    "id": "REF-EXPO",
+    "title": "Expo Build",
+    "url": "https://docs.expo.dev/build/introduction/",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "将来のネイティブアプリ化。"
+  },
+  {
+    "id": "REF-MARKET",
+    "title": "アンファミエ ナース必携情報シール",
+    "url": "https://www.infirmiere.co.jp/shop/g/gG9214314/",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "市場の参考。製品・図版の複製は行わない。"
+  },
+  {
+    "id": "REF-COMP",
+    "title": "ナースポケット",
+    "url": "https://yao-net.com/nurse/",
+    "accessedAt": "2026-12-20",
+    "permissionStatus": "pending",
+    "notes": "競合参考。画面や資産を複製しない。"
+  }
+]

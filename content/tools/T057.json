@@ -1,0 +1,43 @@
+{
+  "id": "T057",
+  "slug": "t057",
+  "category": "lab",
+  "type": "FLOW",
+  "status": "draft",
+  "title": {
+    "ja": "手指衛生"
+  },
+  "summary": {
+    "ja": "感染対策の観察・参照"
+  },
+  "roles": [
+    "care",
+    "nurse",
+    "ems"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "JCCLS／採血関連ガイドライン／PMDA／機器添付文書",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

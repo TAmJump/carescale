@@ -1,0 +1,43 @@
+{
+  "id": "T032",
+  "slug": "t032",
+  "category": "circulation",
+  "type": "FLOW",
+  "status": "draft",
+  "title": {
+    "ja": "末梢循環の観察"
+  },
+  "summary": {
+    "ja": "皮膚・毛細血管等の観察"
+  },
+  "roles": [
+    "care",
+    "nurse",
+    "ems"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "日本循環器学会／日本呼吸器学会／JRC／原典・施設資料",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

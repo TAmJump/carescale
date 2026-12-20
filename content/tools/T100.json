@@ -1,0 +1,42 @@
+{
+  "id": "T100",
+  "slug": "t100",
+  "category": "special",
+  "type": "VISUAL",
+  "status": "draft",
+  "title": {
+    "ja": "高齢者口腔観察"
+  },
+  "summary": {
+    "ja": "口腔状態の参照"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "各原著／関連学会／公式ライセンス",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

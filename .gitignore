@@ -1,0 +1,8 @@
+node_modules/
+dist/
+apps/web/public/content/
+.DS_Store
+*.log
+.env*
+!.env.example
+content/permissions/

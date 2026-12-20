@@ -1,0 +1,41 @@
+{
+  "id": "T091",
+  "slug": "t091",
+  "category": "special",
+  "type": "CHOICE",
+  "status": "draft",
+  "title": {
+    "ja": "RASS"
+  },
+  "summary": {
+    "ja": "鎮静・興奮評価"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "各原著／関連学会／公式ライセンス",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

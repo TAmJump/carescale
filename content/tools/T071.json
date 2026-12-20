@@ -1,0 +1,42 @@
+{
+  "id": "T071",
+  "slug": "t071",
+  "category": "emergency",
+  "type": "CALC",
+  "status": "draft",
+  "title": {
+    "ja": "ショックインデックス"
+  },
+  "summary": {
+    "ja": "参考指数・適用限界"
+  },
+  "roles": [
+    "nurse",
+    "ems"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "RCP NEWS2／JRC／救急医学関連学会／地域プロトコル",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

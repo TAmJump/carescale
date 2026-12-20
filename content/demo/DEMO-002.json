@@ -1,0 +1,192 @@
+{
+  "contentVersion": "0.1-demo",
+  "assets": [
+    {
+      "id": "demo-shape-a",
+      "kind": "diagram",
+      "publicPath": "/demo/shape-a.svg",
+      "alt": {
+        "ja": "形状A 粒状の模式図（架空）"
+      },
+      "caption": {
+        "ja": "形状A：粒状（模式図・架空）"
+      },
+      "isPhoto": false,
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "demo-shape-b",
+      "kind": "diagram",
+      "publicPath": "/demo/shape-b.svg",
+      "alt": {
+        "ja": "形状B 棒状の模式図（架空）"
+      },
+      "caption": {
+        "ja": "形状B：棒状（模式図・架空）"
+      },
+      "isPhoto": false,
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "demo-shape-c",
+      "kind": "diagram",
+      "publicPath": "/demo/shape-c.svg",
+      "alt": {
+        "ja": "形状C 不定形の模式図（架空）"
+      },
+      "caption": {
+        "ja": "形状C：不定形（模式図・架空）"
+      },
+      "isPhoto": false,
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    }
+  ],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "status": "demo",
+  "testCases": [
+    {
+      "name": "A",
+      "values": {
+        "shape": "A"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "分類A（架空）"
+      }
+    },
+    {
+      "name": "none",
+      "values": {},
+      "expect": {
+        "status": "incomplete"
+      }
+    }
+  ],
+  "cautions": [],
+  "id": "DEMO-002",
+  "slug": "demo-visual",
+  "category": "excretion",
+  "type": "VISUAL",
+  "title": {
+    "ja": "デモ｜画像比較（形状の分類図）"
+  },
+  "summary": {
+    "ja": "VISUAL型とカメラ比較の動作確認用。架空の形状分類図と撮影画像を並べる"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [
+    "便",
+    "べん",
+    "排泄",
+    "画像比較",
+    "カメラ",
+    "visual"
+  ],
+  "observationPoints": [
+    {
+      "ja": "全体の形・まとまり具合"
+    },
+    {
+      "ja": "表面のなめらかさ"
+    },
+    {
+      "ja": "分類図のどれに近いかを人が選ぶ"
+    }
+  ],
+  "limits": [
+    {
+      "ja": "写真だけで原因や疾患は判断できない"
+    },
+    {
+      "ja": "照明・端末で色は変わる"
+    }
+  ],
+  "fields": [
+    {
+      "id": "shape",
+      "label": {
+        "ja": "最も近い分類（架空）"
+      },
+      "type": "enum",
+      "choices": [
+        {
+          "value": "A",
+          "label": {
+            "ja": "形状A：粒状"
+          }
+        },
+        {
+          "value": "B",
+          "label": {
+            "ja": "形状B：棒状"
+          }
+        },
+        {
+          "value": "C",
+          "label": {
+            "ja": "形状C：不定形"
+          }
+        }
+      ]
+    }
+  ],
+  "formula": {
+    "kind": "decision-table",
+    "validated": true,
+    "rules": [
+      {
+        "when": {
+          "shape": "A"
+        },
+        "result": {
+          "label": {
+            "ja": "分類A（架空）"
+          },
+          "level": "info"
+        }
+      },
+      {
+        "when": {
+          "shape": "B"
+        },
+        "result": {
+          "label": {
+            "ja": "分類B（架空）"
+          },
+          "level": "info"
+        }
+      },
+      {
+        "when": {
+          "shape": "C"
+        },
+        "result": {
+          "label": {
+            "ja": "分類C（架空）"
+          },
+          "level": "caution"
+        }
+      }
+    ]
+  }
+}

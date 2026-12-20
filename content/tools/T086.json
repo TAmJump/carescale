@@ -1,0 +1,42 @@
+{
+  "id": "T086",
+  "slug": "t086",
+  "category": "nutrition",
+  "type": "VISUAL",
+  "status": "draft",
+  "title": {
+    "ja": "フェイススケール"
+  },
+  "summary": {
+    "ja": "許諾画像・自己申告条件"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "MNA公式／摂食嚥下関連学会／各スケール権利元",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "T052",
+  "slug": "t052",
+  "category": "lab",
+  "type": "VISUAL",
+  "status": "draft",
+  "title": {
+    "ja": "採血管種類"
+  },
+  "summary": {
+    "ja": "メーカー・施設差"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "JCCLS／採血関連ガイドライン／PMDA／機器添付文書",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

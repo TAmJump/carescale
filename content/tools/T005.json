@@ -1,0 +1,42 @@
+{
+  "id": "T005",
+  "slug": "t005",
+  "category": "skin",
+  "type": "VISUAL",
+  "status": "draft",
+  "title": {
+    "ja": "スキンテア分類"
+  },
+  "summary": {
+    "ja": "皮膚裂傷の参照"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "日本褥瘡学会／NPIAP／日本皮膚科学会／ISTAP 等",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

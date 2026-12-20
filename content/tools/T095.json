@@ -1,0 +1,42 @@
+{
+  "id": "T095",
+  "slug": "t095",
+  "category": "special",
+  "type": "FLOW",
+  "status": "draft",
+  "title": {
+    "ja": "せん妄観察項目"
+  },
+  "summary": {
+    "ja": "注意・意識変化等"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "各原著／関連学会／公式ライセンス",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

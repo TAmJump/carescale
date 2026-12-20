@@ -1,0 +1,42 @@
+{
+  "id": "T076",
+  "slug": "t076",
+  "category": "emergency",
+  "type": "VISUAL",
+  "status": "draft",
+  "title": {
+    "ja": "熱傷面積評価"
+  },
+  "summary": {
+    "ja": "人が参照、画像だけで推定しない"
+  },
+  "roles": [
+    "nurse",
+    "ems"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "RCP NEWS2／JRC／救急医学関連学会／地域プロトコル",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

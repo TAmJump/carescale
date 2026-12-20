@@ -1,0 +1,42 @@
+{
+  "id": "T030",
+  "slug": "t030",
+  "category": "circulation",
+  "type": "VISUAL",
+  "status": "draft",
+  "title": {
+    "ja": "心電図12誘導装着位置"
+  },
+  "summary": {
+    "ja": "誘導配置の参照"
+  },
+  "roles": [
+    "nurse",
+    "ems"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "日本循環器学会／日本呼吸器学会／JRC／原典・施設資料",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

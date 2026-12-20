@@ -1,0 +1,42 @@
+{
+  "id": "T063",
+  "slug": "t063",
+  "category": "rehab",
+  "type": "CHOICE",
+  "status": "draft",
+  "title": {
+    "ja": "転倒リスク評価"
+  },
+  "summary": {
+    "ja": "承認スケール・対象限定"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "日本リハビリテーション医学会／原著／利用条件",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

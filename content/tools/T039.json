@@ -1,0 +1,42 @@
+{
+  "id": "T039",
+  "slug": "t039",
+  "category": "neuro",
+  "type": "VISUAL",
+  "status": "draft",
+  "title": {
+    "ja": "瞳孔径・対光反射"
+  },
+  "summary": {
+    "ja": "模式図・観察法"
+  },
+  "roles": [
+    "nurse",
+    "ems"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "GCS公式／日本のJCS資料／脳卒中・神経関連学会",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

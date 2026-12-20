@@ -1,0 +1,41 @@
+{
+  "id": "T064",
+  "slug": "t064",
+  "category": "rehab",
+  "type": "CALC",
+  "status": "draft",
+  "title": {
+    "ja": "Timed Up and Go"
+  },
+  "summary": {
+    "ja": "条件と測定値、適用条件"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "日本リハビリテーション医学会／原著／利用条件",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

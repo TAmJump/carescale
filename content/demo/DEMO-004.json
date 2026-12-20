@@ -1,0 +1,129 @@
+{
+  "contentVersion": "0.1-demo",
+  "assets": [],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "status": "demo",
+  "testCases": [
+    {
+      "name": "500mL 20 120min",
+      "values": {
+        "vol": 500,
+        "dpm": 20,
+        "min": 120
+      },
+      "expect": {
+        "status": "ok",
+        "score": 83.3
+      }
+    },
+    {
+      "name": "range",
+      "values": {
+        "vol": 0,
+        "dpm": 20,
+        "min": 60
+      },
+      "expect": {
+        "status": "invalid"
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "架空のデモです。投与量・速度の指示ではありません。医師の指示と施設手順に従ってください。"
+    }
+  ],
+  "id": "DEMO-004",
+  "slug": "demo-calc",
+  "category": "lab",
+  "type": "CALC",
+  "title": {
+    "ja": "デモ｜計算（滴下数の単位換算）"
+  },
+  "summary": {
+    "ja": "CALC型の動作確認用。輸液量・時間・1mLあたり滴数から1分あたり滴数を算出"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [
+    "点滴",
+    "滴下",
+    "てきか",
+    "計算",
+    "calc"
+  ],
+  "fields": [
+    {
+      "id": "vol",
+      "label": {
+        "ja": "輸液量"
+      },
+      "type": "number",
+      "unit": "mL",
+      "min": 1,
+      "max": 5000,
+      "unknownAllowed": false
+    },
+    {
+      "id": "dpm",
+      "label": {
+        "ja": "1mLあたり滴数（輸液セット）"
+      },
+      "type": "enum",
+      "unknownAllowed": false,
+      "choices": [
+        {
+          "value": 20,
+          "label": {
+            "ja": "20滴/mL"
+          }
+        },
+        {
+          "value": 60,
+          "label": {
+            "ja": "60滴/mL"
+          }
+        }
+      ]
+    },
+    {
+      "id": "min",
+      "label": {
+        "ja": "時間"
+      },
+      "type": "number",
+      "unit": "分",
+      "min": 1,
+      "max": 2880,
+      "unknownAllowed": false
+    }
+  ],
+  "formula": {
+    "kind": "named",
+    "name": "dripRate",
+    "args": {
+      "volumeMl": "vol",
+      "dropsPerMl": "dpm",
+      "minutes": "min"
+    },
+    "decimals": 1,
+    "unit": "滴/分",
+    "validated": true,
+    "bands": []
+  }
+}

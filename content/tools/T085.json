@@ -1,0 +1,41 @@
+{
+  "id": "T085",
+  "slug": "t085",
+  "category": "nutrition",
+  "type": "CHOICE",
+  "status": "draft",
+  "title": {
+    "ja": "VAS疼痛"
+  },
+  "summary": {
+    "ja": "表示寸法と評価法の確認"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "MNA公式／摂食嚥下関連学会／各スケール権利元",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

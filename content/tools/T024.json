@@ -1,0 +1,42 @@
+{
+  "id": "T024",
+  "slug": "t024",
+  "category": "circulation",
+  "type": "TABLE",
+  "status": "draft",
+  "title": {
+    "ja": "小児バイタル早見"
+  },
+  "summary": {
+    "ja": "年齢別・測定条件"
+  },
+  "roles": [
+    "nurse",
+    "ems"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "日本循環器学会／日本呼吸器学会／JRC／原典・施設資料",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

@@ -1,0 +1,24 @@
+{
+  "name": "carescale",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "CARE SCALE — 看護・介護・救急の観察・評価基準を参照するツール（株式会社GMS）",
+  "workspaces": [
+    "packages/*",
+    "apps/web"
+  ],
+  "scripts": {
+    "content": "node --experimental-strip-types scripts/build-content.ts",
+    "content:prod": "CONTENT_MODE=production node --experimental-strip-types scripts/build-content.ts",
+    "dev": "npm run content && npm -w apps/web run dev",
+    "build": "npm run content && npm -w apps/web run build",
+    "build:prod": "npm run content:prod && npm -w apps/web run build",
+    "test": "vitest run",
+    "typecheck": "tsc -p packages/core && tsc -p packages/schema && npm -w apps/web run typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vitest": "^4.0.0"
+  }
+}

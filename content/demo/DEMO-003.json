@@ -1,0 +1,158 @@
+{
+  "contentVersion": "0.1-demo",
+  "assets": [],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "status": "demo",
+  "testCases": [
+    {
+      "name": "1",
+      "values": {
+        "call": "yes",
+        "eye": true
+      },
+      "expect": {
+        "status": "ok",
+        "label": "区分1（架空）"
+      }
+    },
+    {
+      "name": "3",
+      "values": {
+        "call": "no",
+        "eye": false
+      },
+      "expect": {
+        "status": "ok",
+        "label": "区分3（架空）"
+      }
+    },
+    {
+      "name": "unknown",
+      "values": {
+        "call": "__unknown",
+        "eye": true
+      },
+      "expect": {
+        "status": "not_assessable"
+      }
+    }
+  ],
+  "cautions": [],
+  "id": "DEMO-003",
+  "slug": "demo-decision",
+  "category": "neuro",
+  "type": "CHOICE",
+  "title": {
+    "ja": "デモ｜判定表（反応レベル）"
+  },
+  "summary": {
+    "ja": "判定表（decision-table）の動作確認用。2項目の組み合わせで区分を出す架空ツール"
+  },
+  "roles": [
+    "care",
+    "nurse",
+    "ems"
+  ],
+  "aliases": [
+    "意識",
+    "いしき",
+    "反応",
+    "デモ"
+  ],
+  "observationPoints": [
+    {
+      "ja": "呼びかけへの反応"
+    },
+    {
+      "ja": "開眼の有無"
+    }
+  ],
+  "fields": [
+    {
+      "id": "call",
+      "label": {
+        "ja": "呼びかけへの反応（架空）"
+      },
+      "type": "enum",
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "反応あり"
+          }
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "反応なし"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eye",
+      "label": {
+        "ja": "開眼（架空）"
+      },
+      "type": "boolean"
+    }
+  ],
+  "formula": {
+    "kind": "decision-table",
+    "validated": true,
+    "rules": [
+      {
+        "when": {
+          "call": "yes",
+          "eye": true
+        },
+        "result": {
+          "label": {
+            "ja": "区分1（架空）"
+          },
+          "level": "info"
+        }
+      },
+      {
+        "when": {
+          "call": "yes",
+          "eye": false
+        },
+        "result": {
+          "label": {
+            "ja": "区分2（架空）"
+          },
+          "level": "caution"
+        }
+      },
+      {
+        "when": {
+          "call": "no"
+        },
+        "result": {
+          "label": {
+            "ja": "区分3（架空）"
+          },
+          "note": {
+            "ja": "実在の基準では、ここで所属施設の緊急手順へ誘導します"
+          },
+          "level": "alert"
+        }
+      }
+    ]
+  }
+}

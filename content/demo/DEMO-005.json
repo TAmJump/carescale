@@ -1,0 +1,79 @@
+{
+  "contentVersion": "0.1-demo",
+  "assets": [],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "status": "demo",
+  "testCases": [],
+  "cautions": [],
+  "id": "DEMO-005",
+  "slug": "demo-table",
+  "category": "circulation",
+  "type": "TABLE",
+  "title": {
+    "ja": "デモ｜早見表"
+  },
+  "summary": {
+    "ja": "TABLE型の動作確認用。架空の値で構成した早見表"
+  },
+  "roles": [
+    "care",
+    "nurse",
+    "ems"
+  ],
+  "aliases": [
+    "バイタル",
+    "早見",
+    "表",
+    "table"
+  ],
+  "table": {
+    "columns": [
+      {
+        "ja": "区分"
+      },
+      {
+        "ja": "項目X（架空）"
+      },
+      {
+        "ja": "項目Y（架空）"
+      }
+    ],
+    "rows": [
+      [
+        "グループ1",
+        "10〜20",
+        "α"
+      ],
+      [
+        "グループ2",
+        "15〜25",
+        "β"
+      ],
+      [
+        "グループ3",
+        "20〜30",
+        "γ"
+      ]
+    ],
+    "population": {
+      "ja": "架空の母集団"
+    },
+    "note": {
+      "ja": "実在の表では、測定条件・単位・出典・施設差を明記します"
+    }
+  }
+}

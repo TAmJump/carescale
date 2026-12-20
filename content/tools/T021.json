@@ -1,0 +1,41 @@
+{
+  "id": "T021",
+  "slug": "t021",
+  "category": "excretion",
+  "type": "AUDIO",
+  "status": "draft",
+  "title": {
+    "ja": "腸蠕動音"
+  },
+  "summary": {
+    "ja": "参照音・聴取時の注意"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "Bristol原著／消化器・泌尿器関連学会／施設資料",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "T013",
+  "slug": "t013",
+  "category": "excretion",
+  "type": "VISUAL",
+  "status": "draft",
+  "title": {
+    "ja": "ブリストル便形状スケール"
+  },
+  "summary": {
+    "ja": "便形状の分類参照"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "Bristol原著／消化器・泌尿器関連学会／施設資料",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

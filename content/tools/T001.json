@@ -1,0 +1,41 @@
+{
+  "id": "T001",
+  "slug": "t001",
+  "category": "skin",
+  "type": "CHOICE",
+  "status": "draft",
+  "title": {
+    "ja": "DESIGN-R 2020"
+  },
+  "summary": {
+    "ja": "深さ・滲出液・大きさ等の標準評価"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "日本褥瘡学会／NPIAP／日本皮膚科学会／ISTAP 等",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "T068",
+  "slug": "t068",
+  "category": "rehab",
+  "type": "VISUAL",
+  "status": "draft",
+  "title": {
+    "ja": "体位・肢位名称"
+  },
+  "summary": {
+    "ja": "模式図"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "日本リハビリテーション医学会／原著／利用条件",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

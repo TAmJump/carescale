@@ -1,0 +1,183 @@
+{
+  "contentVersion": "0.1-demo",
+  "assets": [],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "status": "demo",
+  "testCases": [
+    {
+      "name": "3",
+      "values": {
+        "v": 3
+      },
+      "expect": {
+        "status": "ok",
+        "score": 3,
+        "label": "帯1（架空）"
+      }
+    },
+    {
+      "name": "7",
+      "values": {
+        "v": 7
+      },
+      "expect": {
+        "status": "ok",
+        "score": 7,
+        "label": "帯3（架空）"
+      }
+    }
+  ],
+  "cautions": [],
+  "id": "DEMO-008",
+  "slug": "demo-scale",
+  "category": "nutrition",
+  "type": "CHOICE",
+  "title": {
+    "ja": "デモ｜段階選択（0〜10）"
+  },
+  "summary": {
+    "ja": "自己申告型スケールの表示確認用。0〜10から1つ選ぶ架空ツール"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [
+    "疼痛",
+    "とうつう",
+    "痛み",
+    "いたみ",
+    "スケール"
+  ],
+  "fields": [
+    {
+      "id": "v",
+      "label": {
+        "ja": "本人の申告（架空）"
+      },
+      "type": "enum",
+      "choices": [
+        {
+          "value": 0,
+          "label": {
+            "ja": "0"
+          },
+          "score": 0
+        },
+        {
+          "value": 1,
+          "label": {
+            "ja": "1"
+          },
+          "score": 1
+        },
+        {
+          "value": 2,
+          "label": {
+            "ja": "2"
+          },
+          "score": 2
+        },
+        {
+          "value": 3,
+          "label": {
+            "ja": "3"
+          },
+          "score": 3
+        },
+        {
+          "value": 4,
+          "label": {
+            "ja": "4"
+          },
+          "score": 4
+        },
+        {
+          "value": 5,
+          "label": {
+            "ja": "5"
+          },
+          "score": 5
+        },
+        {
+          "value": 6,
+          "label": {
+            "ja": "6"
+          },
+          "score": 6
+        },
+        {
+          "value": 7,
+          "label": {
+            "ja": "7"
+          },
+          "score": 7
+        },
+        {
+          "value": 8,
+          "label": {
+            "ja": "8"
+          },
+          "score": 8
+        },
+        {
+          "value": 9,
+          "label": {
+            "ja": "9"
+          },
+          "score": 9
+        },
+        {
+          "value": 10,
+          "label": {
+            "ja": "10"
+          },
+          "score": 10
+        }
+      ]
+    }
+  ],
+  "formula": {
+    "kind": "sum",
+    "validated": true,
+    "bands": [
+      {
+        "min": 0,
+        "max": 3,
+        "label": {
+          "ja": "帯1（架空）"
+        }
+      },
+      {
+        "min": 4,
+        "max": 6,
+        "label": {
+          "ja": "帯2（架空）"
+        },
+        "level": "caution"
+      },
+      {
+        "min": 7,
+        "max": 10,
+        "label": {
+          "ja": "帯3（架空）"
+        },
+        "level": "alert"
+      }
+    ]
+  }
+}

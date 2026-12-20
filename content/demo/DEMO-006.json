@@ -1,0 +1,128 @@
+{
+  "contentVersion": "0.1-demo",
+  "assets": [],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "status": "demo",
+  "testCases": [],
+  "cautions": [
+    {
+      "ja": "緊急時はアプリを優先せず、所属施設の手順と救急要請を優先してください。"
+    }
+  ],
+  "id": "DEMO-006",
+  "slug": "demo-flow",
+  "category": "emergency",
+  "type": "FLOW",
+  "title": {
+    "ja": "デモ｜観察フロー"
+  },
+  "summary": {
+    "ja": "FLOW型の動作確認用。質問に答えて次の観察点へ進む架空フロー"
+  },
+  "roles": [
+    "care",
+    "nurse",
+    "ems"
+  ],
+  "aliases": [
+    "急変",
+    "きゅうへん",
+    "フロー",
+    "flow"
+  ],
+  "flow": {
+    "start": "q1",
+    "nodes": [
+      {
+        "id": "q1",
+        "text": {
+          "ja": "確認1（架空）：観察項目Pに変化がありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "q2"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "end_ok"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": {
+          "ja": "確認2（架空）：観察項目Qも該当しますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "end_alert"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "end_caution"
+          }
+        ]
+      },
+      {
+        "id": "end_ok",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "観察を続け、施設の記録手順に従ってください（架空）"
+          }
+        }
+      },
+      {
+        "id": "end_caution",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "看護職へ報告し確認を受けてください（架空）"
+          }
+        }
+      },
+      {
+        "id": "end_alert",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "所属施設の緊急手順に従ってください（架空）"
+          }
+        }
+      }
+    ]
+  }
+}

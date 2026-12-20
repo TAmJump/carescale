@@ -1,0 +1,41 @@
+{
+  "id": "T090",
+  "slug": "t090",
+  "category": "special",
+  "type": "CHOICE",
+  "status": "draft",
+  "title": {
+    "ja": "4AT"
+  },
+  "summary": {
+    "ja": "版と利用条件の確認"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "各原著／関連学会／公式ライセンス",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}

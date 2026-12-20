@@ -1,0 +1,197 @@
+// CARE SCALE content schema.
+// ツール1件 = content/tools/*.json 1ファイル。公開可否はビルド時に判定する（scripts/build-content.mjs）。
+import { z } from "zod";
+
+export const Localized = z.object({ ja: z.string(), en: z.string().optional() });
+export type Localized = z.infer<typeof Localized>;
+
+export const Role = z.enum(["care", "nurse", "ems"]); // 介護・看護・救急（表示対象の分類。業務権限の許可ではない）
+export const ToolType = z.enum(["VISUAL", "CHOICE", "CALC", "TABLE", "AUDIO", "FLOW"]);
+export const ToolStatus = z.enum(["draft", "demo", "published", "retired"]);
+export const Category = z.enum([
+  "skin", "excretion", "circulation", "neuro", "lab", "rehab", "emergency", "nutrition", "special",
+]);
+
+export const Choice = z.object({
+  value: z.union([z.string(), z.number()]),
+  label: Localized,
+  score: z.number().optional(),
+  description: Localized.optional(),
+});
+
+export const Field = z.object({
+  id: z.string().regex(/^[a-zA-Z][a-zA-Z0-9_]*$/),
+  label: Localized,
+  help: Localized.optional(),
+  type: z.enum(["enum", "number", "boolean"]),
+  required: z.boolean().default(true),
+  unit: z.string().optional(),
+  min: z.number().optional(),
+  max: z.number().optional(),
+  step: z.number().optional(),
+  choices: z.array(Choice).optional(),
+  unknownAllowed: z.boolean().default(true), // 「測定不能」を選べる
+  naAllowed: z.boolean().default(false), // 「適用不可」を選べる
+  sourceRef: z.string().optional(),
+});
+export type Field = z.infer<typeof Field>;
+
+const Band = z.object({
+  min: z.number().optional(),
+  max: z.number().optional(),
+  label: Localized,
+  note: Localized.optional(),
+  level: z.enum(["info", "caution", "alert"]).default("info"),
+});
+export type Band = z.infer<typeof Band>;
+
+const Condition = z.union([
+  z.string(),
+  z.number(),
+  z.boolean(),
+  z.object({ min: z.number().optional(), max: z.number().optional() }),
+  z.object({ in: z.array(z.union([z.string(), z.number()])) }),
+]);
+
+// evalや任意コードは使わない。許可した種類（allowlist）だけを実装する。
+export const Formula = z.discriminatedUnion("kind", [
+  z.object({
+    kind: z.literal("none"),
+    validated: z.boolean().default(false),
+  }),
+  z.object({
+    kind: z.literal("sum"),
+    fieldIds: z.array(z.string()).optional(), // 省略時は全 enum フィールド
+    bands: z.array(Band).default([]),
+    validated: z.boolean().default(false),
+  }),
+  z.object({
+    kind: z.literal("decision-table"),
+    rules: z.array(z.object({ when: z.record(z.string(), Condition), result: Band })),
+    otherwise: Band.optional(),
+    validated: z.boolean().default(false),
+  }),
+  z.object({
+    kind: z.literal("named"),
+    name: z.enum(["ratio", "product", "bmi", "dripRate", "flowRate"]),
+    args: z.record(z.string(), z.string()), // 関数の引数名 -> fieldId
+    decimals: z.number().int().min(0).max(4).default(1),
+    unit: z.string().optional(),
+    bands: z.array(Band).default([]),
+    validated: z.boolean().default(false),
+  }),
+]);
+export type Formula = z.infer<typeof Formula>;
+
+export const Asset = z.object({
+  id: z.string(),
+  kind: z.enum(["image", "diagram", "audio"]),
+  publicPath: z.string().optional(), // 未収録の場合は空
+  alt: Localized,
+  caption: Localized.optional(),
+  isPhoto: z.boolean().default(false), // 実写か模式図か
+  copyright: z.string().optional(),
+  approvalId: z.string().nullable().default(null),
+  clinicalReviewed: z.boolean().default(false),
+});
+
+export const TableBlock = z.object({
+  columns: z.array(Localized),
+  rows: z.array(z.array(z.string())),
+  population: Localized.optional(),
+  note: Localized.optional(),
+});
+
+export const FlowNode = z.object({
+  id: z.string(),
+  text: Localized,
+  options: z.array(z.object({ label: Localized, next: z.string() })).default([]),
+  end: z.object({ level: z.enum(["info", "caution", "alert"]), message: Localized }).optional(),
+});
+
+export const TestCase = z.object({
+  name: z.string(),
+  values: z.record(z.string(), z.union([z.string(), z.number(), z.boolean()])),
+  expect: z.object({
+    status: z.enum(["ok", "incomplete", "not_assessable", "invalid"]),
+    score: z.number().optional(),
+    label: z.string().optional(),
+  }),
+});
+
+export const Tool = z.object({
+  id: z.string().regex(/^(T\d{3}|DEMO-\d{3})$/),
+  slug: z.string(),
+  category: Category,
+  type: ToolType,
+  status: ToolStatus,
+  title: Localized,
+  summary: Localized,
+  roles: z.array(Role).min(1),
+  aliases: z.array(z.string()).default([]),
+  target: Localized.optional(),
+  exclusions: Localized.optional(),
+  observationPoints: z.array(Localized).default([]),
+  cautions: z.array(Localized).default([]),
+  limits: z.array(Localized).default([]), // 画像・アプリで判定できないこと
+  contentVersion: z.string(),
+  standardEdition: z.string().optional(),
+  fields: z.array(Field).default([]),
+  formula: Formula.default({ kind: "none", validated: false }),
+  table: TableBlock.optional(),
+  flow: z.object({ start: z.string(), nodes: z.array(FlowNode) }).optional(),
+  assets: z.array(Asset).default([]),
+  referenceIds: z.array(z.string()).default([]),
+  sourceCandidates: z.string().optional(), // 出典候補（要確定）
+  rights: z.object({ status: z.enum(["pending", "approved", "denied", "not_required"]), approvalId: z.string().nullable() }),
+  clinicalReview: z.object({
+    status: z.enum(["pending", "approved", "rejected"]),
+    reviewedAt: z.string().nullable(),
+    reviewerId: z.string().nullable(),
+  }),
+  permissions: z.object({
+    cameraLocal: z.boolean().default(false),
+    aiReference: z.boolean().default(false),
+    aiClinicalImage: z.literal(false).default(false),
+  }),
+  testCases: z.array(TestCase).default([]),
+});
+export type Tool = z.infer<typeof Tool>;
+export type ToolInput = z.input<typeof Tool>;
+
+export const Reference = z.object({
+  id: z.string(),
+  title: z.string(),
+  org: z.string().optional(),
+  edition: z.string().optional(),
+  url: z.string().url().optional(),
+  accessedAt: z.string().optional(),
+  permissionStatus: z.enum(["pending", "approved", "denied", "not_required"]),
+  notes: z.string().optional(),
+});
+export type Reference = z.infer<typeof Reference>;
+
+export const Manifest = z.object({
+  mode: z.enum(["demo", "production"]),
+  contentVersion: z.string(),
+  builtAt: z.string(),
+  expiresAt: z.string(),
+  hash: z.string(),
+  tools: z.array(Tool),
+  references: z.array(Reference),
+});
+export type Manifest = z.infer<typeof Manifest>;
+
+export const CATEGORY_LABEL: Record<z.infer<typeof Category>, { ja: string; glyph: string }> = {
+  skin: { ja: "褥瘡・皮膚", glyph: "▤" },
+  excretion: { ja: "排泄", glyph: "◉" },
+  circulation: { ja: "呼吸・循環", glyph: "⌁" },
+  neuro: { ja: "意識・神経", glyph: "◔" },
+  emergency: { ja: "救急", glyph: "＋" },
+  lab: { ja: "検査・処置", glyph: "≡" },
+  rehab: { ja: "ADL・運動", glyph: "↔" },
+  nutrition: { ja: "栄養・嚥下・疼痛", glyph: "◇" },
+  special: { ja: "認知症・小児等", glyph: "○" },
+};
+
+export const ROLE_LABEL = { care: "介護", nurse: "看護", ems: "救急" } as const;

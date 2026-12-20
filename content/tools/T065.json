@@ -1,0 +1,42 @@
+{
+  "id": "T065",
+  "slug": "t065",
+  "category": "rehab",
+  "type": "FLOW",
+  "status": "draft",
+  "title": {
+    "ja": "移乗動作観察"
+  },
+  "summary": {
+    "ja": "安全・支援の観察"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [],
+  "contentVersion": "0.1-draft",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "日本リハビリテーション医学会／原著／利用条件",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "testCases": []
+}
