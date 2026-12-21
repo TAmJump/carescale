@@ -41,11 +41,12 @@ export default function ToolScreen() {
       <Stack.Screen options={{ title: tool.title.ja, headerRight: () => <FavButton id={tool.id} /> }} />
       <T small muted>{CATEGORY_LABEL[tool.category].ja} · {tool.roles.map((r) => ROLE_LABEL[r]).join("・")}向け · 版 {tool.standardEdition ?? tool.contentVersion}</T>
       {tool.status === "demo" && <Level level="caution">架空のデモデータです。実際の評価には使用できません。</Level>}
+      {tool.status === "review" && <Level level="caution">確認版：医療監修・利用許諾の手続き前の内容です。原典・施設の基準と照らして使ってください。</Level>}
       <Card>
         <T b muted>早見表</T>
         <QuickView tool={tool} />
         {tool.quickView?.type === "placeholder" && <T small muted>正式な図版は承認後に収録します。※画面イメージで、分類基準の表示例ではありません。</T>}
-        <T small muted>版 {tool.standardEdition ?? tool.contentVersion} ／ 出典 {refs.length ? refs.map((r) => r.title).join("、") : tool.status === "demo" ? "なし（架空データ）" : "—"} ／ 監修 {tool.clinicalReview.status === "approved" ? tool.clinicalReview.reviewedAt : "未監修"}</T>
+        <T small muted>版 {tool.standardEdition ?? tool.contentVersion} ／ 出典 {refs.length ? refs.map((r) => r.title.split("｜")[0]).filter((x, i, a) => a.indexOf(x) === i).join("、") : tool.status === "demo" ? "なし（架空データ）" : "照合中"} ／ 監修 {tool.clinicalReview.status === "approved" ? tool.clinicalReview.reviewedAt : "未監修"}</T>
       </Card>
       {tool.printCard?.enabled && <Btn title="カードを作る・印刷（Web版で開く）" onPress={() => Linking.openURL("https://care.115en.com/cards")} />}
       <T style={{ fontSize: 18, lineHeight: 28 }}>{tool.summary.ja}</T>

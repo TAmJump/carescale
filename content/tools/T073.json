@@ -3,12 +3,12 @@
   "slug": "t073",
   "category": "emergency",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "急変時の観察項目"
   },
   "summary": {
-    "ja": "連絡を遅らせない"
+    "ja": "急変に気づいたときの確認と行動"
   },
   "roles": [
     "care",
@@ -16,7 +16,7 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -47,5 +47,145 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "emergency"
+  "icon": "emergency",
+  "flow": {
+    "start": "q1",
+    "nodes": [
+      {
+        "id": "q1",
+        "text": {
+          "ja": "呼びかけに反応がありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "e_cpr"
+          },
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "q2"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": {
+          "ja": "呼吸が苦しそう・顔色が悪い・冷や汗・意識の変化がありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "q3"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": {
+          "ja": "いつもと違う様子（不穏・食べない・ぐったり）がありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_caution"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "e_ok"
+          }
+        ]
+      },
+      {
+        "id": "e_cpr",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "大声で応援を呼び、救急要請・AEDを依頼。普段どおりの呼吸がなければ胸骨圧迫を開始（成人BLS）。"
+          }
+        }
+      },
+      {
+        "id": "e_alert",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "その場を離れず応援を呼び、バイタルを測定して看護職・医師へ報告。施設の緊急手順へ。"
+          }
+        }
+      },
+      {
+        "id": "e_caution",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "バイタルを測定し、看護職へ報告してください。"
+          }
+        }
+      },
+      {
+        "id": "e_ok",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "観察を続けてください。"
+          }
+        }
+      }
+    ]
+  },
+  "cautions": [
+    {
+      "ja": "確認のために連絡を遅らせないでください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

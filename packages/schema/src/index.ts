@@ -7,7 +7,7 @@ export type Localized = z.infer<typeof Localized>;
 
 export const Role = z.enum(["care", "nurse", "ems"]); // 介護・看護・救急（表示対象の分類。業務権限の許可ではない）
 export const ToolType = z.enum(["VISUAL", "CHOICE", "CALC", "TABLE", "AUDIO", "FLOW"]);
-export const ToolStatus = z.enum(["draft", "demo", "published", "retired"]);
+export const ToolStatus = z.enum(["draft", "demo", "review", "published", "retired"]); // review＝内容入力済み・監修/許諾前の確認版
 export const Category = z.enum([
   "skin", "excretion", "circulation", "neuro", "lab", "rehab", "emergency", "nutrition", "special",
 ]);
@@ -33,6 +33,7 @@ export const Field = z.object({
   unknownAllowed: z.boolean().default(true), // 「測定不能」を選べる
   naAllowed: z.boolean().default(false), // 「適用不可」を選べる
   sourceRef: z.string().optional(),
+  showIf: z.object({ fieldId: z.string(), equals: z.union([z.string(), z.number(), z.boolean()]) }).optional(), // 条件付きで表示・評価する項目
 });
 export type Field = z.infer<typeof Field>;
 
@@ -49,8 +50,8 @@ const Condition = z.union([
   z.string(),
   z.number(),
   z.boolean(),
-  z.object({ min: z.number().optional(), max: z.number().optional() }),
-  z.object({ in: z.array(z.union([z.string(), z.number()])) }),
+  z.object({ in: z.array(z.union([z.string(), z.number()])) }).strict(),
+  z.object({ min: z.number().optional(), max: z.number().optional() }).strict(),
 ]);
 
 // evalや任意コードは使わない。許可した種類（allowlist）だけを実装する。
@@ -63,6 +64,8 @@ export const Formula = z.discriminatedUnion("kind", [
     kind: z.literal("sum"),
     fieldIds: z.array(z.string()).optional(), // 省略時は全 enum フィールド
     bands: z.array(Band).default([]),
+    // 単一項目が指定点に達したときの区分（例：NEWS2 の「いずれか1項目が3点」）。合計の区分より優先度が低い場合のみ適用
+    anyScore: z.object({ score: z.number(), result: Band, unlessTotalAtLeast: z.number().optional() }).optional(),
     validated: z.boolean().default(false),
   }),
   z.object({
@@ -73,7 +76,7 @@ export const Formula = z.discriminatedUnion("kind", [
   }),
   z.object({
     kind: z.literal("named"),
-    name: z.enum(["ratio", "product", "bmi", "dripRate", "flowRate"]),
+    name: z.enum(["ratio", "product", "bmi", "dripRate", "flowRate", "urineRate"]),
     args: z.record(z.string(), z.string()), // 関数の引数名 -> fieldId
     decimals: z.number().int().min(0).max(4).default(1),
     unit: z.string().optional(),
@@ -166,7 +169,7 @@ export const Tool = z.object({
   // v1.1 早見表（詳細画面の既定表示）
   quickView: z.object({
     enabled: z.boolean().default(false),
-    type: z.enum(["visual-grid", "table", "scale", "steps", "placeholder"]),
+    type: z.enum(["visual-grid", "table", "scale", "steps", "placeholder", "fields", "flow"]),
     panels: z.array(z.object({ label: Localized, assetId: z.string().optional(), note: Localized.optional() })).default([]),
     approvedAssetIds: z.array(z.string()).default([]),
     referenceIds: z.array(z.string()).default([]),
@@ -240,7 +243,7 @@ export const ROLE_LABEL = { care: "介護", nurse: "看護", ems: "救急" } as 
 // ---- v1.1 公開・印刷条件 ----
 // 表示：clinicalReview approved AND rights.display approved AND（早見表があれば）standardVersion == reviewedVersion
 export function canDisplay(t: Tool): boolean {
-  if (t.status === "demo") return true;
+  if (t.status === "demo" || t.status === "review") return true;
   if (t.status !== "published" || t.clinicalReview.status !== "approved" || !ok(t.rights.display)) return false;
   // 利用許諾台帳 v1.0：release = source_verified && rights_verified && clinical_review_signed && software_tested && regulatory_review_completed
   if (!t.sourceVerified || t.regulatoryReview.status === "pending") return false;
@@ -250,12 +253,12 @@ export function canDisplay(t: Tool): boolean {
 export function canPrint(t: Tool): boolean {
   const pc = t.printCard;
   if (!pc?.enabled) return false;
-  if (t.status === "demo") return true;
+  if (t.status === "demo" || t.status === "review") return true;
   return canDisplay(t) && pc.printRightsApproved && ok(t.rights.print);
 }
 export function canPdf(t: Tool): boolean {
   if (!canPrint(t)) return false;
-  if (t.status === "demo") return true;
+  if (t.status === "demo" || t.status === "review") return true;
   return !!t.printCard?.redistributionApproved && ok(t.rights.pdfDistribution);
 }
 

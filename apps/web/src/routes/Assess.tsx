@@ -105,8 +105,9 @@ export default function Assess() {
     <div className="stack assess">
       <PageHead title={tool.title.ja} sub={tool.type === "CALC" ? "計算" : "評価"} />
       {tool.status === "demo" && <Level level="caution">架空のデモデータです。</Level>}
+      {tool.status === "review" && <Level level="caution">確認版（監修前）：結果は原典・施設の基準と照らして確認してください。</Level>}
       {tool.cautions.filter(() => tool.type === "CALC").map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}
-      {tool.fields.map((f) => (
+      {tool.fields.filter((f) => !f.showIf || values[f.showIf.fieldId] === f.showIf.equals).map((f) => (
         <FieldInput key={f.id} f={f} v={values[f.id]} set={(v) => setValues((p) => ({ ...p, [f.id]: v }))} />
       ))}
 

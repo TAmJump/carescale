@@ -3,22 +3,265 @@
   "slug": "t070",
   "category": "emergency",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "MEWS"
   },
   "summary": {
-    "ja": "版と母集団を固定"
+    "ja": "簡易な早期警告スコア（MEWS）。5つの指標を点数化する"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "sbp",
+      "label": {
+        "ja": "収縮期血圧（mmHg）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "70以下"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "71〜80"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "81〜100"
+          },
+          "score": 1
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "101〜199"
+          },
+          "score": 0
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "200以上"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "hr",
+      "label": {
+        "ja": "脈拍（回/分）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "40以下"
+          },
+          "score": 2
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "41〜50"
+          },
+          "score": 1
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "51〜100"
+          },
+          "score": 0
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "101〜110"
+          },
+          "score": 1
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "111〜129"
+          },
+          "score": 2
+        },
+        {
+          "value": "6",
+          "label": {
+            "ja": "130以上"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "rr",
+      "label": {
+        "ja": "呼吸数（回/分）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "8以下"
+          },
+          "score": 2
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "9〜14"
+          },
+          "score": 0
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "15〜20"
+          },
+          "score": 1
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "21〜29"
+          },
+          "score": 2
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "30以上"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "temp",
+      "label": {
+        "ja": "体温（℃）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "35.0未満"
+          },
+          "score": 2
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "35.0〜38.4"
+          },
+          "score": 0
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "38.5以上"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "avpu",
+      "label": {
+        "ja": "意識（AVPU）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "A",
+          "label": {
+            "ja": "A 意識清明"
+          },
+          "score": 0
+        },
+        {
+          "value": "V",
+          "label": {
+            "ja": "V 声に反応"
+          },
+          "score": 1
+        },
+        {
+          "value": "P",
+          "label": {
+            "ja": "P 痛みに反応"
+          },
+          "score": 2
+        },
+        {
+          "value": "U",
+          "label": {
+            "ja": "U 反応なし"
+          },
+          "score": 3
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "0〜4点"
+        },
+        "level": "info",
+        "min": 0,
+        "max": 4
+      },
+      {
+        "label": {
+          "ja": "5点以上：悪化のリスクが高い"
+        },
+        "level": "alert",
+        "min": 5,
+        "max": 14,
+        "note": {
+          "ja": "医師へ報告"
+        }
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -38,7 +281,37 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "0",
+      "values": {
+        "sbp": "4",
+        "hr": "3",
+        "rr": "2",
+        "temp": "2",
+        "avpu": "A"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0
+      }
+    },
+    {
+      "name": "5",
+      "values": {
+        "sbp": "3",
+        "hr": "4",
+        "rr": "4",
+        "temp": "2",
+        "avpu": "V"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 5,
+        "label": "5点以上：悪化のリスクが高い"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "RCP NEWS2／JRC／救急医学関連学会／地域プロトコル",
@@ -46,5 +319,32 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "emergency"
+  "icon": "emergency",
+  "cautions": [
+    {
+      "ja": "MEWSには複数の版があります。施設で使う版を確認してください（ここではSubbeらの版）。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

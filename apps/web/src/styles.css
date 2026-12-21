@@ -343,3 +343,19 @@ tbody th { font-weight: 700; background: #fff; }
 .pcard .qv-grid.n7, .pcard .qv-grid.n8 { grid-template-columns: repeat(8, 1fr); }
 .pcard-a6 .qv-grid.n7, .pcard-a6 .qv-grid.n8, .pcard-a5 .qv-grid.n7, .pcard-a5 .qv-grid.n8 { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 420px) { .qv-grid.n7, .qv-grid.n8 { grid-template-columns: repeat(3, 1fr); } }
+
+/* ---- 確認版 v1.0 ---- */
+.qv-fields { display: grid; gap: 10px; }
+.qv-field b { display: block; font-size: 15px; margin-bottom: 4px; }
+.qv-field ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 3px; }
+.qv-field li { font-size: 14px; border-left: 3px solid var(--line); padding: 2px 0 2px 8px; }
+.qv-obs { margin: 4px 0 0; padding-left: 18px; font-size: 14px; color: var(--muted); }
+.qv-flow li span { color: var(--ink); }
+.pcard .qv-fields { gap: .8mm; } .pcard .qv-field b { font-size: 6.5pt; margin: 0; } .pcard .qv-field li { font-size: 5.5pt; padding: 0 0 0 1mm; border-left-width: .3mm; }
+.pcard .qv-obs { display: none; }
+.pcard .qv-flow li { font-size: 6pt; }
+.pcard .qv-field ul { display: flex; flex-wrap: wrap; gap: 0 1.6mm; }
+.pcard .qv-field li { border-left: 0; padding: 0; }
+.pcard .qv-field li + li::before { content: "／"; margin-right: 1.6mm; color: #9aa3ad; }
+.pcard .qv-bands { display: none; }
+.qv-more { margin: 0; font-size: 5.5pt; color: #8a5a00; }

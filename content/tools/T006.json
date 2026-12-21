@@ -3,22 +3,121 @@
   "slug": "t006",
   "category": "skin",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "IAD評価"
   },
   "summary": {
-    "ja": "失禁関連皮膚炎の観察"
+    "ja": "失禁関連皮膚炎（IAD）を皮膚の状態と感染徴候で分類する（GLOBIAD）"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "skin",
+      "label": {
+        "ja": "皮膚の状態"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "持続する発赤（皮膚欠損なし）"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "皮膚欠損あり"
+          }
+        }
+      ]
+    },
+    {
+      "id": "inf",
+      "label": {
+        "ja": "感染の臨床徴候（白っぽい鱗屑・衛星病変など）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "no",
+          "label": {
+            "ja": "なし"
+          }
+        },
+        {
+          "value": "yes",
+          "label": {
+            "ja": "あり"
+          }
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "decision-table",
+    "rules": [
+      {
+        "when": {
+          "skin": "1",
+          "inf": "no"
+        },
+        "result": {
+          "label": {
+            "ja": "カテゴリー1A"
+          },
+          "level": "caution"
+        }
+      },
+      {
+        "when": {
+          "skin": "1",
+          "inf": "yes"
+        },
+        "result": {
+          "label": {
+            "ja": "カテゴリー1B"
+          },
+          "level": "caution"
+        }
+      },
+      {
+        "when": {
+          "skin": "2",
+          "inf": "no"
+        },
+        "result": {
+          "label": {
+            "ja": "カテゴリー2A"
+          },
+          "level": "alert"
+        }
+      },
+      {
+        "when": {
+          "skin": "2",
+          "inf": "yes"
+        },
+        "result": {
+          "label": {
+            "ja": "カテゴリー2B"
+          },
+          "level": "alert"
+        }
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -38,7 +137,19 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "2B",
+      "values": {
+        "skin": "2",
+        "inf": "yes"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "カテゴリー2B"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "日本褥瘡学会／NPIAP／日本皮膚科学会／ISTAP 等",
@@ -46,5 +157,35 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "skin"
+  "icon": "skin",
+  "cautions": [
+    {
+      "ja": "褥瘡との区別（部位・形・深さ）に注意してください。"
+    },
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "steps",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

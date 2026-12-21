@@ -3,21 +3,81 @@
   "slug": "t054",
   "category": "lab",
   "type": "CALC",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "点滴滴下数計算"
   },
   "summary": {
-    "ja": "入力単位・機器条件、投与指示にしない"
+    "ja": "点滴の1分あたりの滴下数を計算する"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "vol",
+      "label": {
+        "ja": "輸液量"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "mL",
+      "min": 1,
+      "max": 5000,
+      "unknownAllowed": false,
+      "naAllowed": false
+    },
+    {
+      "id": "dpm",
+      "label": {
+        "ja": "輸液セット（1mLあたり滴数）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": false,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": 20,
+          "label": {
+            "ja": "20滴/mL（一般用）"
+          }
+        },
+        {
+          "value": 60,
+          "label": {
+            "ja": "60滴/mL（微量用・小児用）"
+          }
+        }
+      ]
+    },
+    {
+      "id": "min",
+      "label": {
+        "ja": "投与時間"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "分",
+      "min": 1,
+      "max": 2880,
+      "unknownAllowed": false,
+      "naAllowed": false
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "named",
+    "name": "dripRate",
+    "args": {
+      "volumeMl": "vol",
+      "dropsPerMl": "dpm",
+      "minutes": "min"
+    },
+    "decimals": 1,
+    "unit": "滴/分",
+    "bands": [],
     "validated": false
   },
   "assets": [],
@@ -37,7 +97,32 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "500/20/120",
+      "values": {
+        "vol": 500,
+        "dpm": 20,
+        "min": 120
+      },
+      "expect": {
+        "status": "ok",
+        "score": 83.3
+      }
+    },
+    {
+      "name": "100/60/60",
+      "values": {
+        "vol": 100,
+        "dpm": 60,
+        "min": 60
+      },
+      "expect": {
+        "status": "ok",
+        "score": 100
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "JCCLS／採血関連ガイドライン／PMDA／機器添付文書",
@@ -45,5 +130,39 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "infusion"
+  "icon": "infusion",
+  "observationPoints": [
+    {
+      "ja": "計算式：輸液量（mL）× 1mLあたり滴数 ÷ 時間（分）"
+    },
+    {
+      "ja": "例：500mL を2時間（120分）・20滴/mL → 約83滴/分"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "投与量・速度は医師の指示によります。この計算は換算の補助です。"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

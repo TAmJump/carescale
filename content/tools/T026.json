@@ -3,12 +3,12 @@
   "slug": "t026",
   "category": "circulation",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "呼吸パターン"
   },
   "summary": {
-    "ja": "外観・用語"
+    "ja": "異常な呼吸パターンの名称と特徴"
   },
   "roles": [
     "care",
@@ -16,7 +16,7 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -47,5 +47,76 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "respiratory"
+  "icon": "respiratory",
+  "table": {
+    "columns": [
+      {
+        "ja": "名称"
+      },
+      {
+        "ja": "特徴"
+      }
+    ],
+    "rows": [
+      [
+        "頻呼吸",
+        "呼吸数が多い（成人で概ね25回/分以上）"
+      ],
+      [
+        "徐呼吸",
+        "呼吸数が少ない（成人で概ね12回/分未満）"
+      ],
+      [
+        "チェーン・ストークス呼吸",
+        "浅い→深い→浅い→無呼吸をくり返す"
+      ],
+      [
+        "クスマウル呼吸",
+        "深く大きい規則的な呼吸"
+      ],
+      [
+        "ビオー呼吸",
+        "不規則な呼吸と無呼吸が混在"
+      ],
+      [
+        "下顎呼吸",
+        "下あごを動かすあえぐような呼吸（終末期・重篤時）"
+      ],
+      [
+        "シーソー呼吸",
+        "胸と腹が逆に動く（上気道閉塞など）"
+      ],
+      [
+        "起座呼吸",
+        "横になると苦しく、座ると楽になる"
+      ]
+    ]
+  },
+  "cautions": [
+    {
+      "ja": "呼吸の異常・SpO2の低下は速やかに看護職・医師へ報告してください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

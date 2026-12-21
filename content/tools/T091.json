@@ -3,21 +3,138 @@
   "slug": "t091",
   "category": "special",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "RASS"
   },
   "summary": {
-    "ja": "鎮静・興奮評価"
+    "ja": "鎮静・興奮の程度（RASS）。+4〜−5の10段階"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "rass",
+      "label": {
+        "ja": "状態"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "4",
+          "label": {
+            "ja": "+4 好戦的：明らかに好戦的・暴力的"
+          },
+          "score": 4
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "+3 非常に興奮した：チューブ類を引っ張る・攻撃的"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "+2 興奮した：頻繁な非意図的な運動"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "+1 落ち着きのない：不安だが動きは攻撃的でない"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 意識清明で落ち着いている"
+          },
+          "score": 0
+        },
+        {
+          "value": "-1",
+          "label": {
+            "ja": "−1 傾眠：呼びかけに10秒以上目を開けて目を合わせる"
+          },
+          "score": -1
+        },
+        {
+          "value": "-2",
+          "label": {
+            "ja": "−2 軽い鎮静：呼びかけに10秒未満目を開けて目を合わせる"
+          },
+          "score": -2
+        },
+        {
+          "value": "-3",
+          "label": {
+            "ja": "−3 中等度の鎮静：呼びかけに動き・開眼するが目は合わない"
+          },
+          "score": -3
+        },
+        {
+          "value": "-4",
+          "label": {
+            "ja": "−4 深い鎮静：呼びかけに反応しないが身体刺激で動く・開眼"
+          },
+          "score": -4
+        },
+        {
+          "value": "-5",
+          "label": {
+            "ja": "−5 昏睡：呼びかけにも身体刺激にも反応しない"
+          },
+          "score": -5
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "興奮・不穏（+1〜+4）"
+        },
+        "level": "caution",
+        "min": 1,
+        "max": 4
+      },
+      {
+        "label": {
+          "ja": "0：意識清明で落ち着いている"
+        },
+        "level": "info",
+        "min": 0,
+        "max": 0
+      },
+      {
+        "label": {
+          "ja": "鎮静（−1〜−3）"
+        },
+        "level": "caution",
+        "min": -3,
+        "max": -1
+      },
+      {
+        "label": {
+          "ja": "深い鎮静・昏睡（−4〜−5）"
+        },
+        "level": "alert",
+        "min": -5,
+        "max": -4
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -37,7 +154,40 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "0",
+      "values": {
+        "rass": "0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0
+      }
+    },
+    {
+      "name": "-4",
+      "values": {
+        "rass": "-4"
+      },
+      "expect": {
+        "status": "ok",
+        "score": -4,
+        "label": "深い鎮静・昏睡（−4〜−5）"
+      }
+    },
+    {
+      "name": "+3",
+      "values": {
+        "rass": "3"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 3,
+        "label": "興奮・不穏（+1〜+4）"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "各原著／関連学会／公式ライセンス",
@@ -45,5 +195,27 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "brain"
+  "icon": "brain",
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

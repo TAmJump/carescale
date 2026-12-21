@@ -100,8 +100,9 @@ export default function Assess() {
     <Screen>
       <Stack.Screen options={{ title: tool.title.ja }} />
       {tool.status === "demo" && <Level level="caution">架空のデモデータです。</Level>}
+      {tool.status === "review" && <Level level="caution">確認版（監修前）：結果は原典・施設の基準と照らして確認してください。</Level>}
       {tool.type === "CALC" && tool.cautions.map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}
-      {tool.fields.map((f) => <FieldInput key={f.id} f={f} v={values[f.id]} set={(v) => setValues((p) => ({ ...p, [f.id]: v }))} />)}
+      {tool.fields.filter((f) => !f.showIf || values[f.showIf.fieldId] === f.showIf.equals).map((f) => <FieldInput key={f.id} f={f} v={values[f.id]} set={(v) => setValues((p) => ({ ...p, [f.id]: v }))} />)}
 
       <Card style={{ borderColor: C.ink }}>
         {result?.status === "ok" ? (

@@ -2,22 +2,45 @@
   "id": "T085",
   "slug": "t085",
   "category": "nutrition",
-  "type": "CHOICE",
-  "status": "draft",
+  "type": "VISUAL",
+  "status": "review",
   "title": {
     "ja": "VAS疼痛"
   },
   "summary": {
-    "ja": "表示寸法と評価法の確認"
+    "ja": "10cmの線の上で痛みの強さを示してもらう（VAS）"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "mm",
+      "label": {
+        "ja": "左端からの長さ"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "mm",
+      "min": 0,
+      "max": 100,
+      "unknownAllowed": false,
+      "naAllowed": false,
+      "step": 1
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "named",
+    "name": "product",
+    "args": {
+      "a": "mm",
+      "b": "mm"
+    },
+    "decimals": 0,
+    "unit": "mm",
+    "bands": [],
     "validated": false
   },
   "assets": [],
@@ -45,5 +68,45 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "pain"
+  "icon": "pain",
+  "observationPoints": [
+    {
+      "ja": "左端＝痛みなし、右端＝想像できる最悪の痛み。本人が印をつけた位置を左端から測る（0〜100mm）"
+    },
+    {
+      "ja": "印刷する場合は線の長さが10cmになるよう倍率100%で印刷する"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "steps",
+    "panels": [
+      {
+        "label": {
+          "ja": "左端＝痛みなし、右端＝想像できる最悪の痛み。本人が印をつけた位置を左端から測る（0〜100mm）"
+        }
+      },
+      {
+        "label": {
+          "ja": "印刷する場合は線の長さが10cmになるよう倍率100%で印刷する"
+        }
+      }
+    ],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

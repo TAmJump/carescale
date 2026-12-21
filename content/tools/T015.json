@@ -3,19 +3,19 @@
   "slug": "t015",
   "category": "excretion",
   "type": "TABLE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "便の量・排便評価"
   },
   "summary": {
-    "ja": "観察用語・評価項目"
+    "ja": "排便の回数・量・状態を共通の言葉で記録する"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,68 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "excretion"
+  "icon": "excretion",
+  "table": {
+    "columns": [
+      {
+        "ja": "項目"
+      },
+      {
+        "ja": "記録のしかた（例）"
+      }
+    ],
+    "rows": [
+      [
+        "回数",
+        "1日あたり・最後の排便日。一般的な目安は1日3回〜週3回"
+      ],
+      [
+        "量",
+        "付着・少量・中等量・多量（施設で目安をそろえる）"
+      ],
+      [
+        "形状",
+        "ブリストル便形状スケールのタイプ"
+      ],
+      [
+        "色・混入物",
+        "茶色・黒色・血液・粘液など"
+      ],
+      [
+        "随伴症状",
+        "腹痛・腹部膨満・嘔気・排便時の痛み"
+      ],
+      [
+        "方法",
+        "自然排便・下剤・浣腸・摘便"
+      ]
+    ]
+  },
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

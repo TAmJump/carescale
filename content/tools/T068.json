@@ -3,25 +3,116 @@
   "slug": "t068",
   "category": "rehab",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "体位・肢位名称"
   },
   "summary": {
-    "ja": "模式図"
+    "ja": "体位・肢位の名称"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "adl-8",
+      "kind": "image",
+      "publicPath": "/img/draft/adl8.jpg",
+      "alt": {
+        "ja": "仰臥位（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "仰臥位"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-9",
+      "kind": "image",
+      "publicPath": "/img/draft/adl9.jpg",
+      "alt": {
+        "ja": "側臥位（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "側臥位"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-7",
+      "kind": "image",
+      "publicPath": "/img/draft/adl7.jpg",
+      "alt": {
+        "ja": "座位（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "座位"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-5",
+      "kind": "image",
+      "publicPath": "/img/draft/adl5.jpg",
+      "alt": {
+        "ja": "立位（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "立位"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-10",
+      "kind": "image",
+      "publicPath": "/img/draft/adl10.jpg",
+      "alt": {
+        "ja": "車椅子座位（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "車椅子座位"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-12",
+      "kind": "image",
+      "publicPath": "/img/draft/adl12.jpg",
+      "alt": {
+        "ja": "飲水時の座位（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "飲水時の座位"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "日本リハビリテーション医学会／原著／利用条件",
   "rights": {
@@ -46,5 +137,108 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "adl"
+  "icon": "adl",
+  "quickView": {
+    "enabled": true,
+    "type": "visual-grid",
+    "panels": [
+      {
+        "label": {
+          "ja": "仰臥位"
+        },
+        "assetId": "adl-8"
+      },
+      {
+        "label": {
+          "ja": "側臥位"
+        },
+        "assetId": "adl-9"
+      },
+      {
+        "label": {
+          "ja": "座位"
+        },
+        "assetId": "adl-7"
+      },
+      {
+        "label": {
+          "ja": "立位"
+        },
+        "assetId": "adl-5"
+      },
+      {
+        "label": {
+          "ja": "車椅子座位"
+        },
+        "assetId": "adl-10"
+      },
+      {
+        "label": {
+          "ja": "飲水時の座位"
+        },
+        "assetId": "adl-12"
+      }
+    ],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "table": {
+    "columns": [
+      {
+        "ja": "名称"
+      },
+      {
+        "ja": "説明"
+      }
+    ],
+    "rows": [
+      [
+        "仰臥位",
+        "あおむけ"
+      ],
+      [
+        "腹臥位",
+        "うつぶせ"
+      ],
+      [
+        "側臥位",
+        "横向き（右側臥位・左側臥位）"
+      ],
+      [
+        "ファウラー位",
+        "上半身を45〜60°起こした体位"
+      ],
+      [
+        "セミファウラー位",
+        "上半身を15〜30°起こした体位"
+      ],
+      [
+        "端座位",
+        "ベッドの端に足を下ろして座る"
+      ],
+      [
+        "長座位",
+        "足を伸ばして座る"
+      ],
+      [
+        "立位",
+        "立った姿勢"
+      ]
+    ]
+  },
+  "observationPoints": [],
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

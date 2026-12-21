@@ -22,7 +22,7 @@ export default function Layout() {
       <header className="top">
         <Link to="/" className="top-home"><Logo /></Link>
         <div className="top-status">
-          {demo && <span className="badge badge-demo">デモ版</span>}
+          {demo && <span className="badge badge-demo">確認版</span>}
           {!online && <span className="badge">オフライン</span>}
           <Link to="/settings" className="iconbtn" aria-label="設定">⚙</Link>
         </div>

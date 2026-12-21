@@ -79,7 +79,7 @@ export default function Home() {
             </section>
           )}
           {content.manifest?.mode === "demo" && (
-            <p className="note">デモ版：表示しているツールはすべて架空のデータです。医学的な評価基準は、医療監修と利用許諾の確認が済んだものから順に収録します。</p>
+            <p className="note">確認版：収録している評価基準は、医療監修と利用許諾の手続き前の内容です。正式版では監修・許諾が済んだものから順に公開します。</p>
           )}
         </>
       )}

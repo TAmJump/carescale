@@ -3,25 +3,324 @@
   "slug": "t100",
   "category": "special",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "高齢者口腔観察"
   },
   "summary": {
-    "ja": "口腔状態の参照"
+    "ja": "高齢者の口腔の状態を8項目で評価する（OHAT-J）。0〜16点"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "lip",
+      "label": {
+        "ja": "口唇"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 健全"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 やや不良"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 病的"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "tongue",
+      "label": {
+        "ja": "舌"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 健全"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 やや不良"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 病的"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "gum",
+      "label": {
+        "ja": "歯肉・粘膜"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 健全"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 やや不良"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 病的"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "saliva",
+      "label": {
+        "ja": "唾液"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 健全"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 やや不良"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 病的"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "teeth",
+      "label": {
+        "ja": "残存歯"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 健全"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 やや不良"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 病的"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "denture",
+      "label": {
+        "ja": "義歯"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 健全"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 やや不良"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 病的"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "clean",
+      "label": {
+        "ja": "口腔清掃"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 健全"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 やや不良"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 病的"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "pain",
+      "label": {
+        "ja": "歯痛"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 健全"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 やや不良"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 病的"
+          },
+          "score": 2
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "0点：健全"
+        },
+        "level": "info",
+        "min": 0,
+        "max": 0
+      },
+      {
+        "label": {
+          "ja": "1点以上：歯科の受診・口腔ケアの見直しを検討"
+        },
+        "level": "caution",
+        "min": 1,
+        "max": 16
+      }
+    ],
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "anat-4",
+      "kind": "image",
+      "publicPath": "/img/draft/anat4.jpg",
+      "alt": {
+        "ja": "口腔・舌（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "口腔・舌"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "各原著／関連学会／公式ライセンス",
   "rights": {
@@ -38,7 +337,43 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "0",
+      "values": {
+        "lip": "0",
+        "tongue": "0",
+        "gum": "0",
+        "saliva": "0",
+        "teeth": "0",
+        "denture": "0",
+        "clean": "0",
+        "pain": "0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0,
+        "label": "0点：健全"
+      }
+    },
+    {
+      "name": "16",
+      "values": {
+        "lip": "2",
+        "tongue": "2",
+        "gum": "2",
+        "saliva": "2",
+        "teeth": "2",
+        "denture": "2",
+        "clean": "2",
+        "pain": "2"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 16
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "各原著／関連学会／公式ライセンス",
@@ -46,5 +381,35 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "nutrition"
+  "icon": "nutrition",
+  "cautions": [
+    {
+      "ja": "各項目の判定基準（写真つき）は原典（OHAT-J）に従います。"
+    },
+    {
+      "ja": "義歯がない・歯がない場合の扱いは原典に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "steps",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

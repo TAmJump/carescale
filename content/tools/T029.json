@@ -3,24 +3,40 @@
   "slug": "t029",
   "category": "circulation",
   "type": "AUDIO",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "心音"
   },
   "summary": {
-    "ja": "心音参照"
+    "ja": "心音の聴診部位と心音の名称"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "anat-6",
+      "kind": "image",
+      "publicPath": "/img/draft/anat6.jpg",
+      "alt": {
+        "ja": "心臓（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "心臓"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "日本循環器学会／日本呼吸器学会／JRC／原典・施設資料",
   "rights": {
@@ -45,5 +61,72 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "circulation"
+  "icon": "circulation",
+  "table": {
+    "columns": [
+      {
+        "ja": "部位"
+      },
+      {
+        "ja": "位置"
+      }
+    ],
+    "rows": [
+      [
+        "大動脈弁領域",
+        "第2肋間胸骨右縁"
+      ],
+      [
+        "肺動脈弁領域",
+        "第2肋間胸骨左縁"
+      ],
+      [
+        "エルブ領域",
+        "第3肋間胸骨左縁"
+      ],
+      [
+        "三尖弁領域",
+        "第4肋間胸骨左縁"
+      ],
+      [
+        "僧帽弁領域（心尖部）",
+        "第5肋間左鎖骨中線上"
+      ]
+    ],
+    "note": {
+      "ja": "Ⅰ音（房室弁が閉じる音）・Ⅱ音（動脈弁が閉じる音）。Ⅲ音・Ⅳ音・心雑音は報告。"
+    }
+  },
+  "limits": [
+    {
+      "ja": "音源は監修・許諾済みのものを今後収録します"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

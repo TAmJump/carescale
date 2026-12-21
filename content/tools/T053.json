@@ -3,25 +3,27 @@
   "slug": "t053",
   "category": "lab",
   "type": "TABLE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "採血順序"
   },
   "summary": {
-    "ja": "施設手順および採血方法別"
+    "ja": "真空採血管の採血順序（一般的な例）"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T053-1"
+  ],
   "sourceCandidates": "JCCLS／採血関連ガイドライン／PMDA／機器添付文書",
   "rights": {
     "status": "pending",
@@ -50,5 +52,72 @@
     "action": "メーカー/施設別採血手順・適用条件を確認。PMDA検索だけで順序は確定しない。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "lab"
+  "icon": "lab",
+  "table": {
+    "columns": [
+      {
+        "ja": "順番"
+      },
+      {
+        "ja": "採血管"
+      }
+    ],
+    "rows": [
+      [
+        "1",
+        "血液培養ボトル"
+      ],
+      [
+        "2",
+        "凝固検査用（クエン酸ナトリウム）"
+      ],
+      [
+        "3",
+        "赤沈用"
+      ],
+      [
+        "4",
+        "血清用（凝固促進剤入り）"
+      ],
+      [
+        "5",
+        "ヘパリン入り"
+      ],
+      [
+        "6",
+        "EDTA入り"
+      ],
+      [
+        "7",
+        "解糖阻止剤入り（フッ化ナトリウム）"
+      ]
+    ],
+    "note": {
+      "ja": "シリンジで採血して分注する場合や、施設・メーカーの手順で順序が異なることがあります。施設の手順を優先してください。"
+    }
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [
+      "REF-T053-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

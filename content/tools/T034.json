@@ -3,12 +3,12 @@
   "slug": "t034",
   "category": "circulation",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "チアノーゼ・皮膚色"
   },
   "summary": {
-    "ja": "観察点、肌色差・照明の制約"
+    "ja": "チアノーゼの観察ポイント"
   },
   "roles": [
     "care",
@@ -16,7 +16,7 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -47,5 +47,60 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "circulation"
+  "icon": "circulation",
+  "table": {
+    "columns": [
+      {
+        "ja": "種類"
+      },
+      {
+        "ja": "見る場所"
+      },
+      {
+        "ja": "考えられること（例）"
+      }
+    ],
+    "rows": [
+      [
+        "中心性",
+        "唇・舌・口の中",
+        "酸素が足りない（呼吸・心臓の異常）"
+      ],
+      [
+        "末梢性",
+        "手足の指先・爪",
+        "末梢の血流の低下・寒さ"
+      ]
+    ],
+    "note": {
+      "ja": "貧血があるとチアノーゼは出にくい。皮膚の色が濃い方は唇・舌・爪床で確認する。"
+    }
+  },
+  "cautions": [
+    {
+      "ja": "唇・舌の紫色、SpO2の低下は速やかに看護職・医師へ報告してください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

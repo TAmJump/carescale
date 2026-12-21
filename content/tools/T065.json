@@ -3,19 +3,19 @@
   "slug": "t065",
   "category": "rehab",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "移乗動作観察"
   },
   "summary": {
-    "ja": "安全・支援の観察"
+    "ja": "移乗動作の安全確認"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,140 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "adl"
+  "icon": "adl",
+  "flow": {
+    "start": "q1",
+    "nodes": [
+      {
+        "id": "q1",
+        "text": {
+          "ja": "ブレーキ・フットレスト・ベッドの高さ・靴を確認しましたか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "q2"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "e_fix"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": {
+          "ja": "本人が座位を保て、足を床につけて立ち上がれますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "q3"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "e_assist"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": {
+          "ja": "ふらつき・めまい・痛みはありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_caution"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "e_ok"
+          }
+        ]
+      },
+      {
+        "id": "e_fix",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "環境を整えてから移乗してください。"
+          }
+        }
+      },
+      {
+        "id": "e_assist",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "全介助・2人介助・福祉用具（スライディングボード・リフト）の使用を施設の基準で判断してください。"
+          }
+        }
+      },
+      {
+        "id": "e_caution",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "無理をせず中止・休憩し、看護職へ報告してください。"
+          }
+        }
+      },
+      {
+        "id": "e_ok",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "見守り・声かけをしながら移乗してください。"
+          }
+        }
+      }
+    ]
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

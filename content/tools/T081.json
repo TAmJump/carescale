@@ -3,19 +3,19 @@
   "slug": "t081",
   "category": "nutrition",
   "type": "TABLE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "食事摂取量観察"
   },
   "summary": {
-    "ja": "評価用語・観察項目"
+    "ja": "食事摂取量の記録のしかた"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,67 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "nutrition"
+  "icon": "nutrition",
+  "table": {
+    "columns": [
+      {
+        "ja": "記録"
+      },
+      {
+        "ja": "目安"
+      }
+    ],
+    "rows": [
+      [
+        "10割",
+        "全量摂取"
+      ],
+      [
+        "8割",
+        "ほとんど食べた"
+      ],
+      [
+        "5割",
+        "半分程度"
+      ],
+      [
+        "3割",
+        "少し食べた"
+      ],
+      [
+        "0割",
+        "食べなかった"
+      ]
+    ],
+    "note": {
+      "ja": "主食・副食（おかず）を分けて記録し、水分量（mL）も記録する。3日以上5割未満が続く場合や体重減少は報告。"
+    }
+  },
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

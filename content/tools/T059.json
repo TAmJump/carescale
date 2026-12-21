@@ -3,21 +3,102 @@
   "slug": "t059",
   "category": "rehab",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "MMT"
   },
   "summary": {
-    "ja": "筋力評価・訓練者向け"
+    "ja": "徒手筋力テスト（MMT）の段階"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "mmt",
+      "label": {
+        "ja": "筋力の段階"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "5",
+          "label": {
+            "ja": "5（Normal）強い抵抗に抗して全可動域を動かせる"
+          },
+          "score": 5
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4（Good）ある程度の抵抗に抗して動かせる"
+          },
+          "score": 4
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3（Fair）重力に抗して全可動域を動かせる"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2（Poor）重力を除けば全可動域を動かせる"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1（Trace）筋の収縮は見られるが関節は動かない"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0（Zero）筋の収縮も見られない"
+          },
+          "score": 0
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "正常"
+        },
+        "level": "info",
+        "min": 5,
+        "max": 5
+      },
+      {
+        "label": {
+          "ja": "抗重力位で動かせる"
+        },
+        "level": "caution",
+        "min": 3,
+        "max": 4
+      },
+      {
+        "label": {
+          "ja": "抗重力位で動かせない"
+        },
+        "level": "alert",
+        "min": 0,
+        "max": 2
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -37,7 +118,19 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "3",
+      "values": {
+        "mmt": "3"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 3,
+        "label": "抗重力位で動かせる"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "日本リハビリテーション医学会／原著／利用条件",
@@ -45,5 +138,32 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "rom"
+  "icon": "rom",
+  "cautions": [
+    {
+      "ja": "評価は訓練を受けた職種が、部位ごとに原典の肢位・手順で行います。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

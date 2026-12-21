@@ -2,22 +2,45 @@
   "id": "T064",
   "slug": "t064",
   "category": "rehab",
-  "type": "CALC",
-  "status": "draft",
+  "type": "TABLE",
+  "status": "review",
   "title": {
     "ja": "Timed Up and Go"
   },
   "summary": {
-    "ja": "条件と測定値、適用条件"
+    "ja": "立ち上がり・歩行・方向転換の速さを測る（Timed Up and Go）"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "sec",
+      "label": {
+        "ja": "所要時間"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "秒",
+      "min": 1,
+      "max": 300,
+      "unknownAllowed": false,
+      "naAllowed": false,
+      "step": 0.1
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "named",
+    "name": "product",
+    "args": {
+      "a": "sec",
+      "b": "sec"
+    },
+    "decimals": 1,
+    "unit": "秒",
+    "bands": [],
     "validated": false
   },
   "assets": [],
@@ -45,5 +68,61 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "adl"
+  "icon": "adl",
+  "observationPoints": [
+    {
+      "ja": "いすから立ち上がり、3m先の目印を回って戻り、座るまでの時間を測る"
+    },
+    {
+      "ja": "普段の歩行速度で行う。杖などの補助具は普段どおり使用"
+    }
+  ],
+  "table": {
+    "columns": [
+      {
+        "ja": "所要時間"
+      },
+      {
+        "ja": "目安"
+      }
+    ],
+    "rows": [
+      [
+        "10秒未満",
+        "自立した移動の目安"
+      ],
+      [
+        "13.5秒以上",
+        "転倒リスクが高い目安（地域在住高齢者）"
+      ],
+      [
+        "20秒以上",
+        "移動に介助が必要なことが多い"
+      ]
+    ],
+    "note": {
+      "ja": "カットオフ値は対象・文献により異なります。"
+    }
+  },
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

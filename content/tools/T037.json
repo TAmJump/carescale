@@ -3,12 +3,12 @@
   "slug": "t037",
   "category": "neuro",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "AVPU"
   },
   "summary": {
-    "ja": "意識評価参照"
+    "ja": "4段階で意識を素早く確認する（AVPU）"
   },
   "roles": [
     "care",
@@ -16,10 +16,96 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "avpu",
+      "label": {
+        "ja": "反応"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "A",
+          "label": {
+            "ja": "A 意識清明（Alert）"
+          }
+        },
+        {
+          "value": "V",
+          "label": {
+            "ja": "V 声に反応（Voice）"
+          }
+        },
+        {
+          "value": "P",
+          "label": {
+            "ja": "P 痛みに反応（Pain）"
+          }
+        },
+        {
+          "value": "U",
+          "label": {
+            "ja": "U 反応なし（Unresponsive）"
+          }
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "decision-table",
+    "rules": [
+      {
+        "when": {
+          "avpu": "A"
+        },
+        "result": {
+          "label": {
+            "ja": "A：意識清明"
+          },
+          "level": "info"
+        }
+      },
+      {
+        "when": {
+          "avpu": "V"
+        },
+        "result": {
+          "label": {
+            "ja": "V：声に反応"
+          },
+          "level": "alert"
+        }
+      },
+      {
+        "when": {
+          "avpu": "P"
+        },
+        "result": {
+          "label": {
+            "ja": "P：痛みに反応"
+          },
+          "level": "alert"
+        }
+      },
+      {
+        "when": {
+          "avpu": "U"
+        },
+        "result": {
+          "label": {
+            "ja": "U：反応なし"
+          },
+          "level": "alert",
+          "note": {
+            "ja": "呼吸・脈を確認し、直ちに緊急手順へ"
+          }
+        }
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -39,7 +125,18 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "U",
+      "values": {
+        "avpu": "U"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "U：反応なし"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "GCS公式／日本のJCS資料／脳卒中・神経関連学会",
@@ -47,5 +144,27 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "brain"
+  "icon": "brain",
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

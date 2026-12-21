@@ -3,12 +3,12 @@
   "slug": "t032",
   "category": "circulation",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "末梢循環の観察"
   },
   "summary": {
-    "ja": "皮膚・毛細血管等の観察"
+    "ja": "末梢循環の観察（毛細血管再充満時間など）"
   },
   "roles": [
     "care",
@@ -16,7 +16,7 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -47,5 +47,112 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "circulation"
+  "icon": "circulation",
+  "flow": {
+    "start": "q1",
+    "nodes": [
+      {
+        "id": "q1",
+        "text": {
+          "ja": "爪の先を5秒押して離し、色が戻るまでの時間（CRT）は？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "2秒以内"
+            },
+            "next": "q2"
+          },
+          {
+            "label": {
+              "ja": "2秒を超える"
+            },
+            "next": "e_alert"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": {
+          "ja": "手足が冷たい・色が悪い（蒼白・紫色）・脈が触れにくいですか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "e_caution"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "e_ok"
+          }
+        ]
+      },
+      {
+        "id": "e_alert",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "末梢循環の低下の可能性。バイタルを確認し、看護職・医師へ報告してください。"
+          }
+        }
+      },
+      {
+        "id": "e_caution",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "左右差・範囲を確認し、看護職へ報告してください。"
+          }
+        }
+      },
+      {
+        "id": "e_ok",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "観察を続けてください。"
+          }
+        }
+      }
+    ]
+  },
+  "observationPoints": [
+    {
+      "ja": "室温が低い・高齢者ではCRTが延びることがある"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

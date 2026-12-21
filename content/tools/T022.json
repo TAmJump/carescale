@@ -3,12 +3,12 @@
   "slug": "t022",
   "category": "excretion",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "脱水の観察"
   },
   "summary": {
-    "ja": "複数所見・専門職確認"
+    "ja": "脱水を疑うサインの確認"
   },
   "roles": [
     "care",
@@ -16,7 +16,7 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -47,5 +47,165 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "excretion"
+  "icon": "excretion",
+  "flow": {
+    "start": "q1",
+    "nodes": [
+      {
+        "id": "q1",
+        "text": {
+          "ja": "意識がぼんやりしている、呼びかけへの反応が鈍いですか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "q2"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": {
+          "ja": "口の中・舌・わきの下が乾いていますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "q3"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "q4"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": {
+          "ja": "尿量が減っている、尿の色が濃い、または脈が速いですか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "e_alert2"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "e_caution"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": {
+          "ja": "水分摂取量が少ない、下痢・嘔吐・発熱がありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "e_caution"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "e_ok"
+          }
+        ]
+      },
+      {
+        "id": "e_alert",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "速やかに看護職・医師へ報告し、施設の緊急手順に従ってください。"
+          }
+        }
+      },
+      {
+        "id": "e_alert2",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "脱水の可能性があります。看護職へ報告し、バイタル・尿量を確認してください。"
+          }
+        }
+      },
+      {
+        "id": "e_caution",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "水分摂取量・尿量を記録し、看護職へ相談してください。"
+          }
+        }
+      },
+      {
+        "id": "e_ok",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "観察を続けてください。高齢者はのどの渇きを感じにくいことに注意。"
+          }
+        }
+      }
+    ]
+  },
+  "cautions": [
+    {
+      "ja": "この表示だけで診断・重症度・治療を決めないでください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

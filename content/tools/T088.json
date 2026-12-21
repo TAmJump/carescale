@@ -3,25 +3,476 @@
   "slug": "t088",
   "category": "special",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "MMSE"
   },
   "summary": {
-    "ja": "商用許諾必須・未取得は非公開"
+    "ja": "認知機能の評価（MMSE）。11領域・30点満点"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "t",
+      "label": {
+        "ja": "時間の見当識（5点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "5",
+          "label": {
+            "ja": "5点"
+          },
+          "score": 5
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4点"
+          },
+          "score": 4
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3点"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "p",
+      "label": {
+        "ja": "場所の見当識（5点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "5",
+          "label": {
+            "ja": "5点"
+          },
+          "score": 5
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4点"
+          },
+          "score": 4
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3点"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "reg",
+      "label": {
+        "ja": "記銘（3点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "3",
+          "label": {
+            "ja": "3点"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "att",
+      "label": {
+        "ja": "注意と計算（5点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "5",
+          "label": {
+            "ja": "5点"
+          },
+          "score": 5
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4点"
+          },
+          "score": 4
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3点"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "rec",
+      "label": {
+        "ja": "再生（3点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "3",
+          "label": {
+            "ja": "3点"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "label": {
+        "ja": "呼称（2点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "rep",
+      "label": {
+        "ja": "復唱（1点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "cmd",
+      "label": {
+        "ja": "3段階の口頭命令（3点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "3",
+          "label": {
+            "ja": "3点"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "label": {
+        "ja": "書字命令（読む）（1点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "write",
+      "label": {
+        "ja": "文を書く（1点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "copy",
+      "label": {
+        "ja": "図形の模写（1点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "28点以上"
+        },
+        "level": "info",
+        "min": 28,
+        "max": 30
+      },
+      {
+        "label": {
+          "ja": "24〜27点：軽度認知障害の疑いを含む範囲"
+        },
+        "level": "caution",
+        "min": 24,
+        "max": 27
+      },
+      {
+        "label": {
+          "ja": "23点以下：認知症の疑い"
+        },
+        "level": "caution",
+        "min": 0,
+        "max": 23,
+        "note": {
+          "ja": "診断ではありません。医師による評価が必要"
+        }
+      }
+    ],
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T088-1"
+  ],
   "sourceCandidates": "各原著／関連学会／公式ライセンス",
   "rights": {
     "status": "pending",
@@ -37,7 +488,49 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "30",
+      "values": {
+        "t": "5",
+        "p": "5",
+        "reg": "3",
+        "att": "5",
+        "rec": "3",
+        "name": "2",
+        "rep": "1",
+        "cmd": "3",
+        "read": "1",
+        "write": "1",
+        "copy": "1"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 30
+      }
+    },
+    {
+      "name": "23",
+      "values": {
+        "t": "4",
+        "p": "4",
+        "reg": "3",
+        "att": "2",
+        "rec": "1",
+        "name": "2",
+        "rep": "1",
+        "cmd": "3",
+        "read": "1",
+        "write": "1",
+        "copy": "1"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 23,
+        "label": "23点以下：認知症の疑い"
+      }
+    }
+  ],
   "ledger": {
     "status": "許諾照会",
     "holder": "PAR",
@@ -50,5 +543,34 @@
     "action": "MMSEの版、日本語版の権利元、電子化許諾を照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "communication"
+  "icon": "communication",
+  "cautions": [
+    {
+      "ja": "MMSEは著作権で保護されています（PAR社）。公式の検査用紙・質問文は許諾後に使用します。ここでは領域ごとの点数の集計のみ。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [
+      "REF-T088-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

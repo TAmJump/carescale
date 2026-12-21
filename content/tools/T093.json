@@ -3,22 +3,179 @@
   "slug": "t093",
   "category": "special",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "高齢者フレイル観察"
   },
   "summary": {
-    "ja": "承認済みスケール"
+    "ja": "フレイルの判定（日本版CHS基準：J-CHS 2020）。5項目"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "wt",
+      "label": {
+        "ja": "体重減少：6か月で2kg以上の（意図しない）体重減少"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "該当"
+          },
+          "score": 1
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "該当しない"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "grip",
+      "label": {
+        "ja": "筋力低下：握力 男性28kg未満、女性18kg未満"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "該当"
+          },
+          "score": 1
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "該当しない"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "fatigue",
+      "label": {
+        "ja": "疲労感：（ここ2週間）わけもなく疲れたような感じがする"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "該当"
+          },
+          "score": 1
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "該当しない"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "gait",
+      "label": {
+        "ja": "歩行速度：通常歩行速度 1.0m/秒 未満"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "該当"
+          },
+          "score": 1
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "該当しない"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "act",
+      "label": {
+        "ja": "身体活動：軽い運動・体操、定期的な運動・スポーツのいずれもしていない"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "該当"
+          },
+          "score": 1
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "該当しない"
+          },
+          "score": 0
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "0項目：健常"
+        },
+        "level": "info",
+        "min": 0,
+        "max": 0
+      },
+      {
+        "label": {
+          "ja": "1〜2項目：プレフレイル"
+        },
+        "level": "caution",
+        "min": 1,
+        "max": 2
+      },
+      {
+        "label": {
+          "ja": "3項目以上：フレイル"
+        },
+        "level": "alert",
+        "min": 3,
+        "max": 5
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -38,12 +195,65 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "0",
+      "values": {
+        "wt": "no",
+        "grip": "no",
+        "fatigue": "no",
+        "gait": "no",
+        "act": "no"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0,
+        "label": "0項目：健常"
+      }
+    },
+    {
+      "name": "3",
+      "values": {
+        "wt": "yes",
+        "grip": "yes",
+        "fatigue": "yes",
+        "gait": "no",
+        "act": "no"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 3,
+        "label": "3項目以上：フレイル"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "各原著／関連学会／公式ライセンス",
     "links": [],
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
   }
 }

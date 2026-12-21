@@ -3,22 +3,174 @@
   "slug": "t063",
   "category": "rehab",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "転倒リスク評価"
   },
   "summary": {
-    "ja": "承認スケール・対象限定"
+    "ja": "転倒のリスクを5つの質問で確認する（転倒スコア：FRI-5）"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "fell",
+      "label": {
+        "ja": "過去1年に転んだことがある"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "はい"
+          },
+          "score": 5
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "いいえ"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "slow",
+      "label": {
+        "ja": "歩く速度が遅くなったと思う"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "はい"
+          },
+          "score": 2
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "いいえ"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "cane",
+      "label": {
+        "ja": "杖を使っている"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "はい"
+          },
+          "score": 2
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "いいえ"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "label": {
+        "ja": "背中が丸くなってきた"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "はい"
+          },
+          "score": 2
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "いいえ"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "meds",
+      "label": {
+        "ja": "毎日5種類以上の薬を飲んでいる"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "はい"
+          },
+          "score": 2
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "いいえ"
+          },
+          "score": 0
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "転倒リスク 低い〜中等度"
+        },
+        "level": "info",
+        "min": 0,
+        "max": 5
+      },
+      {
+        "label": {
+          "ja": "転倒リスク 高い"
+        },
+        "level": "alert",
+        "min": 6,
+        "max": 13,
+        "note": {
+          "ja": "転倒予防の対策を検討してください"
+        }
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -38,7 +190,51 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "0",
+      "values": {
+        "fell": "no",
+        "slow": "no",
+        "cane": "no",
+        "back": "no",
+        "meds": "no"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0
+      }
+    },
+    {
+      "name": "13",
+      "values": {
+        "fell": "yes",
+        "slow": "yes",
+        "cane": "yes",
+        "back": "yes",
+        "meds": "yes"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 13,
+        "label": "転倒リスク 高い"
+      }
+    },
+    {
+      "name": "6",
+      "values": {
+        "fell": "yes",
+        "slow": "no",
+        "cane": "no",
+        "back": "no",
+        "meds": "no"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 5
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "日本リハビリテーション医学会／原著／利用条件",
@@ -46,5 +242,27 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "adl"
+  "icon": "adl",
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

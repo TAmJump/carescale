@@ -3,25 +3,176 @@
   "slug": "t090",
   "category": "special",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "4AT"
   },
   "summary": {
-    "ja": "版と利用条件の確認"
+    "ja": "せん妄と認知機能障害のスクリーニング（4AT）。12点満点"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "alert",
+      "label": {
+        "ja": "1 覚醒度"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "正常（完全に覚醒・不穏なし）"
+          },
+          "score": 0
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "明らかに異常（眠そう・興奮）"
+          },
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "amt4",
+      "label": {
+        "ja": "2 AMT4（年齢・生年月日・場所・今年）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "間違いなし"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1つ間違い"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2つ以上間違い・答えられない"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "att",
+      "label": {
+        "ja": "3 注意（12月から逆に月を言う）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "7つ以上正しく言える"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "始めるが7つ未満・途中で拒否"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "実施できない（具合が悪い・眠いなど）"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "acute",
+      "label": {
+        "ja": "4 急性の変化または変動"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "あり"
+          },
+          "score": 4
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "0点：せん妄・重度の認知障害の可能性は低い"
+        },
+        "level": "info",
+        "min": 0,
+        "max": 0
+      },
+      {
+        "label": {
+          "ja": "1〜3点：認知障害の可能性"
+        },
+        "level": "caution",
+        "min": 1,
+        "max": 3
+      },
+      {
+        "label": {
+          "ja": "4点以上：せん妄の可能性（認知障害の有無を問わず）"
+        },
+        "level": "alert",
+        "min": 4,
+        "max": 12,
+        "note": {
+          "ja": "医師・看護職へ報告"
+        }
+      }
+    ],
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T090-1",
+    "REF-T090-2"
+  ],
   "sourceCandidates": "各原著／関連学会／公式ライセンス",
   "rights": {
     "status": "pending",
@@ -37,7 +188,49 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "0",
+      "values": {
+        "alert": "0",
+        "amt4": "0",
+        "att": "0",
+        "acute": "0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0
+      }
+    },
+    {
+      "name": "4",
+      "values": {
+        "alert": "0",
+        "amt4": "0",
+        "att": "0",
+        "acute": "4"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 4,
+        "label": "4点以上：せん妄の可能性（認知障害の有無を問わず）"
+      }
+    },
+    {
+      "name": "2",
+      "values": {
+        "alert": "0",
+        "amt4": "1",
+        "att": "1",
+        "acute": "0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 2,
+        "label": "1〜3点：認知障害の可能性"
+      }
+    }
+  ],
   "ledger": {
     "status": "条件付き利用候補",
     "holder": "4AT開発者",
@@ -54,5 +247,35 @@
     "action": "CC BY 4.0。日本語公式掲載版、原版/翻訳者の帰属・変更・ライセンス表示を確認。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "communication"
+  "icon": "communication",
+  "cautions": [
+    {
+      "ja": "4AT（www.the4at.com）CC BY 4.0。日本語版の帰属表示を行います。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [
+      "REF-T090-1",
+      "REF-T090-2"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

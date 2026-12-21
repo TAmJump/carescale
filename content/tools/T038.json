@@ -3,26 +3,105 @@
   "slug": "t038",
   "category": "neuro",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "ACVPU"
   },
   "summary": {
-    "ja": "新規混乱を含む基準"
+    "ja": "AVPUに「新たな混乱（C）」を加えた意識の確認（NEWS2で使用）"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "acvpu",
+      "label": {
+        "ja": "反応"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "A",
+          "label": {
+            "ja": "A 意識清明"
+          }
+        },
+        {
+          "value": "C",
+          "label": {
+            "ja": "C 新たな混乱・見当識障害"
+          }
+        },
+        {
+          "value": "V",
+          "label": {
+            "ja": "V 声に反応"
+          }
+        },
+        {
+          "value": "P",
+          "label": {
+            "ja": "P 痛みに反応"
+          }
+        },
+        {
+          "value": "U",
+          "label": {
+            "ja": "U 反応なし"
+          }
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "decision-table",
+    "rules": [
+      {
+        "when": {
+          "acvpu": "A"
+        },
+        "result": {
+          "label": {
+            "ja": "A：意識清明"
+          },
+          "level": "info"
+        }
+      },
+      {
+        "when": {
+          "acvpu": {
+            "in": [
+              "C",
+              "V",
+              "P",
+              "U"
+            ]
+          }
+        },
+        "result": {
+          "label": {
+            "ja": "C/V/P/U：NEWS2で3点"
+          },
+          "level": "alert",
+          "note": {
+            "ja": "新たな混乱も重要なサイン。報告してください"
+          }
+        }
+      }
+    ],
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T038-1"
+  ],
   "sourceCandidates": "GCS公式／日本のJCS資料／脳卒中・神経関連学会",
   "rights": {
     "status": "pending",
@@ -38,7 +117,18 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "C",
+      "values": {
+        "acvpu": "C"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "C/V/P/U：NEWS2で3点"
+      }
+    }
+  ],
   "ledger": {
     "status": "条件付き利用候補",
     "holder": "RCP NEWS2",
@@ -50,5 +140,29 @@
     ],
     "action": "ACVPUの定義を参照。図表の帰属・改変不可等の条件を遵守。",
     "updatedAt": "2026-12-21"
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [
+      "REF-T038-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
   }
 }

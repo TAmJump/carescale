@@ -3,19 +3,19 @@
   "slug": "t067",
   "category": "rehab",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "関節拘縮の観察"
   },
   "summary": {
-    "ja": "観察部位"
+    "ja": "関節拘縮の観察ポイント"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,62 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "rom"
+  "icon": "rom",
+  "table": {
+    "columns": [
+      {
+        "ja": "観察項目"
+      },
+      {
+        "ja": "ポイント"
+      }
+    ],
+    "rows": [
+      [
+        "部位",
+        "肩・肘・手指・股・膝・足など"
+      ],
+      [
+        "可動域",
+        "動かせる範囲（角度）・左右差"
+      ],
+      [
+        "痛み",
+        "動かすときの痛み・表情"
+      ],
+      [
+        "皮膚",
+        "拘縮部の皮膚の重なり・湿潤・圧迫"
+      ],
+      [
+        "日常生活への影響",
+        "更衣・清拭・排泄介助のしにくさ"
+      ]
+    ],
+    "note": {
+      "ja": "無理に動かすと骨折・痛みの原因になります。可動域訓練はリハビリ職・看護職の指示に従ってください。"
+    }
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

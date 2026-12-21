@@ -3,21 +3,158 @@
   "slug": "t089",
   "category": "special",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "CAM"
   },
   "summary": {
-    "ja": "せん妄スクリーニング・研修条件"
+    "ja": "せん妄のスクリーニング（CAM）。4つの特徴の組み合わせで判定する"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "f1",
+      "label": {
+        "ja": "特徴1：急性発症または症状の変動"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "あり"
+          }
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "なし"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "label": {
+        "ja": "特徴2：注意力の欠如"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "あり"
+          }
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "なし"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "label": {
+        "ja": "特徴3：思考の解体（まとまりのない会話）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "あり"
+          }
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "なし"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "label": {
+        "ja": "特徴4：意識レベルの変化（清明以外）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": {
+            "ja": "あり"
+          }
+        },
+        {
+          "value": "no",
+          "label": {
+            "ja": "なし"
+          }
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "decision-table",
+    "rules": [
+      {
+        "when": {
+          "f1": "yes",
+          "f2": "yes",
+          "f3": "yes"
+        },
+        "result": {
+          "label": {
+            "ja": "せん妄の可能性あり（CAM陽性）"
+          },
+          "level": "alert",
+          "note": {
+            "ja": "医師・看護職へ報告"
+          }
+        }
+      },
+      {
+        "when": {
+          "f1": "yes",
+          "f2": "yes",
+          "f4": "yes"
+        },
+        "result": {
+          "label": {
+            "ja": "せん妄の可能性あり（CAM陽性）"
+          },
+          "level": "alert",
+          "note": {
+            "ja": "医師・看護職へ報告"
+          }
+        }
+      }
+    ],
+    "otherwise": {
+      "label": {
+        "ja": "CAM陰性"
+      },
+      "level": "info"
+    },
     "validated": false
   },
   "assets": [],
@@ -37,7 +174,47 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "pos3",
+      "values": {
+        "f1": "yes",
+        "f2": "yes",
+        "f3": "yes",
+        "f4": "no"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "せん妄の可能性あり（CAM陽性）"
+      }
+    },
+    {
+      "name": "pos4",
+      "values": {
+        "f1": "yes",
+        "f2": "yes",
+        "f3": "no",
+        "f4": "yes"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "せん妄の可能性あり（CAM陽性）"
+      }
+    },
+    {
+      "name": "neg",
+      "values": {
+        "f1": "yes",
+        "f2": "no",
+        "f3": "yes",
+        "f4": "yes"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "CAM陰性"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "各原著／関連学会／公式ライセンス",
@@ -45,5 +222,32 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "communication"
+  "icon": "communication",
+  "cautions": [
+    {
+      "ja": "特徴1と2があり、かつ3または4がある場合に陽性。評価は研修を受けた者が行います。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

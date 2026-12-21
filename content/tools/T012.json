@@ -3,19 +3,19 @@
   "slug": "t012",
   "category": "skin",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "熱傷深達度"
   },
   "summary": {
-    "ja": "深達度の参照、画像のみで断定不可"
+    "ja": "熱傷の深さ（深達度）の目安"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,82 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "emergency"
+  "icon": "emergency",
+  "table": {
+    "columns": [
+      {
+        "ja": "深達度"
+      },
+      {
+        "ja": "外観"
+      },
+      {
+        "ja": "痛み"
+      },
+      {
+        "ja": "治癒の目安"
+      }
+    ],
+    "rows": [
+      [
+        "Ⅰ度（表皮熱傷）",
+        "発赤・水疱なし",
+        "あり",
+        "数日"
+      ],
+      [
+        "浅達性Ⅱ度",
+        "水疱・水疱底は赤い",
+        "強い",
+        "1〜2週間"
+      ],
+      [
+        "深達性Ⅱ度",
+        "水疱・水疱底は白っぽい",
+        "鈍い",
+        "3〜4週間・瘢痕が残りやすい"
+      ],
+      [
+        "Ⅲ度",
+        "白色・黒色・革のように硬い",
+        "ほとんどない",
+        "自然治癒は難しい"
+      ]
+    ]
+  },
+  "limits": [
+    {
+      "ja": "受傷直後は深さが判断しにくく、時間とともに変化します"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "広い範囲・顔・手・陰部・気道熱傷の疑い・化学熱傷・電撃傷は、施設の手順に従い速やかに医師・救急へ。"
+    },
+    {
+      "ja": "この表示だけで診断・重症度・治療を決めないでください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

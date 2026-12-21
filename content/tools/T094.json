@@ -3,19 +3,19 @@
   "slug": "t094",
   "category": "special",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "終末期の観察"
   },
   "summary": {
-    "ja": "苦痛・状態変化の観察のみ"
+    "ja": "終末期に見られる変化と観察のポイント"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -45,5 +45,67 @@
     "links": [],
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
+  },
+  "table": {
+    "columns": [
+      {
+        "ja": "変化"
+      },
+      {
+        "ja": "観察のポイント"
+      }
+    ],
+    "rows": [
+      [
+        "呼吸",
+        "下顎呼吸・無呼吸の間隔・喉のゴロゴロ音"
+      ],
+      [
+        "循環",
+        "手足の冷感・チアノーゼ・脈が触れにくい・尿量の減少"
+      ],
+      [
+        "意識",
+        "眠っている時間が長くなる・呼びかけへの反応"
+      ],
+      [
+        "苦痛",
+        "表情・うめき声・体動・せん妄"
+      ],
+      [
+        "口腔・皮膚",
+        "口の乾燥・皮膚の変化"
+      ]
+    ],
+    "note": {
+      "ja": "本人・家族の意向と事前の話し合い（ACP）に沿って対応します。"
+    }
+  },
+  "cautions": [
+    {
+      "ja": "苦痛の増強、急な変化、家族の希望があるときは看護職・医師へ連絡してください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
   }
 }

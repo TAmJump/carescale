@@ -16,7 +16,7 @@ const readDir = (d: string) =>
 const errors: string[] = [];
 const included: Tool[] = [];
 const excluded: string[] = [];
-const files = [...readDir(path.join(root, "content/tools")), ...(mode === "demo" ? readDir(path.join(root, "content/demo")) : [])];
+const files = [...readDir(path.join(root, "content/tools")), ];
 const ids = new Set<string>();
 
 for (const { f, raw } of files) {
@@ -29,7 +29,7 @@ for (const { f, raw } of files) {
   const publishable =
     t.status === "published" && canDisplay(t) && t.rights.status !== "pending" && t.rights.status !== "denied" &&
     (!scored || t.formula.validated) && t.assets.every((a) => a.approvalId && a.clinicalReviewed);
-  const ok = publishable || (mode === "demo" && t.status === "demo");
+  const ok = publishable || (mode === "demo" && (t.status === "demo" || t.status === "review"));
   if (!ok) { excluded.push(`${t.id}(${t.status})`); continue; }
   if (scored && t.testCases.length === 0) errors.push(`${t.id}: 判定系ツールにゴールデンケースがありません`);
   const fails = runTestCases(t);
@@ -61,4 +61,4 @@ const manifest = {
 const out = path.join(root, "apps/web/public/content");
 fs.mkdirSync(out, { recursive: true });
 fs.writeFileSync(path.join(out, "manifest.json"), JSON.stringify(manifest));
-console.log(`✓ content (${mode}): ${included.length} tools published, ${excluded.length} withheld (draft/未承認)`);
+console.log(`✓ content (${mode}): ${included.length} tools included, ${excluded.length} withheld`);

@@ -3,21 +3,57 @@
   "slug": "t055",
   "category": "lab",
   "type": "CALC",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "輸液速度換算"
   },
   "summary": {
-    "ja": "単位換算のみ"
+    "ja": "1時間あたりの輸液量（mL/時）を計算する"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "vol",
+      "label": {
+        "ja": "輸液量"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "mL",
+      "min": 1,
+      "max": 5000,
+      "unknownAllowed": false,
+      "naAllowed": false
+    },
+    {
+      "id": "hrs",
+      "label": {
+        "ja": "投与時間"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "時間",
+      "min": 0.5,
+      "max": 48,
+      "unknownAllowed": false,
+      "naAllowed": false,
+      "step": 0.5
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "named",
+    "name": "flowRate",
+    "args": {
+      "volumeMl": "vol",
+      "hours": "hrs"
+    },
+    "decimals": 1,
+    "unit": "mL/時",
+    "bands": [],
     "validated": false
   },
   "assets": [],
@@ -37,7 +73,30 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "1000/24",
+      "values": {
+        "vol": 1000,
+        "hrs": 24
+      },
+      "expect": {
+        "status": "ok",
+        "score": 41.7
+      }
+    },
+    {
+      "name": "500/4",
+      "values": {
+        "vol": 500,
+        "hrs": 4
+      },
+      "expect": {
+        "status": "ok",
+        "score": 125
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "JCCLS／採血関連ガイドライン／PMDA／機器添付文書",
@@ -45,5 +104,39 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "infusion"
+  "icon": "infusion",
+  "observationPoints": [
+    {
+      "ja": "計算式：輸液量（mL）÷ 時間（時）"
+    },
+    {
+      "ja": "例：1,000mL を24時間 → 約41.7 mL/時"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "投与量・速度は医師の指示によります。輸液ポンプの設定はダブルチェックしてください。"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

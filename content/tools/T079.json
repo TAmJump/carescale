@@ -3,26 +3,112 @@
   "slug": "t079",
   "category": "nutrition",
   "type": "CALC",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "BMI"
   },
   "summary": {
-    "ja": "成人の単位換算、適用限界"
+    "ja": "BMI（体格指数）を計算する"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "wt",
+      "label": {
+        "ja": "体重"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "kg",
+      "min": 1,
+      "max": 300,
+      "unknownAllowed": false,
+      "naAllowed": false,
+      "step": 0.1
+    },
+    {
+      "id": "ht",
+      "label": {
+        "ja": "身長"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "cm",
+      "min": 50,
+      "max": 250,
+      "unknownAllowed": false,
+      "naAllowed": false,
+      "step": 0.1
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "named",
+    "name": "bmi",
+    "args": {
+      "weightKg": "wt",
+      "heightCm": "ht"
+    },
+    "decimals": 1,
+    "unit": "kg/m²",
+    "bands": [
+      {
+        "label": {
+          "ja": "低体重（18.5未満）"
+        },
+        "level": "caution",
+        "max": 18.49
+      },
+      {
+        "label": {
+          "ja": "普通体重（18.5以上25未満）"
+        },
+        "level": "info",
+        "min": 18.5,
+        "max": 24.99
+      },
+      {
+        "label": {
+          "ja": "肥満（1度）"
+        },
+        "level": "caution",
+        "min": 25,
+        "max": 29.99
+      },
+      {
+        "label": {
+          "ja": "肥満（2度）"
+        },
+        "level": "caution",
+        "min": 30,
+        "max": 34.99
+      },
+      {
+        "label": {
+          "ja": "肥満（3度）"
+        },
+        "level": "alert",
+        "min": 35,
+        "max": 39.99
+      },
+      {
+        "label": {
+          "ja": "肥満（4度）"
+        },
+        "level": "alert",
+        "min": 40
+      }
+    ],
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T079-1"
+  ],
   "sourceCandidates": "MNA公式／摂食嚥下関連学会／各スケール権利元",
   "rights": {
     "status": "pending",
@@ -38,7 +124,32 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "22",
+      "values": {
+        "wt": 63.6,
+        "ht": 170
+      },
+      "expect": {
+        "status": "ok",
+        "score": 22,
+        "label": "普通体重（18.5以上25未満）"
+      }
+    },
+    {
+      "name": "17.6",
+      "values": {
+        "wt": 45,
+        "ht": 160
+      },
+      "expect": {
+        "status": "ok",
+        "score": 17.6,
+        "label": "低体重（18.5未満）"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典確認済・条件未確認",
     "holder": "CDC",
@@ -51,5 +162,36 @@
     "action": "BMIの公知計算式を独自UIで計算。日本の対象別解釈・表示基準は別途監修。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "nutrition"
+  "icon": "nutrition",
+  "observationPoints": [
+    {
+      "ja": "計算式：体重（kg）÷ 身長（m）÷ 身長（m）"
+    },
+    {
+      "ja": "日本肥満学会の判定基準。高齢者では目標とするBMIの範囲が異なる"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [
+      "REF-T079-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

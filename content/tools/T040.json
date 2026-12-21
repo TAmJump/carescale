@@ -3,12 +3,12 @@
   "slug": "t040",
   "category": "neuro",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "FAST"
   },
   "summary": {
-    "ja": "脳卒中に関する観察・緊急確認"
+    "ja": "脳卒中を疑うサインの確認（FAST）"
   },
   "roles": [
     "care",
@@ -16,14 +16,16 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T040-1"
+  ],
   "sourceCandidates": "GCS公式／日本のJCS資料／脳卒中・神経関連学会",
   "rights": {
     "status": "pending",
@@ -52,5 +54,118 @@
     "action": "国内版の報告・緊急連絡プロトコルを監修確認。公式図版の使用条件は別途確認。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "brain"
+  "icon": "brain",
+  "flow": {
+    "start": "f",
+    "nodes": [
+      {
+        "id": "f",
+        "text": {
+          "ja": "Face：顔の片側が下がる・ゆがむ？（「イー」と笑ってもらう）"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "a"
+          }
+        ]
+      },
+      {
+        "id": "a",
+        "text": {
+          "ja": "Arm：両腕を前に上げると片方が下がる？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "s"
+          }
+        ]
+      },
+      {
+        "id": "s",
+        "text": {
+          "ja": "Speech：言葉が出にくい・ろれつが回らない？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "e_ok"
+          }
+        ]
+      },
+      {
+        "id": "e_alert",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "Time：発症（最後に普段どおりだった）時刻を確認し、直ちに救急要請・施設の緊急手順へ。"
+          }
+        }
+      },
+      {
+        "id": "e_ok",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "FASTのサインはありません。めまい・視覚の異常があればBE-FASTも確認してください。"
+          }
+        }
+      }
+    ]
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [
+      "REF-T040-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

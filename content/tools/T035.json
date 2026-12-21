@@ -3,12 +3,12 @@
   "slug": "t035",
   "category": "neuro",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "JCS"
   },
   "summary": {
-    "ja": "意識状態の参照"
+    "ja": "日本で広く使われる意識レベルの評価（JCS：3-3-9度方式）"
   },
   "roles": [
     "care",
@@ -16,14 +16,139 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "jcs",
+      "label": {
+        "ja": "意識レベル"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 意識清明"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "Ⅰ-1 だいたい清明だが、今ひとつはっきりしない"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "Ⅰ-2 見当識障害がある"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "Ⅰ-3 自分の名前・生年月日が言えない"
+          },
+          "score": 3
+        },
+        {
+          "value": "10",
+          "label": {
+            "ja": "Ⅱ-10 普通の呼びかけで容易に開眼する"
+          },
+          "score": 10
+        },
+        {
+          "value": "20",
+          "label": {
+            "ja": "Ⅱ-20 大きな声または体をゆさぶることにより開眼する"
+          },
+          "score": 20
+        },
+        {
+          "value": "30",
+          "label": {
+            "ja": "Ⅱ-30 痛み刺激を加えつつ呼びかけをくり返すと、かろうじて開眼する"
+          },
+          "score": 30
+        },
+        {
+          "value": "100",
+          "label": {
+            "ja": "Ⅲ-100 痛み刺激に対し、払いのけるような動作をする"
+          },
+          "score": 100
+        },
+        {
+          "value": "200",
+          "label": {
+            "ja": "Ⅲ-200 痛み刺激で少し手足を動かしたり顔をしかめる"
+          },
+          "score": 200
+        },
+        {
+          "value": "300",
+          "label": {
+            "ja": "Ⅲ-300 痛み刺激に反応しない"
+          },
+          "score": 300
+        }
+      ],
+      "help": {
+        "ja": "付記：R（不穏）、I（失禁）、A（自発性喪失）"
+      }
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "意識清明"
+        },
+        "level": "info",
+        "min": 0,
+        "max": 0
+      },
+      {
+        "label": {
+          "ja": "Ⅰ桁：刺激しないでも覚醒している"
+        },
+        "level": "caution",
+        "min": 1,
+        "max": 3
+      },
+      {
+        "label": {
+          "ja": "Ⅱ桁：刺激すると覚醒する"
+        },
+        "level": "alert",
+        "min": 10,
+        "max": 30
+      },
+      {
+        "label": {
+          "ja": "Ⅲ桁：刺激しても覚醒しない"
+        },
+        "level": "alert",
+        "min": 100,
+        "max": 300,
+        "note": {
+          "ja": "直ちに施設の緊急手順に従ってください"
+        }
+      }
+    ],
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T035-1"
+  ],
   "sourceCandidates": "GCS公式／日本のJCS資料／脳卒中・神経関連学会",
   "rights": {
     "status": "pending",
@@ -39,7 +164,40 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "0",
+      "values": {
+        "jcs": "0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0,
+        "label": "意識清明"
+      }
+    },
+    {
+      "name": "20",
+      "values": {
+        "jcs": "20"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 20,
+        "label": "Ⅱ桁：刺激すると覚醒する"
+      }
+    },
+    {
+      "name": "300",
+      "values": {
+        "jcs": "300"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 300
+      }
+    }
+  ],
   "ledger": {
     "status": "原典確認済・条件未確認",
     "holder": "日本神経学会",
@@ -52,5 +210,34 @@
     "action": "JCSの定義・最新版・電子配布条件を確認。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "brain"
+  "icon": "brain",
+  "cautions": [
+    {
+      "ja": "意識レベルの低下は速やかに報告してください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [
+      "REF-T035-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

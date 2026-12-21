@@ -3,25 +3,71 @@
   "slug": "t066",
   "category": "rehab",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "歩行・姿勢観察"
   },
   "summary": {
-    "ja": "所見用語"
+    "ja": "歩行・姿勢の観察と名称"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "adl-5",
+      "kind": "image",
+      "publicPath": "/img/draft/adl5.jpg",
+      "alt": {
+        "ja": "立位（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "立位"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-6",
+      "kind": "image",
+      "publicPath": "/img/draft/adl6.jpg",
+      "alt": {
+        "ja": "歩行（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "歩行"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-11",
+      "kind": "image",
+      "publicPath": "/img/draft/adl11.jpg",
+      "alt": {
+        "ja": "歩行器（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "歩行器"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "日本リハビリテーション医学会／原著／利用条件",
   "rights": {
@@ -46,5 +92,64 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "adl"
+  "icon": "adl",
+  "table": {
+    "columns": [
+      {
+        "ja": "観察項目"
+      },
+      {
+        "ja": "ポイント"
+      }
+    ],
+    "rows": [
+      [
+        "姿勢",
+        "前かがみ・左右への傾き・円背"
+      ],
+      [
+        "歩幅・速さ",
+        "小刻み・すり足・極端に遅い"
+      ],
+      [
+        "ふらつき",
+        "左右へのゆれ・つまずき"
+      ],
+      [
+        "補助具",
+        "杖・歩行器の使い方と高さ"
+      ],
+      [
+        "表情・訴え",
+        "痛み・息切れ・疲労"
+      ]
+    ]
+  },
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

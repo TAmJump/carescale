@@ -3,19 +3,19 @@
   "slug": "t095",
   "category": "special",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "せん妄観察項目"
   },
   "summary": {
-    "ja": "注意・意識変化等"
+    "ja": "せん妄に気づくための観察項目"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,71 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "communication"
+  "icon": "communication",
+  "table": {
+    "columns": [
+      {
+        "ja": "観察項目"
+      },
+      {
+        "ja": "例"
+      }
+    ],
+    "rows": [
+      [
+        "急な発症・日内変動",
+        "夕方から夜に悪化する"
+      ],
+      [
+        "注意力の低下",
+        "話が続かない・気が散る"
+      ],
+      [
+        "意識の変化",
+        "ぼんやり・眠りがち、または過覚醒"
+      ],
+      [
+        "思考の混乱",
+        "つじつまの合わない会話"
+      ],
+      [
+        "行動",
+        "落ち着かない・点滴を抜く・大声"
+      ],
+      [
+        "睡眠",
+        "昼夜逆転"
+      ]
+    ],
+    "note": {
+      "ja": "脱水・感染・薬・痛み・便秘・環境の変化が原因になることがあります。"
+    }
+  },
+  "cautions": [
+    {
+      "ja": "いつもと違う変化は早めに看護職へ報告してください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

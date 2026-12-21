@@ -3,26 +3,241 @@
   "slug": "t013",
   "category": "excretion",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "ブリストル便形状スケール"
   },
   "summary": {
-    "ja": "便形状の分類参照"
+    "ja": "便の形と硬さを7つの型で表す（ブリストル便形状スケール）"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "type",
+      "label": {
+        "ja": "最も近い型"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "タイプ1：硬くてコロコロ（木の実のような便）"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "タイプ2：短く固まった硬い便"
+          }
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "タイプ3：水分が少なくひび割れのある便"
+          }
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "タイプ4：表面がなめらかで柔らかいソーセージ状"
+          }
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "タイプ5：はっきりしたしわのある柔らかい半分固形の便"
+          }
+        },
+        {
+          "value": "6",
+          "label": {
+            "ja": "タイプ6：境界がほぐれた不定形の泥状便"
+          }
+        },
+        {
+          "value": "7",
+          "label": {
+            "ja": "タイプ7：固形物を含まない液体状の便"
+          }
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "decision-table",
+    "rules": [
+      {
+        "when": {
+          "type": {
+            "in": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "result": {
+          "label": {
+            "ja": "硬い便（便秘傾向）"
+          },
+          "level": "caution"
+        }
+      },
+      {
+        "when": {
+          "type": {
+            "in": [
+              "3",
+              "4",
+              "5"
+            ]
+          }
+        },
+        "result": {
+          "label": {
+            "ja": "普通便の範囲"
+          },
+          "level": "info"
+        }
+      },
+      {
+        "when": {
+          "type": {
+            "in": [
+              "6",
+              "7"
+            ]
+          }
+        },
+        "result": {
+          "label": {
+            "ja": "軟らかい便（下痢傾向）"
+          },
+          "level": "caution"
+        }
+      }
+    ],
     "validated": false
   },
-  "assets": [],
-  "referenceIds": [],
+  "assets": [
+    {
+      "id": "stool-1",
+      "kind": "image",
+      "publicPath": "/img/draft/type1.jpg",
+      "alt": {
+        "ja": "タイプ1（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "タイプ1"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "stool-2",
+      "kind": "image",
+      "publicPath": "/img/draft/type2.jpg",
+      "alt": {
+        "ja": "タイプ2（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "タイプ2"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "stool-3",
+      "kind": "image",
+      "publicPath": "/img/draft/type3.jpg",
+      "alt": {
+        "ja": "タイプ3（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "タイプ3"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "stool-4",
+      "kind": "image",
+      "publicPath": "/img/draft/type4.jpg",
+      "alt": {
+        "ja": "タイプ4（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "タイプ4"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "stool-5",
+      "kind": "image",
+      "publicPath": "/img/draft/type5.jpg",
+      "alt": {
+        "ja": "タイプ5（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "タイプ5"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "stool-6",
+      "kind": "image",
+      "publicPath": "/img/draft/type6.jpg",
+      "alt": {
+        "ja": "タイプ6（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "タイプ6"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "stool-7",
+      "kind": "image",
+      "publicPath": "/img/draft/type7.jpg",
+      "alt": {
+        "ja": "タイプ7（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "タイプ7"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
+  "referenceIds": [
+    "REF-T013-1",
+    "REF-T013-2"
+  ],
   "sourceCandidates": "Bristol原著／消化器・泌尿器関連学会／施設資料",
   "rights": {
     "status": "pending",
@@ -38,7 +253,38 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "1",
+      "values": {
+        "type": "1"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "硬い便（便秘傾向）"
+      }
+    },
+    {
+      "name": "4",
+      "values": {
+        "type": "4"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "普通便の範囲"
+      }
+    },
+    {
+      "name": "7",
+      "values": {
+        "type": "7"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "軟らかい便（下痢傾向）"
+      }
+    }
+  ],
   "ledger": {
     "status": "許諾照会",
     "holder": "Rome Foundation",
@@ -55,5 +301,108 @@
     "action": "ポケットカードは臨床実務用。商用組込みは別途照会。既存のNorgine図版も権利確認。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "excretion"
+  "icon": "excretion",
+  "quickView": {
+    "enabled": true,
+    "type": "visual-grid",
+    "panels": [
+      {
+        "label": {
+          "ja": "タイプ1"
+        },
+        "assetId": "stool-1"
+      },
+      {
+        "label": {
+          "ja": "タイプ2"
+        },
+        "assetId": "stool-2"
+      },
+      {
+        "label": {
+          "ja": "タイプ3"
+        },
+        "assetId": "stool-3"
+      },
+      {
+        "label": {
+          "ja": "タイプ4"
+        },
+        "assetId": "stool-4"
+      },
+      {
+        "label": {
+          "ja": "タイプ5"
+        },
+        "assetId": "stool-5"
+      },
+      {
+        "label": {
+          "ja": "タイプ6"
+        },
+        "assetId": "stool-6"
+      },
+      {
+        "label": {
+          "ja": "タイプ7"
+        },
+        "assetId": "stool-7"
+      }
+    ],
+    "referenceIds": [
+      "REF-T013-1",
+      "REF-T013-2"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "observationPoints": [
+    {
+      "ja": "タイプ1：硬くてコロコロ（木の実のような便）"
+    },
+    {
+      "ja": "タイプ2：短く固まった硬い便"
+    },
+    {
+      "ja": "タイプ3：水分が少なくひび割れのある便"
+    },
+    {
+      "ja": "タイプ4：表面がなめらかで柔らかいソーセージ状"
+    },
+    {
+      "ja": "タイプ5：はっきりしたしわのある柔らかい半分固形の便"
+    },
+    {
+      "ja": "タイプ6：境界がほぐれた不定形の泥状便"
+    },
+    {
+      "ja": "タイプ7：固形物を含まない液体状の便"
+    }
+  ],
+  "limits": [
+    {
+      "ja": "画像は生成画像のドラフトです。正式な図版は許諾後に差し替えます"
+    },
+    {
+      "ja": "形だけで病気や原因は判断できない"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

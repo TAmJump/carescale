@@ -3,25 +3,71 @@
   "slug": "t039",
   "category": "neuro",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "瞳孔径・対光反射"
   },
   "summary": {
-    "ja": "模式図・観察法"
+    "ja": "瞳孔の大きさ・左右差・対光反射の観察"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "pe-1",
+      "kind": "image",
+      "publicPath": "/img/draft/pe1.jpg",
+      "alt": {
+        "ja": "瞳孔の外観（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "瞳孔の外観"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pe-2",
+      "kind": "image",
+      "publicPath": "/img/draft/pe2.jpg",
+      "alt": {
+        "ja": "瞳孔の左右差（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "瞳孔の左右差"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pe-3",
+      "kind": "image",
+      "publicPath": "/img/draft/pe3.jpg",
+      "alt": {
+        "ja": "対光反射の観察（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "対光反射の観察"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "GCS公式／日本のJCS資料／脳卒中・神経関連学会",
   "rights": {
@@ -46,5 +92,84 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "pupil"
+  "icon": "pupil",
+  "quickView": {
+    "enabled": true,
+    "type": "visual-grid",
+    "panels": [
+      {
+        "label": {
+          "ja": "瞳孔の外観"
+        },
+        "assetId": "pe-1"
+      },
+      {
+        "label": {
+          "ja": "左右差"
+        },
+        "assetId": "pe-2"
+      },
+      {
+        "label": {
+          "ja": "対光反射"
+        },
+        "assetId": "pe-3"
+      }
+    ],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "table": {
+    "columns": [
+      {
+        "ja": "項目"
+      },
+      {
+        "ja": "目安"
+      }
+    ],
+    "rows": [
+      [
+        "大きさ",
+        "正常 約2.5〜4mm（明るさで変わる）。縮瞳 2mm以下、散瞳 5mm以上"
+      ],
+      [
+        "左右差",
+        "0.5mm以上の差は報告（瞳孔不同）"
+      ],
+      [
+        "対光反射",
+        "光を当てると速やかに縮む（迅速・緩慢・消失で記録）"
+      ]
+    ]
+  },
+  "observationPoints": [
+    {
+      "ja": "ペンライトで片目ずつ外側から光を当て、反対側の反応（間接反射）も見る"
+    }
+  ],
+  "limits": [
+    {
+      "ja": "画像は生成画像のドラフトです"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "急な瞳孔不同・対光反射の消失は直ちに報告してください。"
+    }
+  ],
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

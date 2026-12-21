@@ -3,12 +3,12 @@
   "slug": "t075",
   "category": "emergency",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "出血所見の参照"
   },
   "summary": {
-    "ja": "外観だけで出血量を断定しない"
+    "ja": "出血量の目安（出血性ショックの分類）"
   },
   "roles": [
     "care",
@@ -16,7 +16,7 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -47,5 +47,87 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "emergency"
+  "icon": "emergency",
+  "table": {
+    "columns": [
+      {
+        "ja": "クラス"
+      },
+      {
+        "ja": "出血量（体重70kgの目安）"
+      },
+      {
+        "ja": "脈拍"
+      },
+      {
+        "ja": "血圧"
+      },
+      {
+        "ja": "意識"
+      }
+    ],
+    "rows": [
+      [
+        "Ⅰ",
+        "15%未満（750mL未満）",
+        "ほぼ正常",
+        "正常",
+        "やや不安"
+      ],
+      [
+        "Ⅱ",
+        "15〜30%（750〜1,500mL）",
+        "速い",
+        "正常〜やや低下",
+        "不安"
+      ],
+      [
+        "Ⅲ",
+        "30〜40%（1,500〜2,000mL）",
+        "さらに速い",
+        "低下",
+        "混乱"
+      ],
+      [
+        "Ⅳ",
+        "40%以上（2,000mL以上）",
+        "著しく速い",
+        "著しく低下",
+        "意識低下"
+      ]
+    ],
+    "note": {
+      "ja": "外観から出血量を正確に推定することはできません。"
+    }
+  },
+  "cautions": [
+    {
+      "ja": "大量出血は圧迫止血と救急要請を優先してください。"
+    },
+    {
+      "ja": "この表示だけで診断・重症度・治療を決めないでください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

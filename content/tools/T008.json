@@ -3,25 +3,71 @@
   "slug": "t008",
   "category": "skin",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "浮腫・圧痕"
   },
   "summary": {
-    "ja": "観察手順と所見用語"
+    "ja": "浮腫の圧痕（押した跡の深さと戻る時間）を観察する"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "pe-4",
+      "kind": "image",
+      "publicPath": "/img/draft/pe4.jpg",
+      "alt": {
+        "ja": "足の外観（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "足の外観"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pe-5",
+      "kind": "image",
+      "publicPath": "/img/draft/pe5.jpg",
+      "alt": {
+        "ja": "足の腫脹（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "足の腫脹"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pe-6",
+      "kind": "image",
+      "publicPath": "/img/draft/pe6.jpg",
+      "alt": {
+        "ja": "圧痕の観察（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "圧痕の観察"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "日本褥瘡学会／NPIAP／日本皮膚科学会／ISTAP 等",
   "rights": {
@@ -46,5 +92,77 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "skin"
+  "icon": "skin",
+  "table": {
+    "columns": [
+      {
+        "ja": "程度"
+      },
+      {
+        "ja": "圧痕の深さの目安"
+      },
+      {
+        "ja": "戻るまでの目安"
+      }
+    ],
+    "rows": [
+      [
+        "1+",
+        "約2mm",
+        "すぐ戻る"
+      ],
+      [
+        "2+",
+        "約4mm",
+        "10〜15秒"
+      ],
+      [
+        "3+",
+        "約6mm",
+        "1分以上"
+      ],
+      [
+        "4+",
+        "約8mm",
+        "2〜5分"
+      ]
+    ],
+    "note": {
+      "ja": "分類・数値は文献により異なります。施設で使う基準をそろえてください。"
+    }
+  },
+  "observationPoints": [
+    {
+      "ja": "脛骨前面・足背・仙骨部などを指で5〜10秒押す"
+    },
+    {
+      "ja": "左右差・範囲・体重の増加・尿量・息切れも合わせて確認する"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

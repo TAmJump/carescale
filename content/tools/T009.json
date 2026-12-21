@@ -3,19 +3,19 @@
   "slug": "t009",
   "category": "skin",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "創傷滲出液"
   },
   "summary": {
-    "ja": "性状用語と追加観察"
+    "ja": "創傷の滲出液を性状と量で表す"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,70 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "skin"
+  "icon": "skin",
+  "table": {
+    "columns": [
+      {
+        "ja": "性状"
+      },
+      {
+        "ja": "見え方"
+      },
+      {
+        "ja": "観察のポイント"
+      }
+    ],
+    "rows": [
+      [
+        "漿液性",
+        "透明〜淡黄色・さらっとしている",
+        "通常の治癒過程でも見られる"
+      ],
+      [
+        "漿液血性",
+        "淡いピンク〜赤色",
+        "新しい組織の損傷を示すことがある"
+      ],
+      [
+        "血性",
+        "赤色",
+        "出血。量が多い・続く場合は報告"
+      ],
+      [
+        "膿性",
+        "黄色〜緑色・粘稠・においがある",
+        "感染の可能性。報告"
+      ]
+    ],
+    "note": {
+      "ja": "量は「なし・少量・中等量・多量」とドレッシング交換の頻度で表すと共有しやすい（DESIGN-RのEと合わせる）。"
+    }
+  },
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

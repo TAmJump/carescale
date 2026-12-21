@@ -3,26 +3,28 @@
   "slug": "t082",
   "category": "nutrition",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "食形態分類"
   },
   "summary": {
-    "ja": "嚥下調整食の参照、個別指示なし"
+    "ja": "嚥下調整食の段階（日本摂食嚥下リハビリテーション学会 嚥下調整食分類2021）"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T082-1"
+  ],
   "sourceCandidates": "MNA公式／摂食嚥下関連学会／各スケール権利元",
   "rights": {
     "status": "pending",
@@ -51,5 +53,77 @@
     "action": "分類2021と追補Q&A、商用引用・画像条件を照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "nutrition"
+  "icon": "nutrition",
+  "table": {
+    "columns": [
+      {
+        "ja": "コード"
+      },
+      {
+        "ja": "形態の目安"
+      }
+    ],
+    "rows": [
+      [
+        "0j（嚥下訓練食品）",
+        "均質でゼリー状。少量をすくってそのまま丸のみ"
+      ],
+      [
+        "0t（嚥下訓練食品）",
+        "均質でとろみ状。少量ずつ"
+      ],
+      [
+        "1j（嚥下調整食）",
+        "均質でなめらかなゼリー・プリン・ムース状"
+      ],
+      [
+        "2-1（嚥下調整食）",
+        "ピューレ・ペースト・ミキサー食など（粒がない）"
+      ],
+      [
+        "2-2（嚥下調整食）",
+        "ピューレ・ペースト・ミキサー食など（やわらかい粒を含む）"
+      ],
+      [
+        "3（嚥下調整食）",
+        "形はあるが、舌と上あごでつぶせるやわらかさ"
+      ],
+      [
+        "4（嚥下調整食）",
+        "箸やスプーンで切れるやわらかさ"
+      ]
+    ],
+    "note": {
+      "ja": "個別の食形態は医師・言語聴覚士・管理栄養士などの指示によります。とろみの段階（薄い・中間・濃い）は別に定められています。"
+    }
+  },
+  "cautions": [
+    {
+      "ja": "食形態を自己判断で変更しないでください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [
+      "REF-T082-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

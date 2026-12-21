@@ -3,26 +3,321 @@
   "slug": "t080",
   "category": "nutrition",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "MNA-SF"
   },
   "summary": {
-    "ja": "高齢者栄養スクリーニング、許諾確認"
+    "ja": "高齢者の栄養状態を6項目でスクリーニングする（MNA-SF）。14点満点"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "A",
+      "label": {
+        "ja": "A 過去3か月で食欲不振・消化器の問題・そしゃく/嚥下困難などで食事量が減った"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "著しい減少"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "中等度の減少"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "減少なし"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "label": {
+        "ja": "B 過去3か月の体重の減少"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "3kg以上の減少"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "分からない"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "1〜3kgの減少"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "減少なし"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "label": {
+        "ja": "C 自力で歩けますか"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "寝たきりまたは車椅子を常時使用"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "ベッドや車椅子を離れられるが外出はできない"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "自由に歩いて外出できる"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "label": {
+        "ja": "D 過去3か月で精神的ストレスや急性疾患を経験した"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "はい"
+          },
+          "score": 0
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "いいえ"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "label": {
+        "ja": "E 神経・精神的な問題"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "強度の認知症またはうつ状態"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "中程度の認知症"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "精神的問題なし"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "Fsel",
+      "label": {
+        "ja": "F の評価方法"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": false,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "bmi",
+          "label": {
+            "ja": "BMIで評価（F1）"
+          },
+          "score": 0
+        },
+        {
+          "value": "calf",
+          "label": {
+            "ja": "BMIが分からないとき：ふくらはぎの周囲長（F2）"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "F1",
+      "label": {
+        "ja": "F1 BMI（kg/m²）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "19未満"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "19以上 21未満"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "21以上 23未満"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "23以上"
+          },
+          "score": 3
+        }
+      ],
+      "showIf": {
+        "fieldId": "Fsel",
+        "equals": "bmi"
+      }
+    },
+    {
+      "id": "F2",
+      "label": {
+        "ja": "F2 ふくらはぎの周囲長（cm）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "31未満"
+          },
+          "score": 0
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "31以上"
+          },
+          "score": 3
+        }
+      ],
+      "showIf": {
+        "fieldId": "Fsel",
+        "equals": "calf"
+      }
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "12〜14点：栄養状態良好"
+        },
+        "level": "info",
+        "min": 12,
+        "max": 14
+      },
+      {
+        "label": {
+          "ja": "8〜11点：低栄養のおそれあり"
+        },
+        "level": "caution",
+        "min": 8,
+        "max": 11
+      },
+      {
+        "label": {
+          "ja": "0〜7点：低栄養"
+        },
+        "level": "alert",
+        "min": 0,
+        "max": 7
+      }
+    ],
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T080-1",
+    "REF-T080-2"
+  ],
   "sourceCandidates": "MNA公式／摂食嚥下関連学会／各スケール権利元",
   "rights": {
     "status": "pending",
@@ -38,7 +333,42 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "14",
+      "values": {
+        "A": "2",
+        "B": "3",
+        "C": "2",
+        "D": "2",
+        "E": "2",
+        "Fsel": "bmi",
+        "F1": "3"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 14,
+        "label": "12〜14点：栄養状態良好"
+      }
+    },
+    {
+      "name": "7",
+      "values": {
+        "A": "0",
+        "B": "1",
+        "C": "1",
+        "D": "0",
+        "E": "2",
+        "Fsel": "calf",
+        "F2": "3"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 7,
+        "label": "0〜7点：低栄養"
+      }
+    }
+  ],
   "ledger": {
     "status": "許諾照会",
     "holder": "Nestlé／Mapi Research Trust",
@@ -55,5 +385,35 @@
     "action": "商用利用は契約・有償の場合。フォームを勝手に改変しない。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "nutrition"
+  "icon": "nutrition",
+  "cautions": [
+    {
+      "ja": "MNA®はNestléの登録商標です。公式フォームの使用条件に従います。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [
+      "REF-T080-1",
+      "REF-T080-2"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

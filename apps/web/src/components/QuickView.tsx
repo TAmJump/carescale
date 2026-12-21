@@ -41,11 +41,42 @@ export default function QuickView({ tool, compact }: { tool: Tool; compact?: boo
   const type = qv?.enabled ? qv.type : tool.table ? "table" : "none";
 
   if (type === "table" && tool.table) return <TableQV tool={tool} compact={compact} />;
+  if (type === "fields") {
+    const bands = tool.formula.kind === "sum" || tool.formula.kind === "named" ? tool.formula.bands : [];
+    return (
+      <div className="qv-fields">
+        {compact && tool.fields.length > 3 && <p className="qv-more">項目が多いため一部を表示。全項目は右下のQRコードから</p>}
+        {tool.fields.map((f) => (
+          <div key={f.id} className="qv-field">
+            <b>{f.label.ja}{f.showIf ? "（該当時）" : ""}</b>
+            {f.choices ? (
+              <ul>{f.choices.map((c) => <li key={String(c.value)}>{c.label.ja}{c.score !== undefined && !c.label.ja.startsWith(String(c.score)) && !c.label.ja.startsWith("+" + c.score) ? `（${c.score}点）` : ""}</li>)}</ul>
+            ) : <span className="muted">{f.unit ?? ""}</span>}
+          </div>
+        ))}
+        {bands.length > 0 && (
+          <ul className="qv-bands">
+            {bands.map((b, i) => <li key={i} className={"lv-" + b.level}><span className="mk" aria-hidden>{b.level === "alert" ? "！" : b.level === "caution" ? "△" : "i"}</span>{b.label.ja}</li>)}
+          </ul>
+        )}
+        {tool.observationPoints.length > 0 && <ul className="qv-obs">{tool.observationPoints.map((p, i) => <li key={i}>{p.ja}</li>)}</ul>}
+      </div>
+    );
+  }
+  if (type === "flow" && tool.flow) {
+    const qs = tool.flow.nodes.filter((n) => !n.end);
+    return (
+      <ol className="qv-steps qv-flow">
+        {qs.map((n) => <li key={n.id}><span>{n.text.ja}</span></li>)}
+      </ol>
+    );
+  }
   if (type === "scale") return <ScaleQV tool={tool} />;
   if (type === "steps" && qv) {
     return (
       <ol className="qv-steps">
         {qv.panels.map((p, i) => <li key={i}><b>{p.label.ja}</b>{p.note && <span>{p.note.ja}</span>}</li>)}
+        {qv.panels.length === 0 && tool.observationPoints.map((p, i) => <li key={i}><span>{p.ja}</span></li>)}
       </ol>
     );
   }

@@ -3,19 +3,19 @@
   "slug": "t083",
   "category": "nutrition",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "嚥下観察"
   },
   "summary": {
-    "ja": "むせ・声質等の観察、食事許可を出さない"
+    "ja": "食事中のむせ・飲み込みの観察"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,133 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "nutrition"
+  "icon": "nutrition",
+  "flow": {
+    "start": "q1",
+    "nodes": [
+      {
+        "id": "q1",
+        "text": {
+          "ja": "食事中・食後にむせる、または咳き込みますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "q2"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "q3"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": {
+          "ja": "むせが続く・呼吸が苦しそう・顔色が悪いですか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "e_caution"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": {
+          "ja": "声がガラガラ（湿った声）になる、口の中に食べ物が残る、食事に時間がかかりますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_caution"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "e_ok"
+          }
+        ]
+      },
+      {
+        "id": "e_alert",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "食事を中止し、窒息・誤嚥の対応を施設の緊急手順で行ってください。"
+          }
+        }
+      },
+      {
+        "id": "e_caution",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "看護職・言語聴覚士へ報告し、姿勢・一口量・食形態の確認を依頼してください。"
+          }
+        }
+      },
+      {
+        "id": "e_ok",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "姿勢（あごを引く）・一口量・ペースに気をつけて観察を続けてください。"
+          }
+        }
+      }
+    ]
+  },
+  "cautions": [
+    {
+      "ja": "このフローは食事の可否を決めるものではありません。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

@@ -3,21 +3,90 @@
   "slug": "t017",
   "category": "excretion",
   "type": "CALC",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "尿量の確認"
   },
   "summary": {
-    "ja": "単位換算と時間あたり量（施設基準）"
+    "ja": "時間尿量を体重あたりに換算する（mL/kg/時）"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "vol",
+      "label": {
+        "ja": "尿量"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "mL",
+      "min": 0,
+      "max": 10000,
+      "unknownAllowed": false,
+      "naAllowed": false
+    },
+    {
+      "id": "wt",
+      "label": {
+        "ja": "体重"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "kg",
+      "min": 1,
+      "max": 300,
+      "unknownAllowed": false,
+      "naAllowed": false,
+      "step": 0.1
+    },
+    {
+      "id": "hrs",
+      "label": {
+        "ja": "測定時間"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "時間",
+      "min": 0.5,
+      "max": 48,
+      "unknownAllowed": false,
+      "naAllowed": false,
+      "step": 0.5
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "named",
+    "name": "urineRate",
+    "args": {
+      "volumeMl": "vol",
+      "weightKg": "wt",
+      "hours": "hrs"
+    },
+    "decimals": 2,
+    "unit": "mL/kg/時",
+    "bands": [
+      {
+        "label": {
+          "ja": "0.5 mL/kg/時 未満"
+        },
+        "level": "alert",
+        "max": 0.49,
+        "note": {
+          "ja": "乏尿の目安（成人）。医師・看護職へ報告"
+        }
+      },
+      {
+        "label": {
+          "ja": "0.5 mL/kg/時 以上"
+        },
+        "level": "info",
+        "min": 0.5
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -37,7 +106,45 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "60kg 8h 240",
+      "values": {
+        "vol": 240,
+        "wt": 60,
+        "hrs": 8
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0.5
+      }
+    },
+    {
+      "name": "low",
+      "values": {
+        "vol": 100,
+        "wt": 50,
+        "hrs": 4
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0.5
+      }
+    },
+    {
+      "name": "oliguria",
+      "values": {
+        "vol": 60,
+        "wt": 60,
+        "hrs": 4
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0.25,
+        "label": "0.5 mL/kg/時 未満"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "Bristol原著／消化器・泌尿器関連学会／施設資料",
@@ -45,5 +152,39 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "excretion"
+  "icon": "excretion",
+  "observationPoints": [
+    {
+      "ja": "成人の目安：乏尿 400mL/日未満、無尿 100mL/日未満、多尿 2,500〜3,000mL/日以上"
+    },
+    {
+      "ja": "小児では基準が異なる（概ね1 mL/kg/時）"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

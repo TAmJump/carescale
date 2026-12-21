@@ -3,18 +3,18 @@
   "slug": "t019",
   "category": "excretion",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "ストーマの観察"
   },
   "summary": {
-    "ja": "色調と周囲皮膚"
+    "ja": "ストーマと周囲皮膚の観察ポイント"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -45,5 +45,72 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "excretion"
+  "icon": "excretion",
+  "table": {
+    "columns": [
+      {
+        "ja": "観察項目"
+      },
+      {
+        "ja": "正常の目安"
+      },
+      {
+        "ja": "報告する変化"
+      }
+    ],
+    "rows": [
+      [
+        "色",
+        "鮮紅色〜ピンク色・湿っている",
+        "暗紫色・黒色（壊死）・蒼白"
+      ],
+      [
+        "高さ・形",
+        "術式に応じた高さ",
+        "陥没・脱出・大きさの変化"
+      ],
+      [
+        "粘膜",
+        "出血は少量",
+        "持続する出血"
+      ],
+      [
+        "周囲皮膚",
+        "健常な皮膚",
+        "発赤・びらん・潰瘍・皮疹"
+      ],
+      [
+        "排泄物",
+        "術式に応じた性状と量",
+        "量の急な増減・排泄がない"
+      ]
+    ]
+  },
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

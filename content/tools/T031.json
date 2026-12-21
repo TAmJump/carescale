@@ -3,19 +3,19 @@
   "slug": "t031",
   "category": "circulation",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "心電図基礎波形"
   },
   "summary": {
-    "ja": "波形の名称と確認項目、診断不可"
+    "ja": "心電図の基本の波形と正常の目安"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,76 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "circulation"
+  "icon": "circulation",
+  "table": {
+    "columns": [
+      {
+        "ja": "項目"
+      },
+      {
+        "ja": "正常の目安"
+      }
+    ],
+    "rows": [
+      [
+        "心拍数",
+        "60〜100 回/分（洞調律）"
+      ],
+      [
+        "P波",
+        "QRSの前にあり、形がそろっている"
+      ],
+      [
+        "PR間隔",
+        "0.12〜0.20 秒（小さいマス3〜5）"
+      ],
+      [
+        "QRS幅",
+        "0.12 秒未満（小さいマス3未満）"
+      ],
+      [
+        "QT間隔",
+        "補正値（QTc）で概ね0.44秒以下"
+      ],
+      [
+        "リズム",
+        "R-R間隔がほぼ一定"
+      ]
+    ],
+    "note": {
+      "ja": "モニターで心室細動・心室頻拍・心静止などの波形が出たら、患者さんの意識・呼吸・脈を直ちに確認し緊急手順へ。"
+    }
+  },
+  "limits": [
+    {
+      "ja": "心電図の判読・診断は医師が行います"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "この表示だけで診断・重症度・治療を決めないでください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

@@ -3,26 +3,94 @@
   "slug": "t005",
   "category": "skin",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "スキンテア分類"
   },
   "summary": {
-    "ja": "皮膚裂傷の参照"
+    "ja": "スキン-テア（皮膚裂傷）を皮弁の状態で3つに分類する（ISTAP分類）"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "type",
+      "label": {
+        "ja": "皮弁の状態"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "タイプ1：皮膚欠損なし（皮弁で創を覆える）"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "タイプ2：部分的な皮弁欠損"
+          }
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "タイプ3：皮弁の全欠損"
+          }
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "decision-table",
+    "rules": [
+      {
+        "when": {
+          "type": "1"
+        },
+        "result": {
+          "label": {
+            "ja": "タイプ1：皮膚欠損なし"
+          },
+          "level": "info"
+        }
+      },
+      {
+        "when": {
+          "type": "2"
+        },
+        "result": {
+          "label": {
+            "ja": "タイプ2：部分的な皮弁欠損"
+          },
+          "level": "caution"
+        }
+      },
+      {
+        "when": {
+          "type": "3"
+        },
+        "result": {
+          "label": {
+            "ja": "タイプ3：皮弁の全欠損"
+          },
+          "level": "caution"
+        }
+      }
+    ],
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T005-1"
+  ],
   "sourceCandidates": "日本褥瘡学会／NPIAP／日本皮膚科学会／ISTAP 等",
   "rights": {
     "status": "pending",
@@ -38,7 +106,18 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "t2",
+      "values": {
+        "type": "2"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "タイプ2：部分的な皮弁欠損"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典確認済・条件未確認",
     "holder": "ISTAP",
@@ -51,5 +130,52 @@
     "action": "分類図の商用配布・翻訳の条件を照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "skin"
+  "icon": "skin",
+  "observationPoints": [
+    {
+      "ja": "皮弁は可能なら元の位置に戻し、乾燥・はがす力を避ける"
+    },
+    {
+      "ja": "発生状況（移乗・テープ除去など）を記録し予防策を見直す"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "steps",
+    "panels": [
+      {
+        "label": {
+          "ja": "皮弁は可能なら元の位置に戻し、乾燥・はがす力を避ける"
+        }
+      },
+      {
+        "label": {
+          "ja": "発生状況（移乗・テープ除去など）を記録し予防策を見直す"
+        }
+      }
+    ],
+    "referenceIds": [
+      "REF-T005-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

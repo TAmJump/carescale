@@ -13,7 +13,7 @@ function Logo() {
         CARE <Text style={{ color: C.red }}>SCALE.</Text>
       </Text>
       {manifest.mode === "demo" && (
-        <Text style={{ fontSize: 11, fontWeight: "700", color: C.red, borderWidth: 1, borderColor: C.red, borderRadius: 999, paddingHorizontal: 8 }}>デモ版</Text>
+        <Text style={{ fontSize: 11, fontWeight: "700", color: C.red, borderWidth: 1, borderColor: C.red, borderRadius: 999, paddingHorizontal: 8 }}>確認版</Text>
       )}
     </View>
   );

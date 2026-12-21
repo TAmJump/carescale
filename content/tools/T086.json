@@ -3,26 +3,29 @@
   "slug": "t086",
   "category": "nutrition",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "フェイススケール"
   },
   "summary": {
-    "ja": "許諾画像・自己申告条件"
+    "ja": "表情の絵から本人に痛みを選んでもらう（フェイススケール）"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T086-1",
+    "REF-T086-2"
+  ],
   "sourceCandidates": "MNA公式／摂食嚥下関連学会／各スケール権利元",
   "rights": {
     "status": "pending",
@@ -55,5 +58,69 @@
     "action": "商用ソフトは許諾手続。本人の自己評価用であり観察者が表情比較して採点する尺度ではない。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "pain"
+  "icon": "pain",
+  "table": {
+    "columns": [
+      {
+        "ja": "段階"
+      },
+      {
+        "ja": "説明"
+      }
+    ],
+    "rows": [
+      [
+        "0",
+        "痛みがない"
+      ],
+      [
+        "2",
+        "少し痛い"
+      ],
+      [
+        "4",
+        "もう少し痛い"
+      ],
+      [
+        "6",
+        "もっと痛い"
+      ],
+      [
+        "8",
+        "とても痛い"
+      ],
+      [
+        "10",
+        "これ以上ないほど痛い"
+      ]
+    ],
+    "note": {
+      "ja": "Wong-Baker FACES® の公式の絵は許諾後に収録します。本人が自分で選ぶ尺度で、観察者が表情を見て採点するものではありません。"
+    }
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [
+      "REF-T086-1",
+      "REF-T086-2"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

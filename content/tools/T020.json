@@ -3,19 +3,19 @@
   "slug": "t020",
   "category": "excretion",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "腹部の観察"
   },
   "summary": {
-    "ja": "膨満などの観察項目"
+    "ja": "腹部の観察の手順"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,152 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "excretion"
+  "icon": "excretion",
+  "flow": {
+    "start": "q1",
+    "nodes": [
+      {
+        "id": "q1",
+        "text": {
+          "ja": "強い腹痛・吐血・下血・意識の変化はありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "q2"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": {
+          "ja": "腹部の膨らみ（膨満）・張り・痛みはありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "q3"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "q4"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": {
+          "ja": "排ガス・排便が止まっている、または嘔吐がありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "e_caution"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": {
+          "ja": "最終排便から3日以上たっていますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "e_caution"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "e_ok"
+          }
+        ]
+      },
+      {
+        "id": "e_alert",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "速やかに看護職・医師へ報告し、施設の緊急手順に従ってください。"
+          }
+        }
+      },
+      {
+        "id": "e_caution",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "看護職へ報告し、排便状況・腸蠕動音・食事量を確認してください。"
+          }
+        }
+      },
+      {
+        "id": "e_ok",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "観察を続け、変化があれば報告してください。"
+          }
+        }
+      }
+    ]
+  },
+  "observationPoints": [
+    {
+      "ja": "観察の順番：視診 → 聴診 → 打診 → 触診（聴診を先に行う）"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

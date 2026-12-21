@@ -3,19 +3,19 @@
   "slug": "t096",
   "category": "special",
   "type": "TABLE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "睡眠の観察"
   },
   "summary": {
-    "ja": "観察用語"
+    "ja": "睡眠の観察と記録"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -45,5 +45,63 @@
     "links": [],
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
+  },
+  "table": {
+    "columns": [
+      {
+        "ja": "項目"
+      },
+      {
+        "ja": "記録のしかた"
+      }
+    ],
+    "rows": [
+      [
+        "就寝・起床時刻",
+        "時刻"
+      ],
+      [
+        "夜間の覚醒",
+        "回数・時刻・理由（トイレ・痛みなど）"
+      ],
+      [
+        "日中の眠気",
+        "居眠りの時間"
+      ],
+      [
+        "いびき・無呼吸",
+        "有無・時間"
+      ],
+      [
+        "睡眠薬",
+        "服用の有無・時刻・効果"
+      ],
+      [
+        "本人の感じ方",
+        "よく眠れた・眠れなかった"
+      ]
+    ]
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
   }
 }

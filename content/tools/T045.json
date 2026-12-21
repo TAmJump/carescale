@@ -3,18 +3,18 @@
   "slug": "t045",
   "category": "lab",
   "type": "TABLE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "血算参考値"
   },
   "summary": {
-    "ja": "単位・施設差"
+    "ja": "血算（全血球計算）の参考範囲"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -45,5 +45,87 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "lab"
+  "icon": "lab",
+  "table": {
+    "columns": [
+      {
+        "ja": "項目"
+      },
+      {
+        "ja": "男性"
+      },
+      {
+        "ja": "女性"
+      },
+      {
+        "ja": "単位"
+      }
+    ],
+    "rows": [
+      [
+        "白血球数（WBC）",
+        "3.3〜8.6",
+        "3.3〜8.6",
+        "×10³/μL"
+      ],
+      [
+        "赤血球数（RBC）",
+        "4.35〜5.55",
+        "3.86〜4.92",
+        "×10⁶/μL"
+      ],
+      [
+        "ヘモグロビン（Hb）",
+        "13.7〜16.8",
+        "11.6〜14.8",
+        "g/dL"
+      ],
+      [
+        "ヘマトクリット（Ht）",
+        "40.7〜50.1",
+        "35.1〜44.4",
+        "%"
+      ],
+      [
+        "MCV",
+        "83.6〜98.2",
+        "83.6〜98.2",
+        "fL"
+      ],
+      [
+        "血小板数（PLT）",
+        "158〜348",
+        "158〜348",
+        "×10³/μL"
+      ]
+    ],
+    "population": {
+      "ja": "日本人成人（JCCLS 共用基準範囲）"
+    },
+    "note": {
+      "ja": "基準値・参考値は施設・検査法・測定条件で異なります。所属施設の基準を優先してください。"
+    }
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

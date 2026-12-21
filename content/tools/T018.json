@@ -3,19 +3,19 @@
   "slug": "t018",
   "category": "excretion",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "嘔吐物の外観"
   },
   "summary": {
-    "ja": "色・性状・観察項目"
+    "ja": "嘔吐物の色・性状の観察ポイント"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,74 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "excretion"
+  "icon": "excretion",
+  "table": {
+    "columns": [
+      {
+        "ja": "見え方"
+      },
+      {
+        "ja": "考えられること（例）"
+      }
+    ],
+    "rows": [
+      [
+        "食物残渣",
+        "胃の内容物"
+      ],
+      [
+        "黄色〜緑色（胆汁様）",
+        "十二指腸からの逆流"
+      ],
+      [
+        "コーヒー残渣様（黒褐色）",
+        "上部消化管出血の可能性"
+      ],
+      [
+        "鮮血",
+        "活動性の出血の可能性"
+      ],
+      [
+        "便臭がある",
+        "腸閉塞の可能性"
+      ]
+    ]
+  },
+  "observationPoints": [
+    {
+      "ja": "量・回数・時間・腹痛・意識・バイタル"
+    },
+    {
+      "ja": "嘔吐物の誤嚥に注意し、顔を横に向ける"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "吐血・意識の低下・強い腹痛は施設の緊急手順に従ってください。"
+    },
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

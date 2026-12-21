@@ -3,21 +3,424 @@
   "slug": "t087",
   "category": "special",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "HDS-R"
   },
   "summary": {
-    "ja": "実施条件・許諾確認"
+    "ja": "認知機能の簡易評価（改訂長谷川式簡易知能評価スケール：HDS-R）。30点満点"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "q1",
+      "label": {
+        "ja": "年齢（2歳までの誤差は正解）（1点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "label": {
+        "ja": "日時の見当識（年・月・日・曜日）（4点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "4",
+          "label": {
+            "ja": "4点"
+          },
+          "score": 4
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3点"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "label": {
+        "ja": "場所の見当識（2点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "label": {
+        "ja": "3つの言葉の記銘（3点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "3",
+          "label": {
+            "ja": "3点"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "label": {
+        "ja": "計算（100から7を順に引く）（2点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "label": {
+        "ja": "数字の逆唱（3桁・4桁）（2点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "label": {
+        "ja": "3つの言葉の遅延再生（6点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "6",
+          "label": {
+            "ja": "6点"
+          },
+          "score": 6
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "5点"
+          },
+          "score": 5
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4点"
+          },
+          "score": 4
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3点"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "label": {
+        "ja": "5つの物品の記銘（5点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "5",
+          "label": {
+            "ja": "5点"
+          },
+          "score": 5
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4点"
+          },
+          "score": 4
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3点"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "label": {
+        "ja": "野菜の名前（言語の流暢性）（5点）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "5",
+          "label": {
+            "ja": "5点"
+          },
+          "score": 5
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4点"
+          },
+          "score": 4
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3点"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2点"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1点"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "0点"
+          },
+          "score": 0
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "21点以上"
+        },
+        "level": "info",
+        "min": 21,
+        "max": 30
+      },
+      {
+        "label": {
+          "ja": "20点以下：認知症の疑い"
+        },
+        "level": "caution",
+        "min": 0,
+        "max": 20,
+        "note": {
+          "ja": "診断ではありません。医師による評価が必要"
+        }
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -37,7 +440,46 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "30",
+      "values": {
+        "q1": "1",
+        "q2": "4",
+        "q3": "2",
+        "q4": "3",
+        "q5": "2",
+        "q6": "2",
+        "q7": "6",
+        "q8": "5",
+        "q9": "5"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 30,
+        "label": "21点以上"
+      }
+    },
+    {
+      "name": "20",
+      "values": {
+        "q1": "1",
+        "q2": "4",
+        "q3": "2",
+        "q4": "3",
+        "q5": "2",
+        "q6": "2",
+        "q7": "2",
+        "q8": "2",
+        "q9": "2"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 20,
+        "label": "20点以下：認知症の疑い"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "各原著／関連学会／公式ライセンス",
@@ -45,5 +487,32 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "communication"
+  "icon": "communication",
+  "cautions": [
+    {
+      "ja": "質問文・実施方法は原典に従い、訓練を受けた者が行います（原典の質問文は許諾後に収録）。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

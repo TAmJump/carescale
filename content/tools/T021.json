@@ -3,18 +3,18 @@
   "slug": "t021",
   "category": "excretion",
   "type": "AUDIO",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "腸蠕動音"
   },
   "summary": {
-    "ja": "参照音・聴取時の注意"
+    "ja": "腸蠕動音の聴き方と表し方"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -45,5 +45,72 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "excretion"
+  "icon": "excretion",
+  "table": {
+    "columns": [
+      {
+        "ja": "状態"
+      },
+      {
+        "ja": "目安"
+      }
+    ],
+    "rows": [
+      [
+        "正常",
+        "不規則にグル音が聞こえる（目安：1分間に5〜35回程度）"
+      ],
+      [
+        "減弱",
+        "まれにしか聞こえない"
+      ],
+      [
+        "消失",
+        "数分間（目安5分）聴いても聞こえない"
+      ],
+      [
+        "亢進",
+        "頻回で大きい"
+      ],
+      [
+        "金属音",
+        "高い金属的な音（腸閉塞の可能性）"
+      ]
+    ],
+    "note": {
+      "ja": "回数の目安は文献により異なります。"
+    }
+  },
+  "limits": [
+    {
+      "ja": "音源は監修・許諾済みのものを今後収録します"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

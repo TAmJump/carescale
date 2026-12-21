@@ -8,7 +8,7 @@ export interface ContentState { manifest: Manifest; expired: boolean; source: "b
 
 const parse = (raw: unknown): Manifest => {
   const m = Manifest.parse(raw);
-  m.tools = m.tools.filter((t) => t.status === "published" || (m.mode === "demo" && t.status === "demo"));
+  m.tools = m.tools.filter((t) => t.status === "published" || (m.mode === "demo" && (t.status === "demo" || t.status === "review")));
   return m;
 };
 let state: ContentState = (() => { const m = parse(bundled); return { manifest: m, expired: new Date(m.expiresAt).getTime() < Date.now(), source: "bundled" }; })();

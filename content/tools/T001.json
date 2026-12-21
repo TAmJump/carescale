@@ -3,25 +3,391 @@
   "slug": "t001",
   "category": "skin",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "DESIGN-R 2020"
   },
   "summary": {
-    "ja": "深さ・滲出液・大きさ等の標準評価"
+    "ja": "褥瘡の状態を深さ・滲出液・大きさ・炎症/感染・肉芽組織・壊死組織・ポケットで評価する。深さは合計点に含めない"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "D",
+      "label": {
+        "ja": "深さ（Depth）※合計点に含めない"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "d0",
+          "label": {
+            "ja": "d0 皮膚損傷・発赤なし"
+          }
+        },
+        {
+          "value": "d1",
+          "label": {
+            "ja": "d1 持続する発赤"
+          }
+        },
+        {
+          "value": "d2",
+          "label": {
+            "ja": "d2 真皮までの損傷"
+          }
+        },
+        {
+          "value": "D3",
+          "label": {
+            "ja": "D3 皮下組織までの損傷"
+          }
+        },
+        {
+          "value": "D4",
+          "label": {
+            "ja": "D4 皮下組織を越える損傷"
+          }
+        },
+        {
+          "value": "D5",
+          "label": {
+            "ja": "D5 関節腔・体腔に至る損傷"
+          }
+        },
+        {
+          "value": "DDTI",
+          "label": {
+            "ja": "DDTI 深部損傷褥瘡（DTI）疑い"
+          }
+        },
+        {
+          "value": "DU",
+          "label": {
+            "ja": "DU 壊死組織で覆われ深さの判定が不能"
+          }
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "label": {
+        "ja": "滲出液（Exudate）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "e0",
+          "label": {
+            "ja": "e0 なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "e1",
+          "label": {
+            "ja": "e1 少量：毎日のドレッシング交換を要しない"
+          },
+          "score": 1
+        },
+        {
+          "value": "e3",
+          "label": {
+            "ja": "e3 中等量：1日1回のドレッシング交換を要する"
+          },
+          "score": 3
+        },
+        {
+          "value": "E6",
+          "label": {
+            "ja": "E6 多量：1日2回以上のドレッシング交換を要する"
+          },
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "S",
+      "label": {
+        "ja": "大きさ（Size：長径×直交する最大径 cm²）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "s0",
+          "label": {
+            "ja": "s0 皮膚損傷なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "s3",
+          "label": {
+            "ja": "s3 4未満"
+          },
+          "score": 3
+        },
+        {
+          "value": "s6",
+          "label": {
+            "ja": "s6 4以上 16未満"
+          },
+          "score": 6
+        },
+        {
+          "value": "s8",
+          "label": {
+            "ja": "s8 16以上 36未満"
+          },
+          "score": 8
+        },
+        {
+          "value": "s9",
+          "label": {
+            "ja": "s9 36以上 64未満"
+          },
+          "score": 9
+        },
+        {
+          "value": "s12",
+          "label": {
+            "ja": "s12 64以上 100未満"
+          },
+          "score": 12
+        },
+        {
+          "value": "S15",
+          "label": {
+            "ja": "S15 100以上"
+          },
+          "score": 15
+        }
+      ]
+    },
+    {
+      "id": "I",
+      "label": {
+        "ja": "炎症/感染（Inflammation/Infection）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "i0",
+          "label": {
+            "ja": "i0 局所の炎症徴候なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "i1",
+          "label": {
+            "ja": "i1 局所の炎症徴候あり（創周囲の発赤・腫脹・熱感・疼痛）"
+          },
+          "score": 1
+        },
+        {
+          "value": "I3C",
+          "label": {
+            "ja": "I3C 臨界的定着疑い（創面にぬめり、滲出液が多い、肉芽が浮腫性で脆弱など）"
+          },
+          "score": 3
+        },
+        {
+          "value": "I3",
+          "label": {
+            "ja": "I3 局所の明らかな感染徴候あり（炎症徴候、膿、悪臭など）"
+          },
+          "score": 3
+        },
+        {
+          "value": "I9",
+          "label": {
+            "ja": "I9 全身的影響あり（発熱など）"
+          },
+          "score": 9
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "label": {
+        "ja": "肉芽組織（Granulation）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "g0",
+          "label": {
+            "ja": "g0 創が治癒した場合、創の浅い場合、DTI疑いの場合"
+          },
+          "score": 0
+        },
+        {
+          "value": "g1",
+          "label": {
+            "ja": "g1 良性肉芽が創面の90%以上"
+          },
+          "score": 1
+        },
+        {
+          "value": "g3",
+          "label": {
+            "ja": "g3 良性肉芽が創面の50%以上 90%未満"
+          },
+          "score": 3
+        },
+        {
+          "value": "G4",
+          "label": {
+            "ja": "G4 良性肉芽が創面の10%以上 50%未満"
+          },
+          "score": 4
+        },
+        {
+          "value": "G5",
+          "label": {
+            "ja": "G5 良性肉芽が創面の10%未満"
+          },
+          "score": 5
+        },
+        {
+          "value": "G6",
+          "label": {
+            "ja": "G6 良性肉芽が全く形成されていない"
+          },
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "N",
+      "label": {
+        "ja": "壊死組織（Necrotic tissue）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "n0",
+          "label": {
+            "ja": "n0 壊死組織なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "N3",
+          "label": {
+            "ja": "N3 柔らかい壊死組織あり"
+          },
+          "score": 3
+        },
+        {
+          "value": "N6",
+          "label": {
+            "ja": "N6 硬く厚い密着した壊死組織あり"
+          },
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "P",
+      "label": {
+        "ja": "ポケット（Pocket：毎回同じ体位で、ポケット全周の長径×短径から潰瘍の大きさを差し引いた cm²）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "p0",
+          "label": {
+            "ja": "p0 ポケットなし"
+          },
+          "score": 0
+        },
+        {
+          "value": "P6",
+          "label": {
+            "ja": "P6 4未満"
+          },
+          "score": 6
+        },
+        {
+          "value": "P9",
+          "label": {
+            "ja": "P9 4以上 16未満"
+          },
+          "score": 9
+        },
+        {
+          "value": "P12",
+          "label": {
+            "ja": "P12 16以上 36未満"
+          },
+          "score": 12
+        },
+        {
+          "value": "P24",
+          "label": {
+            "ja": "P24 36以上"
+          },
+          "score": 24
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "fieldIds": [
+      "E",
+      "S",
+      "I",
+      "G",
+      "N",
+      "P"
+    ],
+    "bands": [
+      {
+        "label": {
+          "ja": "合計点（深さを除く・0〜66点）"
+        },
+        "level": "info",
+        "min": 0,
+        "note": {
+          "ja": "点数が高いほど重症。経過は同じ条件で比較する。表記は「D3-e3s8i1g3n3p6：24点」のように記載"
+        }
+      }
+    ],
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T001-1",
+    "REF-T001-2"
+  ],
   "sourceCandidates": "日本褥瘡学会／NPIAP／日本皮膚科学会／ISTAP 等",
   "rights": {
     "status": "pending",
@@ -37,7 +403,72 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "all0",
+      "values": {
+        "D": "d0",
+        "E": "e0",
+        "S": "s0",
+        "I": "i0",
+        "G": "g0",
+        "N": "n0",
+        "P": "p0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0
+      }
+    },
+    {
+      "name": "ex",
+      "values": {
+        "D": "D3",
+        "E": "e3",
+        "S": "s8",
+        "I": "i1",
+        "G": "g3",
+        "N": "N3",
+        "P": "P6"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 24
+      }
+    },
+    {
+      "name": "max",
+      "values": {
+        "D": "D5",
+        "E": "E6",
+        "S": "S15",
+        "I": "I9",
+        "G": "G6",
+        "N": "N6",
+        "P": "P24"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 66
+      }
+    },
+    {
+      "name": "depth not summed",
+      "values": {
+        "D": "D5",
+        "E": "e0",
+        "S": "s0",
+        "I": "i0",
+        "G": "g0",
+        "N": "n0",
+        "P": "p0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0
+      }
+    }
+  ],
   "ledger": {
     "status": "許諾照会",
     "holder": "日本褥瘡学会／照林社",
@@ -54,5 +485,42 @@
     "action": "コンセンサス文書の図・写真等の電子化・転載は許諾照会。採点定義・版を固定。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "skin"
+  "icon": "skin",
+  "standardEdition": "2020",
+  "target": {
+    "ja": "褥瘡（重症度・経過の評価）"
+  },
+  "cautions": [
+    {
+      "ja": "深さ（D）は合計点に加えません。"
+    },
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [
+      "REF-T001-1",
+      "REF-T001-2"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "observationPoints": [],
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

@@ -3,12 +3,12 @@
   "slug": "t043",
   "category": "neuro",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "けいれん観察"
   },
   "summary": {
-    "ja": "観察事実と緊急時施設手順"
+    "ja": "けいれん発作時の観察と対応の手順"
   },
   "roles": [
     "care",
@@ -16,7 +16,7 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -47,5 +47,114 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "brain"
+  "icon": "brain",
+  "flow": {
+    "start": "q1",
+    "nodes": [
+      {
+        "id": "q1",
+        "text": {
+          "ja": "けいれんが起きています。周りの危険物を除き、顔を横に向けて時刻を確認しましたか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "確認した"
+            },
+            "next": "q2"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": {
+          "ja": "けいれんが5分以上続く、またはくり返して意識が戻らないですか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "q3"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": {
+          "ja": "呼吸が苦しそう・顔色が悪い（チアノーゼ）ですか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "はい"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "いいえ"
+            },
+            "next": "e_caution"
+          }
+        ]
+      },
+      {
+        "id": "e_alert",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "直ちに救急要請・施設の緊急手順へ。口の中に物を入れない。"
+          }
+        }
+      },
+      {
+        "id": "e_caution",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "看護職・医師へ報告。発作の時刻・持続時間・左右差・目の向き・発作後の様子を記録。"
+          }
+        }
+      }
+    ]
+  },
+  "observationPoints": [
+    {
+      "ja": "記録：開始時刻・持続時間・どこから始まったか・左右差・眼球の向き・失禁・発作後の意識"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

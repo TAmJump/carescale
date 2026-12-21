@@ -3,22 +3,190 @@
   "slug": "t099",
   "category": "special",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "小児意識評価参照"
   },
   "summary": {
-    "ja": "年齢適用・版確認"
+    "ja": "乳幼児の意識レベル（乳幼児用GCS）"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "E",
+      "label": {
+        "ja": "開眼（E）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "4",
+          "label": {
+            "ja": "4 自発的に開眼"
+          },
+          "score": 4
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 呼びかけ・音で開眼"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 痛み刺激で開眼"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 開眼しない"
+          },
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "V",
+      "label": {
+        "ja": "言語（V）乳幼児"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "5",
+          "label": {
+            "ja": "5 機嫌よく喃語を話す"
+          },
+          "score": 5
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4 不機嫌に泣く"
+          },
+          "score": 4
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 痛み刺激で泣く"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 痛み刺激でうめく"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 反応なし"
+          },
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "M",
+      "label": {
+        "ja": "運動（M）乳幼児"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "6",
+          "label": {
+            "ja": "6 自発的に目的をもって動く"
+          },
+          "score": 6
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "5 触れると逃避する"
+          },
+          "score": 5
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4 痛み刺激で逃避する"
+          },
+          "score": 4
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 異常屈曲"
+          },
+          "score": 3
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 伸展"
+          },
+          "score": 2
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 動かない"
+          },
+          "score": 1
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "軽症の目安（13〜15）"
+        },
+        "level": "caution",
+        "min": 13,
+        "max": 15
+      },
+      {
+        "label": {
+          "ja": "中等症の目安（9〜12）"
+        },
+        "level": "alert",
+        "min": 9,
+        "max": 12
+      },
+      {
+        "label": {
+          "ja": "重症の目安（8以下）"
+        },
+        "level": "alert",
+        "min": 3,
+        "max": 8
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -38,7 +206,33 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "15",
+      "values": {
+        "E": "4",
+        "V": "5",
+        "M": "6"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 15
+      }
+    },
+    {
+      "name": "8",
+      "values": {
+        "E": "2",
+        "V": "2",
+        "M": "4"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 8,
+        "label": "重症の目安（8以下）"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "各原著／関連学会／公式ライセンス",
@@ -46,5 +240,32 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "pediatric"
+  "icon": "pediatric",
+  "cautions": [
+    {
+      "ja": "年齢により使用する尺度が異なります（乳児用JCSなど）。施設で使う尺度を確認してください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

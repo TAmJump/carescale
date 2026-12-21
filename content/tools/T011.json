@@ -3,19 +3,19 @@
   "slug": "t011",
   "category": "skin",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "皮下出血・紫斑"
   },
   "summary": {
-    "ja": "観察用語"
+    "ja": "皮下出血・紫斑の大きさと色の表し方"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,75 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "emergency"
+  "icon": "emergency",
+  "table": {
+    "columns": [
+      {
+        "ja": "用語"
+      },
+      {
+        "ja": "大きさの目安"
+      },
+      {
+        "ja": "特徴"
+      }
+    ],
+    "rows": [
+      [
+        "点状出血",
+        "約2mm以下",
+        "押しても消えない小さな赤〜紫の点"
+      ],
+      [
+        "紫斑",
+        "約2mm〜1cm",
+        "赤紫色の出血斑"
+      ],
+      [
+        "斑状出血（皮下出血）",
+        "1cm以上",
+        "青紫色。時間とともに緑・黄・茶に変化"
+      ]
+    ],
+    "note": {
+      "ja": "色の変化で受傷時期を正確に推定することはできません。"
+    }
+  },
+  "observationPoints": [
+    {
+      "ja": "部位・大きさ（cm）・数・色・痛み・腫れ"
+    },
+    {
+      "ja": "原因が分からない・増える・抗凝固薬内服中の場合は報告"
+    },
+    {
+      "ja": "説明のつかないあざは虐待の可能性も考え、施設の手順に従う"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

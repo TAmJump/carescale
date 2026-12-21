@@ -203,12 +203,13 @@ export function PrintCard({ tool, size }: { tool: Tool; size: Size }) {
         <span className="pc-brand">CARE <b>SCALE.</b></span>
         <h3>{tool.title.ja.replace(/^デモ｜/, "")}</h3>
         {tool.status === "demo" && <span className="pc-demo">DEMO</span>}
+        {tool.status === "review" && <span className="pc-demo">確認版</span>}
       </header>
       <div className="pc-body"><QuickView tool={tool} compact /></div>
       <footer>
         <div className="pc-meta">
           <div>版 {tool.standardEdition ?? tool.contentVersion} ／ 確認日 {today}</div>
-          <div>出典 {tool.status === "demo" ? "なし（架空データ・実際の評価に使用不可）" : tool.referenceIds.join("、")}</div>
+          <div>出典 {tool.status === "demo" ? "なし（架空データ・実際の評価に使用不可）" : tool.ledger?.holder ?? "照合中"}</div>
           <div>評価は医療専門職の確認と施設の手順に従ってください。</div>
           <div>© 株式会社GMS{tool.rights.approvalId ? ` ／ 許諾 ${tool.rights.approvalId}` : ""}</div>
         </div>

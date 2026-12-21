@@ -61,6 +61,7 @@ export default function ToolPage() {
         right={<FavButton id={tool.id} />}
       />
       {tool.status === "demo" && <Level level="caution">架空のデモデータです。実際の評価には使用できません。</Level>}
+      {tool.status === "review" && <Level level="caution">確認版：医療監修・利用許諾の手続き前の内容です。原典・施設の基準と照らして使ってください。</Level>}
 
       <section className="qv card" aria-label="早見表">
         <div className="qv-head">
@@ -70,7 +71,7 @@ export default function ToolPage() {
         <QuickView tool={tool} />
         {tool.quickView?.type === "placeholder" && <p className="small muted">正式な図版は承認後に収録します。※画面イメージで、分類基準の表示例ではありません。</p>}
         <p className="qv-meta">
-          版 {tool.standardEdition ?? tool.contentVersion} ／ 出典 {refs.length ? refs.map((r) => r.title).join("、") : tool.status === "demo" ? "なし（架空データ）" : "—"} ／ 監修 {tool.clinicalReview.status === "approved" ? tool.clinicalReview.reviewedAt : "未監修"}
+          版 {tool.standardEdition ?? tool.contentVersion} ／ 出典 {refs.length ? refs.map((r) => r.title.split("｜")[0]).filter((x, i, a) => a.indexOf(x) === i).join("、") : tool.status === "demo" ? "なし（架空データ）" : "照合中"} ／ 監修 {tool.clinicalReview.status === "approved" ? tool.clinicalReview.reviewedAt : "未監修"}
           {tool.target && <> ／ 対象 {tool.target.ja}</>}
         </p>
       </section>

@@ -3,25 +3,41 @@
   "slug": "t028",
   "category": "circulation",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "肺聴診部位"
   },
   "summary": {
-    "ja": "模式図"
+    "ja": "肺の聴診部位と順番"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "anat-5",
+      "kind": "image",
+      "publicPath": "/img/draft/anat5.jpg",
+      "alt": {
+        "ja": "肺（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "肺"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "日本循環器学会／日本呼吸器学会／JRC／原典・施設資料",
   "rights": {
@@ -46,5 +62,58 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "respiratory"
+  "icon": "respiratory",
+  "observationPoints": [
+    {
+      "ja": "前胸部：鎖骨の上 → 第2肋間 → 第4肋間 → 側胸部の順に、左右を交互に聴く"
+    },
+    {
+      "ja": "背部：肩甲骨の間 → 肩甲骨の下 → 側胸部を左右交互に聴く"
+    },
+    {
+      "ja": "1か所で1呼吸以上聴く。左右差・副雑音・呼吸音の減弱を確認する"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "steps",
+    "panels": [
+      {
+        "label": {
+          "ja": "前胸部：鎖骨の上 → 第2肋間 → 第4肋間 → 側胸部の順に、左右を交互に聴く"
+        }
+      },
+      {
+        "label": {
+          "ja": "背部：肩甲骨の間 → 肩甲骨の下 → 側胸部を左右交互に聴く"
+        }
+      },
+      {
+        "label": {
+          "ja": "1か所で1呼吸以上聴く。左右差・副雑音・呼吸音の減弱を確認する"
+        }
+      }
+    ],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

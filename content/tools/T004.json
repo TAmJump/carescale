@@ -3,21 +3,174 @@
   "slug": "t004",
   "category": "skin",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "OHスケール"
   },
   "summary": {
-    "ja": "褥瘡発生リスク"
+    "ja": "日本人高齢者の褥瘡発生リスクを4項目で評価する（OHスケール）"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "turn",
+      "label": {
+        "ja": "自力体位変換"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "できる"
+          },
+          "score": 0
+        },
+        {
+          "value": "1.5",
+          "label": {
+            "ja": "どちらでもない"
+          },
+          "score": 1.5
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "できない"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "bone",
+      "label": {
+        "ja": "病的骨突出（仙骨部）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "1.5",
+          "label": {
+            "ja": "軽度・中等度"
+          },
+          "score": 1.5
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "高度"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "edema",
+      "label": {
+        "ja": "浮腫"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "あり"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "contract",
+      "label": {
+        "ja": "関節拘縮"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "あり"
+          },
+          "score": 1
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "偶発性褥瘡（リスクなし）"
+        },
+        "level": "info",
+        "min": 0,
+        "max": 0
+      },
+      {
+        "label": {
+          "ja": "軽度レベル"
+        },
+        "level": "caution",
+        "min": 0.5,
+        "max": 3
+      },
+      {
+        "label": {
+          "ja": "中等度レベル"
+        },
+        "level": "caution",
+        "min": 3.5,
+        "max": 6
+      },
+      {
+        "label": {
+          "ja": "高度レベル"
+        },
+        "level": "alert",
+        "min": 6.5,
+        "max": 10
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -37,7 +190,49 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "0",
+      "values": {
+        "turn": "0",
+        "bone": "0",
+        "edema": "0",
+        "contract": "0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0
+      }
+    },
+    {
+      "name": "10",
+      "values": {
+        "turn": "3",
+        "bone": "3",
+        "edema": "3",
+        "contract": "1"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 10,
+        "label": "高度レベル"
+      }
+    },
+    {
+      "name": "4.5",
+      "values": {
+        "turn": "1.5",
+        "bone": "3",
+        "edema": "0",
+        "contract": "0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 4.5,
+        "label": "中等度レベル"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "日本褥瘡学会／NPIAP／日本皮膚科学会／ISTAP 等",
@@ -45,5 +240,27 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "skin"
+  "icon": "skin",
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

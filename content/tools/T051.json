@@ -3,18 +3,18 @@
   "slug": "t051",
   "category": "lab",
   "type": "TABLE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "凝固検査参考値"
   },
   "summary": {
-    "ja": "検査法と施設差"
+    "ja": "凝固検査の参考値"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -45,5 +45,62 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "lab"
+  "icon": "lab",
+  "table": {
+    "columns": [
+      {
+        "ja": "項目"
+      },
+      {
+        "ja": "参考値（目安）"
+      }
+    ],
+    "rows": [
+      [
+        "PT-INR",
+        "0.9〜1.1（ワルファリン内服中は治療域が別に設定される）"
+      ],
+      [
+        "PT（秒）",
+        "約10〜13秒"
+      ],
+      [
+        "APTT",
+        "約25〜40秒"
+      ],
+      [
+        "フィブリノゲン",
+        "200〜400 mg/dL"
+      ],
+      [
+        "Dダイマー",
+        "1.0 μg/mL 未満"
+      ]
+    ],
+    "note": {
+      "ja": "凝固検査は試薬・測定法で基準が大きく異なります。基準値・参考値は施設・検査法・測定条件で異なります。所属施設の基準を優先してください。"
+    }
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

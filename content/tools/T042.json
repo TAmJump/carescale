@@ -3,26 +3,668 @@
   "slug": "t042",
   "category": "neuro",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "NIHSS"
   },
   "summary": {
-    "ja": "訓練・許諾・適用条件が前提"
+    "ja": "脳卒中の神経症状の重さを15項目で評価する（NIHSS）。0〜42点"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "n1A",
+      "label": {
+        "ja": "1a 意識水準"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 完全に覚醒"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 軽い刺激で覚醒"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 強い刺激でようやく覚醒"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 反射的な反応のみ・無反応"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "n1B",
+      "label": {
+        "ja": "1b 意識障害－質問（月・年齢）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 両方正解"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 一方正解"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 両方不正解"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "n1C",
+      "label": {
+        "ja": "1c 意識障害－従命（開閉眼・手を握る）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 両方可能"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 一方可能"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 両方不可能"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "label": {
+        "ja": "2 最良の注視"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 正常"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 部分的注視麻痺"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 完全注視麻痺"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "label": {
+        "ja": "3 視野"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 視野欠損なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 部分的半盲"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 完全半盲"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 両側性半盲"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "label": {
+        "ja": "4 顔面麻痺"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 正常"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 軽度の麻痺"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 部分的麻痺"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 完全麻痺"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "n5A",
+      "label": {
+        "ja": "5a 上肢の運動（左）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 下垂なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 10秒以内に下垂"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 重力に抗するが下垂"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 重力に抗せない"
+          },
+          "score": 3
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4 全く動かない"
+          },
+          "score": 4
+        }
+      ],
+      "help": {
+        "ja": "切断・関節癒合などで評価できない場合は「適用不可」（UN）"
+      }
+    },
+    {
+      "id": "n5B",
+      "label": {
+        "ja": "5b 上肢の運動（右）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 下垂なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 10秒以内に下垂"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 重力に抗するが下垂"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 重力に抗せない"
+          },
+          "score": 3
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4 全く動かない"
+          },
+          "score": 4
+        }
+      ],
+      "help": {
+        "ja": "切断・関節癒合などで評価できない場合は「適用不可」（UN）"
+      }
+    },
+    {
+      "id": "n6A",
+      "label": {
+        "ja": "6a 下肢の運動（左）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 下垂なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 5秒以内に下垂"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 重力に抗するが下垂"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 重力に抗せない"
+          },
+          "score": 3
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4 全く動かない"
+          },
+          "score": 4
+        }
+      ],
+      "help": {
+        "ja": "切断・関節癒合などで評価できない場合は「適用不可」（UN）"
+      }
+    },
+    {
+      "id": "n6B",
+      "label": {
+        "ja": "6b 下肢の運動（右）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 下垂なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 5秒以内に下垂"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 重力に抗するが下垂"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 重力に抗せない"
+          },
+          "score": 3
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4 全く動かない"
+          },
+          "score": 4
+        }
+      ],
+      "help": {
+        "ja": "切断・関節癒合などで評価できない場合は「適用不可」（UN）"
+      }
+    },
+    {
+      "id": "n7",
+      "label": {
+        "ja": "7 運動失調"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 1肢"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 2肢"
+          },
+          "score": 2
+        }
+      ],
+      "help": {
+        "ja": "切断・関節癒合などで評価できない場合は「適用不可」（UN）"
+      }
+    },
+    {
+      "id": "n8",
+      "label": {
+        "ja": "8 感覚"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 障害なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 軽度〜中等度"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 重度〜完全"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "n9",
+      "label": {
+        "ja": "9 最良の言語"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 失語なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 軽度〜中等度"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 重度"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 無言・全失語"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "n10",
+      "label": {
+        "ja": "10 構音障害"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 正常"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 軽度〜中等度"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 重度"
+          },
+          "score": 2
+        }
+      ],
+      "help": {
+        "ja": "切断・関節癒合などで評価できない場合は「適用不可」（UN）"
+      }
+    },
+    {
+      "id": "n11",
+      "label": {
+        "ja": "11 消去現象と注意障害"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": {
+            "ja": "0 異常なし"
+          },
+          "score": 0
+        },
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 1つの感覚の消去・不注意"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 重度の半側不注意"
+          },
+          "score": 2
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "症状なし"
+        },
+        "level": "info",
+        "min": 0,
+        "max": 0
+      },
+      {
+        "label": {
+          "ja": "軽症の目安"
+        },
+        "level": "caution",
+        "min": 1,
+        "max": 4
+      },
+      {
+        "label": {
+          "ja": "中等症の目安"
+        },
+        "level": "alert",
+        "min": 5,
+        "max": 15
+      },
+      {
+        "label": {
+          "ja": "中等症〜重症の目安"
+        },
+        "level": "alert",
+        "min": 16,
+        "max": 20
+      },
+      {
+        "label": {
+          "ja": "重症の目安"
+        },
+        "level": "alert",
+        "min": 21,
+        "max": 42
+      }
+    ],
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T042-1"
+  ],
   "sourceCandidates": "GCS公式／日本のJCS資料／脳卒中・神経関連学会",
   "rights": {
     "status": "pending",
@@ -38,7 +680,57 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "0",
+      "values": {
+        "n1A": "0",
+        "n1B": "0",
+        "n1C": "0",
+        "n2": "0",
+        "n3": "0",
+        "n4": "0",
+        "n5A": "0",
+        "n5B": "0",
+        "n6A": "0",
+        "n6B": "0",
+        "n7": "0",
+        "n8": "0",
+        "n9": "0",
+        "n10": "0",
+        "n11": "0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0,
+        "label": "症状なし"
+      }
+    },
+    {
+      "name": "max",
+      "values": {
+        "n1A": "3",
+        "n1B": "2",
+        "n1C": "2",
+        "n2": "2",
+        "n3": "3",
+        "n4": "3",
+        "n5A": "4",
+        "n5B": "4",
+        "n6A": "4",
+        "n6B": "4",
+        "n7": "2",
+        "n8": "2",
+        "n9": "3",
+        "n10": "2",
+        "n11": "2"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 42
+      }
+    }
+  ],
   "ledger": {
     "status": "原典確認済・条件未確認",
     "holder": "NINDS",
@@ -51,5 +743,37 @@
     "action": "訓練要件・配布条件・日本語版を確認。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "brain"
+  "icon": "brain",
+  "cautions": [
+    {
+      "ja": "NIHSSは研修を受けた評価者が、原典の手順どおりに行います。"
+    },
+    {
+      "ja": "区分の目安は文献により異なります。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [
+      "REF-T042-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

@@ -142,5 +142,245 @@
     "accessedAt": "2026-12-21",
     "permissionStatus": "pending",
     "notes": "CC BY 4.0。帰属・変更・ライセンス表示"
+  },
+  {
+    "id": "REF-T001-1",
+    "title": "日本褥瘡学会／照林社｜公式ページ",
+    "url": "https://jspu.org/medical/design-r/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "コンセンサス文書の図・写真等の電子化・転載は許諾照会。採点定義・版を固定。"
+  },
+  {
+    "id": "REF-T001-2",
+    "title": "日本褥瘡学会／照林社｜補足・許諾",
+    "url": "https://www.jspu.org/medical/books/docs/design-r2020_doc.pdf",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "コンセンサス文書の図・写真等の電子化・転載は許諾照会。採点定義・版を固定。"
+  },
+  {
+    "id": "REF-T002-1",
+    "title": "NPIAP｜公式ページ",
+    "url": "https://npiap.com/page/licensing-content",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "公式ステージ図・症例写真の使用契約を取得。DESIGN-Rとは別体系。"
+  },
+  {
+    "id": "REF-T002-2",
+    "title": "NPIAP｜補足・許諾",
+    "url": "https://npiap.com/general/?type=permission",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "公式ステージ図・症例写真の使用契約を取得。DESIGN-Rとは別体系。"
+  },
+  {
+    "id": "REF-T003-1",
+    "title": "Health Sense Ai / Braden Scale｜公式ページ",
+    "url": "https://www.bradenscale.com/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "原版かIIかを確定。IIはライセンス契約が必要。"
+  },
+  {
+    "id": "REF-T003-2",
+    "title": "Health Sense Ai / Braden Scale｜補足・許諾",
+    "url": "https://www.bradenscale.com/faqs-braden-scale-ii",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "原版かIIかを確定。IIはライセンス契約が必要。"
+  },
+  {
+    "id": "REF-T005-1",
+    "title": "ISTAP｜公式ページ",
+    "url": "https://www.skintears.org/resources",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "分類図の商用配布・翻訳の条件を照会。"
+  },
+  {
+    "id": "REF-T013-1",
+    "title": "Rome Foundation｜公式ページ",
+    "url": "https://theromefoundation.org/resources/bristol-stool-form-scale/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "ポケットカードは臨床実務用。商用組込みは別途照会。既存のNorgine図版も権利確認。"
+  },
+  {
+    "id": "REF-T013-2",
+    "title": "Rome Foundation｜補足・許諾",
+    "url": "https://theromefoundation.org/copyright-and-licensing/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "ポケットカードは臨床実務用。商用組込みは別途照会。既存のNorgine図版も権利確認。"
+  },
+  {
+    "id": "REF-T035-1",
+    "title": "日本神経学会｜公式ページ",
+    "url": "https://www.neurology-jp.org/news/news_20080715_01.html",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "JCSの定義・最新版・電子配布条件を確認。"
+  },
+  {
+    "id": "REF-T036-1",
+    "title": "Glasgow Coma Scale｜公式ページ",
+    "url": "https://www.glasgowcomascale.org/permissions/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "臨床・臨床研究は無償と記載。商用アプリ再配布は範囲を確認。"
+  },
+  {
+    "id": "REF-T038-1",
+    "title": "RCP NEWS2｜公式ページ",
+    "url": "https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "ACVPUの定義を参照。図表の帰属・改変不可等の条件を遵守。"
+  },
+  {
+    "id": "REF-T040-1",
+    "title": "American Stroke Association｜公式ページ",
+    "url": "https://www.stroke.org/en/about-stroke/stroke-symptoms",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "国内版の報告・緊急連絡プロトコルを監修確認。公式図版の使用条件は別途確認。"
+  },
+  {
+    "id": "REF-T041-1",
+    "title": "American Stroke Association｜公式ページ",
+    "url": "https://www.stroke.org/en/about-stroke/stroke-symptoms",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "米国の説明を日本国内向けに検証。図版転載条件を確認。"
+  },
+  {
+    "id": "REF-T042-1",
+    "title": "NINDS｜公式ページ",
+    "url": "https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "訓練要件・配布条件・日本語版を確認。"
+  },
+  {
+    "id": "REF-T052-1",
+    "title": "PMDA｜公式ページ",
+    "url": "https://www.pmda.go.jp/PmdaSearch/kikiSearch",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "機種・メーカー添付文書の選定が必要。色だけで用途を特定しない。"
+  },
+  {
+    "id": "REF-T053-1",
+    "title": "PMDA｜公式ページ",
+    "url": "https://www.pmda.go.jp/PmdaSearch/kikiSearch",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "メーカー/施設別採血手順・適用条件を確認。PMDA検索だけで順序は確定しない。"
+  },
+  {
+    "id": "REF-T056-1",
+    "title": "PMDA｜公式ページ",
+    "url": "https://www.pmda.go.jp/PmdaSearch/kikiSearch",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "製品別規格・資料の引用条件を確認。"
+  },
+  {
+    "id": "REF-T069-1",
+    "title": "Royal College of Physicians｜公式ページ",
+    "url": "https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "条件に従い原版のカラー図表を使用。改変不可、帰属・翻訳注記。計算UIの適用条件を確認。"
+  },
+  {
+    "id": "REF-T077-1",
+    "title": "へるす出版／監修学会｜公式ページ",
+    "url": "https://www.herusu-shuppan.co.jp/062-2/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "商用電子化、研修要件、図表の使用条件を照会。"
+  },
+  {
+    "id": "REF-T078-1",
+    "title": "JRC／医学書院｜公式ページ",
+    "url": "https://www.jrc-cpr.org/jrc-guideline-2025/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "JRC 2025の図表転載窓口は医学書院。"
+  },
+  {
+    "id": "REF-T079-1",
+    "title": "CDC｜公式ページ",
+    "url": "https://www.cdc.gov/bmi/about/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "BMIの公知計算式を独自UIで計算。日本の対象別解釈・表示基準は別途監修。"
+  },
+  {
+    "id": "REF-T080-1",
+    "title": "Nestlé／Mapi Research Trust｜公式ページ",
+    "url": "https://www.mna-elderly.com/mna-forms",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "商用利用は契約・有償の場合。フォームを勝手に改変しない。"
+  },
+  {
+    "id": "REF-T080-2",
+    "title": "Nestlé／Mapi Research Trust｜補足・許諾",
+    "url": "https://www.eiyounet.nestlehealthscience.jp/node/1765",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "商用利用は契約・有償の場合。フォームを勝手に改変しない。"
+  },
+  {
+    "id": "REF-T082-1",
+    "title": "日本摂食嚥下リハビリテーション学会｜公式ページ",
+    "url": "https://www.jsdr.or.jp/doc/classification2021.html",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "分類2021と追補Q&A、商用引用・画像条件を照会。"
+  },
+  {
+    "id": "REF-T086-1",
+    "title": "Wong-Baker FACES Foundation｜公式ページ",
+    "url": "https://wongbakerfaces.org/licensing-dashboard/commercial-use/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "商用ソフトは許諾手続。本人の自己評価用であり観察者が表情比較して採点する尺度ではない。"
+  },
+  {
+    "id": "REF-T086-2",
+    "title": "Wong-Baker FACES Foundation｜補足・許諾",
+    "url": "https://wongbakerfaces.org/resources/usage-guidelines/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "商用ソフトは許諾手続。本人の自己評価用であり観察者が表情比較して採点する尺度ではない。"
+  },
+  {
+    "id": "REF-T088-1",
+    "title": "PAR｜公式ページ",
+    "url": "https://www.parinc.com/products/MMSE",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "MMSEの版、日本語版の権利元、電子化許諾を照会。"
+  },
+  {
+    "id": "REF-T090-1",
+    "title": "4AT開発者｜公式ページ",
+    "url": "https://www.the4at.com/4at-japanese",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "CC BY 4.0。日本語公式掲載版、原版/翻訳者の帰属・変更・ライセンス表示を確認。"
+  },
+  {
+    "id": "REF-T090-2",
+    "title": "4AT開発者｜補足・許諾",
+    "url": "https://www.the4at.com/attribution",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "CC BY 4.0。日本語公式掲載版、原版/翻訳者の帰属・変更・ライセンス表示を確認。"
   }
 ]

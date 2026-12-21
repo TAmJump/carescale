@@ -24,6 +24,32 @@ export default function QuickView({ tool }: { tool: Tool }) {
       </View>
     );
   }
+  if (type === "fields") {
+    const bands = tool.formula.kind === "sum" || tool.formula.kind === "named" ? tool.formula.bands : [];
+    return (
+      <View style={{ gap: 10 }}>
+        {tool.fields.map((f) => (
+          <View key={f.id} style={{ gap: 3 }}>
+            <Text style={{ fontWeight: "700", color: C.ink, fontSize: 15 }}>{f.label.ja}{f.showIf ? "（該当時）" : ""}</Text>
+            {f.choices?.map((c) => (
+              <Text key={String(c.value)} style={{ borderLeftWidth: 3, borderLeftColor: C.line, paddingLeft: 8, color: C.ink, fontSize: 14 }}>
+                {c.label.ja}{c.score !== undefined && !c.label.ja.startsWith(String(c.score)) && !c.label.ja.startsWith("+" + c.score) ? `（${c.score}点）` : ""}
+              </Text>
+            ))}
+          </View>
+        ))}
+        {bands.map((b, i) => <T key={i} style={{ color: b.level === "alert" ? C.red : C.ink }}>{b.level === "alert" ? "！" : b.level === "caution" ? "△" : "・"}{b.label.ja}</T>)}
+        {tool.observationPoints.map((p, i) => <T key={"o" + i} style={{ color: C.muted }}>・{p.ja}</T>)}
+      </View>
+    );
+  }
+  if (type === "flow" && tool.flow) {
+    return (
+      <View style={{ gap: 6 }}>
+        {tool.flow.nodes.filter((n) => !n.end).map((n, i) => <T key={n.id}>{i + 1}. {n.text.ja}</T>)}
+      </View>
+    );
+  }
   if (type === "scale") {
     const f = tool.fields[0];
     const bands = tool.formula.kind === "sum" ? tool.formula.bands : [];

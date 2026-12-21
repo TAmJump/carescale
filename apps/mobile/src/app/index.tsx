@@ -60,7 +60,7 @@ export default function Home() {
       {favs.length > 0 && (<><H>お気に入り</H><List tools={favs} /></>)}
       {manifest.mode === "demo" && (
         <View style={{ borderLeftWidth: 3, borderLeftColor: C.red, paddingLeft: 12 }}>
-          <T small muted>デモ版：表示しているツールはすべて架空のデータです。医学的な評価基準は、医療監修と利用許諾の確認が済んだものから順に収録します。</T>
+          <T small muted>確認版：収録している評価基準は、医療監修と利用許諾の手続き前の内容です。正式版では監修・許諾が済んだものから順に公開します。</T>
         </View>
       )}
     </Screen>

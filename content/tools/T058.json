@@ -3,12 +3,12 @@
   "slug": "t058",
   "category": "lab",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "個人防護具"
   },
   "summary": {
-    "ja": "種類・施設手順"
+    "ja": "個人防護具の着け方・外し方の順番"
   },
   "roles": [
     "care",
@@ -16,13 +16,29 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "dev-11",
+      "kind": "image",
+      "publicPath": "/img/draft/dev11.jpg",
+      "alt": {
+        "ja": "手袋（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "手袋"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "JCCLS／採血関連ガイドライン／PMDA／機器添付文書",
   "rights": {
@@ -47,5 +63,70 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "infection"
+  "icon": "infection",
+  "table": {
+    "columns": [
+      {
+        "ja": "順番"
+      },
+      {
+        "ja": "着ける"
+      },
+      {
+        "ja": "外す"
+      }
+    ],
+    "rows": [
+      [
+        "1",
+        "ガウン・エプロン",
+        "手袋"
+      ],
+      [
+        "2",
+        "マスク",
+        "ゴーグル・フェイスシールド"
+      ],
+      [
+        "3",
+        "ゴーグル・フェイスシールド",
+        "ガウン・エプロン"
+      ],
+      [
+        "4",
+        "手袋",
+        "マスク"
+      ],
+      [
+        "",
+        "（着ける前に手指衛生）",
+        "（外した後に手指衛生）"
+      ]
+    ],
+    "note": {
+      "ja": "外すときは汚染した面に触れないようにします。施設の感染対策マニュアルに従ってください。"
+    }
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

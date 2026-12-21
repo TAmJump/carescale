@@ -3,12 +3,12 @@
   "slug": "t078",
   "category": "emergency",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "成人BLS参照"
   },
   "summary": {
-    "ja": "最新版公式ガイド、施設手順優先"
+    "ja": "成人の一次救命処置（BLS）の流れ"
   },
   "roles": [
     "care",
@@ -16,14 +16,16 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T078-1"
+  ],
   "sourceCandidates": "RCP NEWS2／JRC／救急医学関連学会／地域プロトコル",
   "rights": {
     "status": "pending",
@@ -52,5 +54,129 @@
     "action": "JRC 2025の図表転載窓口は医学書院。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "emergency"
+  "icon": "emergency",
+  "flow": {
+    "start": "q1",
+    "nodes": [
+      {
+        "id": "q1",
+        "text": {
+          "ja": "周囲の安全を確認し、肩をたたいて呼びかけます。反応はありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ない・分からない"
+            },
+            "next": "q2"
+          },
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_obs"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": {
+          "ja": "大声で応援を呼び、119番通報とAEDを依頼しましたか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "依頼した"
+            },
+            "next": "q3"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": {
+          "ja": "胸と腹の動きを見て、普段どおりの呼吸がありますか？（10秒以内）"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ない・分からない"
+            },
+            "next": "e_cpr"
+          },
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_pos"
+          }
+        ]
+      },
+      {
+        "id": "e_cpr",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "直ちに胸骨圧迫：強く（約5cm、6cmを超えない）、速く（100〜120回/分）、絶え間なく。人工呼吸ができれば30:2。AEDが届いたら電源を入れ、音声指示に従う。"
+          }
+        }
+      },
+      {
+        "id": "e_pos",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "回復体位などで呼吸を観察しながら、救急隊の到着を待つ。呼吸が普段どおりでなくなったら胸骨圧迫を開始。"
+          }
+        }
+      },
+      {
+        "id": "e_obs",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "状態を観察し、必要に応じて応援・救急要請。"
+          }
+        }
+      }
+    ]
+  },
+  "cautions": [
+    {
+      "ja": "JRC蘇生ガイドラインの最新版と施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [
+      "REF-T078-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

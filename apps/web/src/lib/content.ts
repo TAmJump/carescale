@@ -18,7 +18,7 @@ async function fetchManifest() {
     if (!res.ok) throw new Error(String(res.status));
     const m = Manifest.parse(await res.json());
     // 公開マニフェストに draft が混ざっていたら表示しない（二重の安全策）
-    m.tools = m.tools.filter((t) => t.status === "published" || (m.mode === "demo" && t.status === "demo"));
+    m.tools = m.tools.filter((t) => t.status === "published" || (m.mode === "demo" && (t.status === "demo" || t.status === "review")));
     cache = { status: "ready", manifest: m, expired: new Date(m.expiresAt).getTime() < Date.now() };
   } catch (e) {
     cache = { status: "error", expired: false, error: "コンテンツを読み込めませんでした。通信状態を確認してください。" };

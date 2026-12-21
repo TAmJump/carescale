@@ -3,26 +3,467 @@
   "slug": "t069",
   "category": "emergency",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "NEWS2"
   },
   "summary": {
-    "ja": "対象・酸素スケール選択・欠測処理"
+    "ja": "6つの生理学的指標で急変リスクを点数化する（NEWS2）"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "rr",
+      "label": {
+        "ja": "呼吸数（回/分）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "r1",
+          "label": {
+            "ja": "8以下"
+          },
+          "score": 3
+        },
+        {
+          "value": "r2",
+          "label": {
+            "ja": "9〜11"
+          },
+          "score": 1
+        },
+        {
+          "value": "r3",
+          "label": {
+            "ja": "12〜20"
+          },
+          "score": 0
+        },
+        {
+          "value": "r4",
+          "label": {
+            "ja": "21〜24"
+          },
+          "score": 2
+        },
+        {
+          "value": "r5",
+          "label": {
+            "ja": "25以上"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "label": {
+        "ja": "SpO2の評価に使うスケール"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": false,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "スケール1（通常）"
+          },
+          "score": 0
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "スケール2（高CO2血症で目標SpO2 88〜92%と医師が指示）"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "spo2a",
+      "label": {
+        "ja": "SpO2（スケール1）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "a1",
+          "label": {
+            "ja": "91%以下"
+          },
+          "score": 3
+        },
+        {
+          "value": "a2",
+          "label": {
+            "ja": "92〜93%"
+          },
+          "score": 2
+        },
+        {
+          "value": "a3",
+          "label": {
+            "ja": "94〜95%"
+          },
+          "score": 1
+        },
+        {
+          "value": "a4",
+          "label": {
+            "ja": "96%以上"
+          },
+          "score": 0
+        }
+      ],
+      "showIf": {
+        "fieldId": "scale",
+        "equals": "1"
+      }
+    },
+    {
+      "id": "spo2b",
+      "label": {
+        "ja": "SpO2（スケール2）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "b1",
+          "label": {
+            "ja": "83%以下"
+          },
+          "score": 3
+        },
+        {
+          "value": "b2",
+          "label": {
+            "ja": "84〜85%"
+          },
+          "score": 2
+        },
+        {
+          "value": "b3",
+          "label": {
+            "ja": "86〜87%"
+          },
+          "score": 1
+        },
+        {
+          "value": "b4",
+          "label": {
+            "ja": "88〜92%、または室内気で93%以上"
+          },
+          "score": 0
+        },
+        {
+          "value": "b5",
+          "label": {
+            "ja": "酸素投与下で93〜94%"
+          },
+          "score": 1
+        },
+        {
+          "value": "b6",
+          "label": {
+            "ja": "酸素投与下で95〜96%"
+          },
+          "score": 2
+        },
+        {
+          "value": "b7",
+          "label": {
+            "ja": "酸素投与下で97%以上"
+          },
+          "score": 3
+        }
+      ],
+      "showIf": {
+        "fieldId": "scale",
+        "equals": "2"
+      }
+    },
+    {
+      "id": "o2",
+      "label": {
+        "ja": "酸素投与"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "air",
+          "label": {
+            "ja": "室内気"
+          },
+          "score": 0
+        },
+        {
+          "value": "o2",
+          "label": {
+            "ja": "酸素投与あり"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "sbp",
+      "label": {
+        "ja": "収縮期血圧（mmHg）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "s1",
+          "label": {
+            "ja": "90以下"
+          },
+          "score": 3
+        },
+        {
+          "value": "s2",
+          "label": {
+            "ja": "91〜100"
+          },
+          "score": 2
+        },
+        {
+          "value": "s3",
+          "label": {
+            "ja": "101〜110"
+          },
+          "score": 1
+        },
+        {
+          "value": "s4",
+          "label": {
+            "ja": "111〜219"
+          },
+          "score": 0
+        },
+        {
+          "value": "s5",
+          "label": {
+            "ja": "220以上"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "hr",
+      "label": {
+        "ja": "脈拍（回/分）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "h1",
+          "label": {
+            "ja": "40以下"
+          },
+          "score": 3
+        },
+        {
+          "value": "h2",
+          "label": {
+            "ja": "41〜50"
+          },
+          "score": 1
+        },
+        {
+          "value": "h3",
+          "label": {
+            "ja": "51〜90"
+          },
+          "score": 0
+        },
+        {
+          "value": "h4",
+          "label": {
+            "ja": "91〜110"
+          },
+          "score": 1
+        },
+        {
+          "value": "h5",
+          "label": {
+            "ja": "111〜130"
+          },
+          "score": 2
+        },
+        {
+          "value": "h6",
+          "label": {
+            "ja": "131以上"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "cons",
+      "label": {
+        "ja": "意識（ACVPU）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "A",
+          "label": {
+            "ja": "A 意識清明"
+          },
+          "score": 0
+        },
+        {
+          "value": "CVPU",
+          "label": {
+            "ja": "C/V/P/U（新たな混乱・声・痛み・反応なし）"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "temp",
+      "label": {
+        "ja": "体温（℃）"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "t1",
+          "label": {
+            "ja": "35.0以下"
+          },
+          "score": 3
+        },
+        {
+          "value": "t2",
+          "label": {
+            "ja": "35.1〜36.0"
+          },
+          "score": 1
+        },
+        {
+          "value": "t3",
+          "label": {
+            "ja": "36.1〜38.0"
+          },
+          "score": 0
+        },
+        {
+          "value": "t4",
+          "label": {
+            "ja": "38.1〜39.0"
+          },
+          "score": 1
+        },
+        {
+          "value": "t5",
+          "label": {
+            "ja": "39.1以上"
+          },
+          "score": 2
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "0点：低リスク"
+        },
+        "level": "info",
+        "min": 0,
+        "max": 0
+      },
+      {
+        "label": {
+          "ja": "1〜4点：低リスク"
+        },
+        "level": "info",
+        "min": 1,
+        "max": 4,
+        "note": {
+          "ja": "観察の頻度を施設の基準で設定"
+        }
+      },
+      {
+        "label": {
+          "ja": "5〜6点：中リスク"
+        },
+        "level": "alert",
+        "min": 5,
+        "max": 6,
+        "note": {
+          "ja": "緊急の評価が必要。看護職・医師へ報告"
+        }
+      },
+      {
+        "label": {
+          "ja": "7点以上：高リスク"
+        },
+        "level": "alert",
+        "min": 7,
+        "max": 20,
+        "note": {
+          "ja": "緊急対応チーム等による評価。施設の緊急手順へ"
+        }
+      }
+    ],
+    "anyScore": {
+      "score": 3,
+      "unlessTotalAtLeast": 5,
+      "result": {
+        "label": {
+          "ja": "いずれか1項目が3点：低〜中リスク"
+        },
+        "level": "caution",
+        "note": {
+          "ja": "医師による緊急の評価を検討"
+        }
+      }
+    },
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T069-1"
+  ],
   "sourceCandidates": "RCP NEWS2／JRC／救急医学関連学会／地域プロトコル",
   "rights": {
     "status": "pending",
@@ -38,7 +479,79 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "0",
+      "values": {
+        "rr": "r3",
+        "scale": "1",
+        "spo2a": "a4",
+        "o2": "air",
+        "sbp": "s4",
+        "hr": "h3",
+        "cons": "A",
+        "temp": "t3"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0,
+        "label": "0点：低リスク"
+      }
+    },
+    {
+      "name": "single3",
+      "values": {
+        "rr": "r1",
+        "scale": "1",
+        "spo2a": "a4",
+        "o2": "air",
+        "sbp": "s4",
+        "hr": "h3",
+        "cons": "A",
+        "temp": "t3"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 3,
+        "label": "いずれか1項目が3点：低〜中リスク"
+      }
+    },
+    {
+      "name": "7",
+      "values": {
+        "rr": "r4",
+        "scale": "1",
+        "spo2a": "a3",
+        "o2": "o2",
+        "sbp": "s3",
+        "hr": "h4",
+        "cons": "A",
+        "temp": "t3"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 7,
+        "label": "7点以上：高リスク"
+      }
+    },
+    {
+      "name": "scale2",
+      "values": {
+        "rr": "r3",
+        "scale": "2",
+        "spo2b": "b4",
+        "o2": "air",
+        "sbp": "s4",
+        "hr": "h3",
+        "cons": "A",
+        "temp": "t3"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0
+      }
+    }
+  ],
   "ledger": {
     "status": "条件付き利用候補",
     "holder": "Royal College of Physicians",
@@ -51,5 +564,35 @@
     "action": "条件に従い原版のカラー図表を使用。改変不可、帰属・翻訳注記。計算UIの適用条件を確認。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "emergency"
+  "icon": "emergency",
+  "standardEdition": "NEWS2（2017）",
+  "cautions": [
+    {
+      "ja": "NEWS2の原版（Royal College of Physicians）の図表・条件に従い、帰属を表示します。小児・妊婦は対象外。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [
+      "REF-T069-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

@@ -3,19 +3,19 @@
   "slug": "t072",
   "category": "emergency",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "ABCDE観察"
   },
   "summary": {
-    "ja": "系統的観察と施設プロトコル"
+    "ja": "ABCDEの順に系統的に観察する"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,168 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "emergency"
+  "icon": "emergency",
+  "flow": {
+    "start": "a",
+    "nodes": [
+      {
+        "id": "a",
+        "text": {
+          "ja": "A（気道）：話せる・空気の通り道は保たれている？（いびき・ゴロゴロ音・異物）"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "問題あり"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "問題なし"
+            },
+            "next": "b"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "text": {
+          "ja": "B（呼吸）：呼吸数・SpO2・呼吸の仕方に異常は？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "異常あり"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "問題なし"
+            },
+            "next": "c"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "text": {
+          "ja": "C（循環）：脈拍・血圧・皮膚の冷感・CRT・出血に異常は？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "異常あり"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "問題なし"
+            },
+            "next": "d"
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "text": {
+          "ja": "D（意識・神経）：意識レベル・瞳孔・血糖・麻痺に異常は？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "異常あり"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "問題なし"
+            },
+            "next": "e"
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "text": {
+          "ja": "E（全身）：体温・皮膚・外傷・発疹に異常は？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "異常あり"
+            },
+            "next": "e_caution"
+          },
+          {
+            "label": {
+              "ja": "問題なし"
+            },
+            "next": "e_ok"
+          }
+        ]
+      },
+      {
+        "id": "e_alert",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "異常を見つけた段階で対応・応援要請を優先し、施設の緊急手順に従ってください。"
+          }
+        }
+      },
+      {
+        "id": "e_caution",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "看護職・医師へ報告してください。"
+          }
+        }
+      },
+      {
+        "id": "e_ok",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "定期的に再評価してください。"
+          }
+        }
+      }
+    ]
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

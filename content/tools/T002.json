@@ -3,26 +3,237 @@
   "slug": "t002",
   "category": "skin",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "褥瘡ステージ分類"
   },
   "summary": {
-    "ja": "段階と観察項目の比較、画像単独判定不可"
+    "ja": "褥瘡（圧迫創傷）の段階を見比べる。NPIAPの分類に沿った観察の目安"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "stage",
+      "label": {
+        "ja": "最も近い段階"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "ステージ1"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "ステージ2"
+          }
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "ステージ3"
+          }
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "ステージ4"
+          }
+        },
+        {
+          "value": "U",
+          "label": {
+            "ja": "判定不能"
+          }
+        },
+        {
+          "value": "DTI",
+          "label": {
+            "ja": "深部損傷（DTI）疑い"
+          }
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "decision-table",
+    "rules": [
+      {
+        "when": {
+          "stage": "1"
+        },
+        "result": {
+          "label": {
+            "ja": "ステージ1"
+          },
+          "level": "caution"
+        }
+      },
+      {
+        "when": {
+          "stage": "2"
+        },
+        "result": {
+          "label": {
+            "ja": "ステージ2"
+          },
+          "level": "caution"
+        }
+      },
+      {
+        "when": {
+          "stage": "3"
+        },
+        "result": {
+          "label": {
+            "ja": "ステージ3"
+          },
+          "level": "alert"
+        }
+      },
+      {
+        "when": {
+          "stage": "4"
+        },
+        "result": {
+          "label": {
+            "ja": "ステージ4"
+          },
+          "level": "alert"
+        }
+      },
+      {
+        "when": {
+          "stage": "U"
+        },
+        "result": {
+          "label": {
+            "ja": "判定不能"
+          },
+          "level": "alert"
+        }
+      },
+      {
+        "when": {
+          "stage": "DTI"
+        },
+        "result": {
+          "label": {
+            "ja": "深部損傷（DTI）疑い"
+          },
+          "level": "alert"
+        }
+      }
+    ],
     "validated": false
   },
-  "assets": [],
-  "referenceIds": [],
+  "assets": [
+    {
+      "id": "pi-1",
+      "kind": "image",
+      "publicPath": "/img/draft/pi1.jpg",
+      "alt": {
+        "ja": "ステージ1（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "ステージ1"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pi-2",
+      "kind": "image",
+      "publicPath": "/img/draft/pi2.jpg",
+      "alt": {
+        "ja": "ステージ2（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "ステージ2"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pi-3",
+      "kind": "image",
+      "publicPath": "/img/draft/pi3.jpg",
+      "alt": {
+        "ja": "ステージ3（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "ステージ3"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pi-4",
+      "kind": "image",
+      "publicPath": "/img/draft/pi4.jpg",
+      "alt": {
+        "ja": "ステージ4（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "ステージ4"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pi-5",
+      "kind": "image",
+      "publicPath": "/img/draft/pi5.jpg",
+      "alt": {
+        "ja": "判定不能（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "判定不能"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pi-6",
+      "kind": "image",
+      "publicPath": "/img/draft/pi6.jpg",
+      "alt": {
+        "ja": "DTI疑い（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "DTI疑い"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
+  "referenceIds": [
+    "REF-T002-1",
+    "REF-T002-2"
+  ],
   "sourceCandidates": "日本褥瘡学会／NPIAP／日本皮膚科学会／ISTAP 等",
   "rights": {
     "status": "pending",
@@ -38,7 +249,28 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "s1",
+      "values": {
+        "stage": "1"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "ステージ1"
+      }
+    },
+    {
+      "name": "dti",
+      "values": {
+        "stage": "DTI"
+      },
+      "expect": {
+        "status": "ok",
+        "label": "深部損傷（DTI）疑い"
+      }
+    }
+  ],
   "ledger": {
     "status": "許諾照会",
     "holder": "NPIAP",
@@ -55,5 +287,99 @@
     "action": "公式ステージ図・症例写真の使用契約を取得。DESIGN-Rとは別体系。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "skin"
+  "icon": "skin",
+  "observationPoints": [
+    {
+      "ja": "ステージ1：皮膚は保たれ、指で押しても消えない発赤がある"
+    },
+    {
+      "ja": "ステージ2：真皮が露出した部分的な皮膚欠損（浅い潰瘍・水疱）"
+    },
+    {
+      "ja": "ステージ3：全層の皮膚欠損。脂肪が見えることがある"
+    },
+    {
+      "ja": "ステージ4：皮膚と組織の全層欠損。筋膜・筋・腱・骨などが露出"
+    },
+    {
+      "ja": "判定不能：壊死組織などで覆われ深さが分からない"
+    },
+    {
+      "ja": "深部損傷（DTI）疑い：皮膚は保たれ、暗赤色・紫色の変色や血疱がある"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "visual-grid",
+    "panels": [
+      {
+        "label": {
+          "ja": "ステージ1"
+        },
+        "assetId": "pi-1"
+      },
+      {
+        "label": {
+          "ja": "ステージ2"
+        },
+        "assetId": "pi-2"
+      },
+      {
+        "label": {
+          "ja": "ステージ3"
+        },
+        "assetId": "pi-3"
+      },
+      {
+        "label": {
+          "ja": "ステージ4"
+        },
+        "assetId": "pi-4"
+      },
+      {
+        "label": {
+          "ja": "判定不能"
+        },
+        "assetId": "pi-5"
+      },
+      {
+        "label": {
+          "ja": "DTI疑い"
+        },
+        "assetId": "pi-6"
+      }
+    ],
+    "referenceIds": [
+      "REF-T002-1",
+      "REF-T002-2"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "limits": [
+    {
+      "ja": "画像は概念図のドラフトです。NPIAPの正式図版は許諾後に差し替えます"
+    },
+    {
+      "ja": "写真や外観だけで深さは確定できません"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

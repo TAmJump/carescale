@@ -3,22 +3,80 @@
   "slug": "t071",
   "category": "emergency",
   "type": "CALC",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "ショックインデックス"
   },
   "summary": {
-    "ja": "参考指数・適用限界"
+    "ja": "ショック指数（心拍数 ÷ 収縮期血圧）を計算する"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "hr",
+      "label": {
+        "ja": "心拍数"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "回/分",
+      "min": 20,
+      "max": 250,
+      "unknownAllowed": false,
+      "naAllowed": false
+    },
+    {
+      "id": "sbp",
+      "label": {
+        "ja": "収縮期血圧"
+      },
+      "type": "number",
+      "required": true,
+      "unit": "mmHg",
+      "min": 30,
+      "max": 300,
+      "unknownAllowed": false,
+      "naAllowed": false
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "named",
+    "name": "ratio",
+    "args": {
+      "numerator": "hr",
+      "denominator": "sbp"
+    },
+    "decimals": 2,
+    "unit": "",
+    "bands": [
+      {
+        "label": {
+          "ja": "1.0未満"
+        },
+        "level": "info",
+        "max": 0.99
+      },
+      {
+        "label": {
+          "ja": "1.0以上：ショックの可能性（出血量の目安 約1L）"
+        },
+        "level": "alert",
+        "min": 1.0,
+        "max": 1.49
+      },
+      {
+        "label": {
+          "ja": "1.5以上：重度のショックの可能性"
+        },
+        "level": "alert",
+        "min": 1.5
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -38,7 +96,32 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "0.6",
+      "values": {
+        "hr": 72,
+        "sbp": 120
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0.6,
+        "label": "1.0未満"
+      }
+    },
+    {
+      "name": "1.2",
+      "values": {
+        "hr": 120,
+        "sbp": 100
+      },
+      "expect": {
+        "status": "ok",
+        "score": 1.2,
+        "label": "1.0以上：ショックの可能性（出血量の目安 約1L）"
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "RCP NEWS2／JRC／救急医学関連学会／地域プロトコル",
@@ -46,5 +129,35 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "circulation"
+  "icon": "circulation",
+  "cautions": [
+    {
+      "ja": "参考となる指標です。β遮断薬内服・高齢者などでは当てはまらないことがあります。"
+    },
+    {
+      "ja": "この表示だけで診断・重症度・治療を決めないでください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

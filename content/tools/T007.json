@@ -3,12 +3,12 @@
   "slug": "t007",
   "category": "skin",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "発赤・皮膚色"
   },
   "summary": {
-    "ja": "色調と消退の観察、肌色差を考慮"
+    "ja": "発赤が圧迫を除いても消えるかを確認する（指押し法・ガラス板圧診法）"
   },
   "roles": [
     "care",
@@ -16,7 +16,7 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -47,5 +47,117 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "skin"
+  "icon": "skin",
+  "flow": {
+    "start": "q1",
+    "nodes": [
+      {
+        "id": "q1",
+        "text": {
+          "ja": "発赤の部位を指（または透明な板）で3秒ほど押し、離します。白っぽくなりますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "白くなる（消退する）"
+            },
+            "next": "e1"
+          },
+          {
+            "label": {
+              "ja": "白くならない（消退しない）"
+            },
+            "next": "e2"
+          },
+          {
+            "label": {
+              "ja": "判断できない（皮膚の色が濃いなど）"
+            },
+            "next": "e3"
+          }
+        ]
+      },
+      {
+        "id": "e1",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "一時的な発赤の可能性。除圧・体位変換を続け、30分程度後に再確認してください。"
+          }
+        }
+      },
+      {
+        "id": "e2",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "持続する発赤（褥瘡ステージ1/d1相当の疑い）。除圧し、看護職へ報告してください。"
+          }
+        }
+      },
+      {
+        "id": "e3",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "熱感・硬さ・痛み・周囲との色の違いも確認し、看護職へ相談してください。"
+          }
+        }
+      }
+    ]
+  },
+  "observationPoints": [
+    {
+      "ja": "色の濃い皮膚では発赤が見えにくい。熱感・硬結・痛み・浮腫も確認する"
+    },
+    {
+      "ja": "照明を一定にし、左右・周囲と比べる"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "quickView": {
+    "enabled": true,
+    "type": "steps",
+    "panels": [
+      {
+        "label": {
+          "ja": "色の濃い皮膚では発赤が見えにくい。熱感・硬結・痛み・浮腫も確認する"
+        }
+      },
+      {
+        "label": {
+          "ja": "照明を一定にし、左右・周囲と比べる"
+        }
+      }
+    ],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

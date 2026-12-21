@@ -3,25 +3,146 @@
   "slug": "t016",
   "category": "excretion",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "尿色・混濁"
   },
   "summary": {
-    "ja": "外観・追加確認"
+    "ja": "尿の色とにごりの観察ポイント"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "urine-1",
+      "kind": "image",
+      "publicPath": "/img/draft/u1.jpg",
+      "alt": {
+        "ja": "淡い黄色（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "淡い黄色"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-2",
+      "kind": "image",
+      "publicPath": "/img/draft/u2.jpg",
+      "alt": {
+        "ja": "黄色（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "黄色"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-3",
+      "kind": "image",
+      "publicPath": "/img/draft/u3.jpg",
+      "alt": {
+        "ja": "濃い黄色（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "濃い黄色"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-4",
+      "kind": "image",
+      "publicPath": "/img/draft/u4.jpg",
+      "alt": {
+        "ja": "琥珀色（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "琥珀色"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-5",
+      "kind": "image",
+      "publicPath": "/img/draft/u5.jpg",
+      "alt": {
+        "ja": "橙色（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "橙色"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-6",
+      "kind": "image",
+      "publicPath": "/img/draft/u6.jpg",
+      "alt": {
+        "ja": "赤色・ピンク色（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "赤色・ピンク色"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-7",
+      "kind": "image",
+      "publicPath": "/img/draft/u7.jpg",
+      "alt": {
+        "ja": "茶色（コーラ色）（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "茶色（コーラ色）"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-8",
+      "kind": "image",
+      "publicPath": "/img/draft/u8.jpg",
+      "alt": {
+        "ja": "白く濁っている（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "白く濁っている"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "Bristol原著／消化器・泌尿器関連学会／施設資料",
   "rights": {
@@ -46,5 +167,129 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "excretion"
+  "icon": "excretion",
+  "quickView": {
+    "enabled": true,
+    "type": "visual-grid",
+    "panels": [
+      {
+        "label": {
+          "ja": "淡い黄色"
+        },
+        "assetId": "urine-1"
+      },
+      {
+        "label": {
+          "ja": "黄色"
+        },
+        "assetId": "urine-2"
+      },
+      {
+        "label": {
+          "ja": "濃い黄色"
+        },
+        "assetId": "urine-3"
+      },
+      {
+        "label": {
+          "ja": "琥珀色"
+        },
+        "assetId": "urine-4"
+      },
+      {
+        "label": {
+          "ja": "橙色"
+        },
+        "assetId": "urine-5"
+      },
+      {
+        "label": {
+          "ja": "赤色・ピンク色"
+        },
+        "assetId": "urine-6"
+      },
+      {
+        "label": {
+          "ja": "茶色（コーラ色）"
+        },
+        "assetId": "urine-7"
+      },
+      {
+        "label": {
+          "ja": "白く濁っている"
+        },
+        "assetId": "urine-8"
+      }
+    ],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "table": {
+    "columns": [
+      {
+        "ja": "見え方"
+      },
+      {
+        "ja": "考えられること（例）"
+      }
+    ],
+    "rows": [
+      [
+        "淡い黄色〜黄色",
+        "通常の範囲"
+      ],
+      [
+        "濃い黄色〜琥珀色",
+        "濃縮尿（水分不足など）"
+      ],
+      [
+        "橙色",
+        "濃縮・薬（ビタミン剤など）・ビリルビン"
+      ],
+      [
+        "赤色・ピンク色",
+        "血尿の可能性・食べ物・薬"
+      ],
+      [
+        "茶色（コーラ色）",
+        "ビリルビン尿・筋肉の障害など"
+      ],
+      [
+        "白濁・浮遊物",
+        "感染・結晶など"
+      ],
+      [
+        "泡が消えない",
+        "たんぱく尿の可能性"
+      ]
+    ]
+  },
+  "limits": [
+    {
+      "ja": "色だけで病気・脱水・重症度は判断できない"
+    },
+    {
+      "ja": "照明・容器・端末で色は変わる"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

@@ -3,25 +3,288 @@
   "slug": "t003",
   "category": "skin",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "ブレーデンスケール"
   },
   "summary": {
-    "ja": "褥瘡発生リスク"
+    "ja": "褥瘡発生のリスクを6項目（知覚・湿潤・活動性・可動性・栄養・摩擦とずれ）で評価する。点数が低いほど高リスク"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "sensory",
+      "label": {
+        "ja": "知覚の認知"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 全く知覚なし"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 重度の障害あり"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 軽度の障害あり"
+          },
+          "score": 3
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4 障害なし"
+          },
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "moisture",
+      "label": {
+        "ja": "湿潤"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 常に湿っている"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 たいてい湿っている"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 時々湿っている"
+          },
+          "score": 3
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4 めったに湿っていない"
+          },
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "activity",
+      "label": {
+        "ja": "活動性"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 臥床"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 座位可能"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 時々歩行可能"
+          },
+          "score": 3
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4 歩行可能"
+          },
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "mobility",
+      "label": {
+        "ja": "可動性"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 全く体動なし"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 非常に限られる"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 やや限られる"
+          },
+          "score": 3
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4 自由に体動する"
+          },
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "nutrition",
+      "label": {
+        "ja": "栄養状態"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 不良"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 やや不良"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 良好"
+          },
+          "score": 3
+        },
+        {
+          "value": "4",
+          "label": {
+            "ja": "4 非常に良好"
+          },
+          "score": 4
+        }
+      ]
+    },
+    {
+      "id": "friction",
+      "label": {
+        "ja": "摩擦とずれ"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "1 問題あり"
+          },
+          "score": 1
+        },
+        {
+          "value": "2",
+          "label": {
+            "ja": "2 潜在的に問題あり"
+          },
+          "score": 2
+        },
+        {
+          "value": "3",
+          "label": {
+            "ja": "3 問題なし"
+          },
+          "score": 3
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "病院の危険点（14点以下）に該当"
+        },
+        "level": "alert",
+        "min": 6,
+        "max": 14
+      },
+      {
+        "label": {
+          "ja": "介護施設・在宅の危険点（17点以下）に該当"
+        },
+        "level": "caution",
+        "min": 15,
+        "max": 17
+      },
+      {
+        "label": {
+          "ja": "危険点を上回る"
+        },
+        "level": "info",
+        "min": 18,
+        "max": 23
+      }
+    ],
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T003-1",
+    "REF-T003-2"
+  ],
   "sourceCandidates": "日本褥瘡学会／NPIAP／日本皮膚科学会／ISTAP 等",
   "rights": {
     "status": "pending",
@@ -37,7 +300,54 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "min",
+      "values": {
+        "sensory": "1",
+        "moisture": "1",
+        "activity": "1",
+        "mobility": "1",
+        "nutrition": "1",
+        "friction": "1"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 6
+      }
+    },
+    {
+      "name": "max",
+      "values": {
+        "sensory": "4",
+        "moisture": "4",
+        "activity": "4",
+        "mobility": "4",
+        "nutrition": "4",
+        "friction": "3"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 23
+      }
+    },
+    {
+      "name": "16",
+      "values": {
+        "sensory": "3",
+        "moisture": "3",
+        "activity": "2",
+        "mobility": "3",
+        "nutrition": "3",
+        "friction": "2"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 16,
+        "label": "介護施設・在宅の危険点（17点以下）に該当"
+      }
+    }
+  ],
   "ledger": {
     "status": "許諾照会",
     "holder": "Health Sense Ai / Braden Scale",
@@ -54,5 +364,39 @@
     "action": "原版かIIかを確定。IIはライセンス契約が必要。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "skin"
+  "icon": "skin",
+  "standardEdition": "原版",
+  "cautions": [
+    {
+      "ja": "危険点は施設の種類で異なる目安が使われます（病院14点、介護施設・在宅17点など）。施設の基準に従ってください。"
+    },
+    {
+      "ja": "Braden Scale II は別の版です。使用する版を確認してください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [
+      "REF-T003-1",
+      "REF-T003-2"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

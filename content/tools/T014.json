@@ -3,19 +3,19 @@
   "slug": "t014",
   "category": "excretion",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "便の色・性状"
   },
   "summary": {
-    "ja": "色や混入物の観察、原因の断定不可"
+    "ja": "便の色・混入物の観察ポイント"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,82 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "excretion"
+  "icon": "excretion",
+  "table": {
+    "columns": [
+      {
+        "ja": "色・性状"
+      },
+      {
+        "ja": "考えられること（例）"
+      },
+      {
+        "ja": "対応"
+      }
+    ],
+    "rows": [
+      [
+        "黄土色〜茶色",
+        "通常",
+        " "
+      ],
+      [
+        "黒色・タール状",
+        "上部消化管出血の可能性。鉄剤などでも黒くなる",
+        "報告"
+      ],
+      [
+        "赤色・血液の付着",
+        "下部消化管・痔からの出血の可能性。食べ物でも赤くなる",
+        "報告"
+      ],
+      [
+        "白色〜灰白色",
+        "胆汁の流れの障害の可能性。バリウム後",
+        "報告"
+      ],
+      [
+        "緑色",
+        "腸の通過が速い・食べ物・薬",
+        "継続観察"
+      ],
+      [
+        "粘液・膿の混入",
+        "腸の炎症の可能性",
+        "報告"
+      ]
+    ]
+  },
+  "limits": [
+    {
+      "ja": "この表示だけで診断・重症度・治療を決めないでください。"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

@@ -3,25 +3,41 @@
   "slug": "t030",
   "category": "circulation",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "心電図12誘導装着位置"
   },
   "summary": {
-    "ja": "誘導配置の参照"
+    "ja": "12誘導心電図の電極の位置"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "dev-5",
+      "kind": "image",
+      "publicPath": "/img/draft/dev5.jpg",
+      "alt": {
+        "ja": "心電図の電極（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "心電図の電極"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "日本循環器学会／日本呼吸器学会／JRC／原典・施設資料",
   "rights": {
@@ -46,5 +62,95 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "circulation"
+  "icon": "circulation",
+  "table": {
+    "columns": [
+      {
+        "ja": "電極"
+      },
+      {
+        "ja": "位置"
+      },
+      {
+        "ja": "色（国内で一般的）"
+      }
+    ],
+    "rows": [
+      [
+        "V1",
+        "第4肋間胸骨右縁",
+        "赤"
+      ],
+      [
+        "V2",
+        "第4肋間胸骨左縁",
+        "黄"
+      ],
+      [
+        "V3",
+        "V2とV4の中間",
+        "緑"
+      ],
+      [
+        "V4",
+        "第5肋間左鎖骨中線上",
+        "茶"
+      ],
+      [
+        "V5",
+        "V4と同じ高さの左前腋窩線上",
+        "黒"
+      ],
+      [
+        "V6",
+        "V4と同じ高さの左中腋窩線上",
+        "紫"
+      ],
+      [
+        "右手",
+        "右手首",
+        "赤"
+      ],
+      [
+        "左手",
+        "左手首",
+        "黄"
+      ],
+      [
+        "左足",
+        "左足首",
+        "緑"
+      ],
+      [
+        "右足",
+        "右足首（アース）",
+        "黒"
+      ]
+    ],
+    "note": {
+      "ja": "機器・施設により色や表示が異なることがあります。"
+    }
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

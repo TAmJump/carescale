@@ -3,12 +3,12 @@
   "slug": "t057",
   "category": "lab",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "手指衛生"
   },
   "summary": {
-    "ja": "感染対策の観察・参照"
+    "ja": "手指衛生のタイミングと手順"
   },
   "roles": [
     "care",
@@ -16,7 +16,7 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -47,5 +47,62 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "infection"
+  "icon": "infection",
+  "table": {
+    "columns": [
+      {
+        "ja": "5つのタイミング（WHO）"
+      },
+      {
+        "ja": "例"
+      }
+    ],
+    "rows": [
+      [
+        "1 患者さんに触れる前",
+        "介助・バイタル測定の前"
+      ],
+      [
+        "2 清潔・無菌操作の前",
+        "吸引・口腔ケア・カテーテル操作の前"
+      ],
+      [
+        "3 体液に触れた可能性がある後",
+        "排泄介助・手袋を外した後"
+      ],
+      [
+        "4 患者さんに触れた後",
+        "介助の後"
+      ],
+      [
+        "5 患者さんの周りの物に触れた後",
+        "ベッド柵・リネンに触れた後"
+      ]
+    ],
+    "note": {
+      "ja": "擦式アルコール：20〜30秒、手洗い：40〜60秒。目に見える汚れ・ノロウイルスなどが疑われる場合は流水と石けん。"
+    }
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

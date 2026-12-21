@@ -3,22 +3,387 @@
   "slug": "t061",
   "category": "rehab",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "Barthel Index"
   },
   "summary": {
-    "ja": "ADL評価"
+    "ja": "日常生活動作（ADL）を10項目で評価する（Barthel Index）。0〜100点"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "feed",
+      "label": {
+        "ja": "食事"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "10",
+          "label": {
+            "ja": "自立"
+          },
+          "score": 10
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "部分介助"
+          },
+          "score": 5
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "全介助"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "transfer",
+      "label": {
+        "ja": "車椅子からベッドへの移乗"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "15",
+          "label": {
+            "ja": "自立"
+          },
+          "score": 15
+        },
+        {
+          "value": "10",
+          "label": {
+            "ja": "軽度の介助・見守り"
+          },
+          "score": 10
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "座ることはできるが移乗は介助"
+          },
+          "score": 5
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "全介助・不可能"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "groom",
+      "label": {
+        "ja": "整容"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "5",
+          "label": {
+            "ja": "自立"
+          },
+          "score": 5
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "介助"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "toilet",
+      "label": {
+        "ja": "トイレ動作"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "10",
+          "label": {
+            "ja": "自立"
+          },
+          "score": 10
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "部分介助"
+          },
+          "score": 5
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "全介助"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "bath",
+      "label": {
+        "ja": "入浴"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "5",
+          "label": {
+            "ja": "自立"
+          },
+          "score": 5
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "介助"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "label": {
+        "ja": "歩行"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "15",
+          "label": {
+            "ja": "45m以上歩行（補装具可）"
+          },
+          "score": 15
+        },
+        {
+          "value": "10",
+          "label": {
+            "ja": "45m以上の介助歩行"
+          },
+          "score": 10
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "歩行不能だが車椅子で45m以上操作可"
+          },
+          "score": 5
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "上記以外"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "stairs",
+      "label": {
+        "ja": "階段昇降"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "10",
+          "label": {
+            "ja": "自立"
+          },
+          "score": 10
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "介助・見守り"
+          },
+          "score": 5
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "不能"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "dress",
+      "label": {
+        "ja": "着替え"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "10",
+          "label": {
+            "ja": "自立"
+          },
+          "score": 10
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "部分介助"
+          },
+          "score": 5
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "上記以外"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "bowel",
+      "label": {
+        "ja": "排便コントロール"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "10",
+          "label": {
+            "ja": "失禁なし"
+          },
+          "score": 10
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "ときどき失禁"
+          },
+          "score": 5
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "上記以外"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "bladder",
+      "label": {
+        "ja": "排尿コントロール"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": false,
+      "choices": [
+        {
+          "value": "10",
+          "label": {
+            "ja": "失禁なし"
+          },
+          "score": 10
+        },
+        {
+          "value": "5",
+          "label": {
+            "ja": "ときどき失禁"
+          },
+          "score": 5
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "上記以外"
+          },
+          "score": 0
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "全自立"
+        },
+        "level": "info",
+        "min": 100,
+        "max": 100
+      },
+      {
+        "label": {
+          "ja": "部分自立"
+        },
+        "level": "caution",
+        "min": 60,
+        "max": 95
+      },
+      {
+        "label": {
+          "ja": "大部分介助"
+        },
+        "level": "alert",
+        "min": 40,
+        "max": 55
+      },
+      {
+        "label": {
+          "ja": "全介助に近い"
+        },
+        "level": "alert",
+        "min": 0,
+        "max": 35
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -38,7 +403,47 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "100",
+      "values": {
+        "feed": "10",
+        "transfer": "15",
+        "groom": "5",
+        "toilet": "10",
+        "bath": "5",
+        "walk": "15",
+        "stairs": "10",
+        "dress": "10",
+        "bowel": "10",
+        "bladder": "10"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 100,
+        "label": "全自立"
+      }
+    },
+    {
+      "name": "0",
+      "values": {
+        "feed": "0",
+        "transfer": "0",
+        "groom": "0",
+        "toilet": "0",
+        "bath": "0",
+        "walk": "0",
+        "stairs": "0",
+        "dress": "0",
+        "bowel": "0",
+        "bladder": "0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "日本リハビリテーション医学会／原著／利用条件",
@@ -46,5 +451,32 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "adl"
+  "icon": "adl",
+  "cautions": [
+    {
+      "ja": "「できる」ではなく「している」動作で評価します。区分の目安は文献により異なります。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

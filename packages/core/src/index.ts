@@ -33,9 +33,14 @@ function fieldsFor(tool: Tool, ids?: string[]): Field[] {
 }
 
 /** 入力値を検証。範囲外・選択肢外は invalid。 */
+export function isActive(f: Field, values: Values): boolean {
+  return !f.showIf || values[f.showIf.fieldId] === f.showIf.equals;
+}
+
 export function validate(tool: Tool, values: Values, ids?: string[]): Result {
   const r = empty();
   for (const f of fieldsFor(tool, ids)) {
+    if (!isActive(f, values)) continue;
     const v = values[f.id];
     if (v === undefined || v === "") {
       if (f.required) r.missing.push(f.id);
@@ -92,6 +97,8 @@ const NAMED: Record<string, { args: string[]; fn: (a: Record<string, number>) =>
   dripRate: { args: ["volumeMl", "dropsPerMl", "minutes"], fn: (a) => (a.volumeMl * a.dropsPerMl) / a.minutes },
   // 流量(mL/時) = 輸液量mL ÷ 時間(時)
   flowRate: { args: ["volumeMl", "hours"], fn: (a) => a.volumeMl / a.hours },
+  // 尿量(mL/kg/時) = 尿量mL ÷ 体重kg ÷ 時間(時)
+  urineRate: { args: ["volumeMl", "weightKg", "hours"], fn: (a) => a.volumeMl / a.weightKg / a.hours },
 };
 
 function matches(cond: unknown, v: Value | undefined): boolean {
@@ -112,7 +119,7 @@ export function evaluate(tool: Tool, values: Values): Result {
     case "none":
       return validate(tool, values);
     case "sum": {
-      const fields = fieldsFor(tool, f.fieldIds).filter((x) => x.type === "enum");
+      const fields = fieldsFor(tool, f.fieldIds).filter((x) => x.type === "enum" && isActive(x, values));
       const r = validate(tool, values, fields.map((x) => x.id));
       if (r.status !== "ok") return r;
       let total = 0;
@@ -129,6 +136,10 @@ export function evaluate(tool: Tool, values: Values): Result {
       }
       r.score = total;
       applyBand(r, band(f.bands, total));
+      if (f.anyScore && (f.anyScore.unlessTotalAtLeast === undefined || total < f.anyScore.unlessTotalAtLeast)) {
+        const hit = fields.some((fd) => fd.choices!.find((x) => x.value === values[fd.id])?.score === f.anyScore!.score);
+        if (hit) applyBand(r, f.anyScore.result);
+      }
       return r;
     }
     case "decision-table": {

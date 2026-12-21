@@ -3,12 +3,12 @@
   "slug": "t023",
   "category": "circulation",
   "type": "TABLE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "成人バイタル早見"
   },
   "summary": {
-    "ja": "対象・測定条件付き参考値"
+    "ja": "成人のバイタルサインの参考範囲"
   },
   "roles": [
     "care",
@@ -16,7 +16,7 @@
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -47,5 +47,70 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "circulation"
+  "icon": "circulation",
+  "table": {
+    "columns": [
+      {
+        "ja": "項目"
+      },
+      {
+        "ja": "参考範囲（安静時・成人）"
+      }
+    ],
+    "rows": [
+      [
+        "脈拍",
+        "60〜100 回/分"
+      ],
+      [
+        "呼吸数",
+        "12〜20 回/分"
+      ],
+      [
+        "SpO2",
+        "96〜99%（室内気）"
+      ],
+      [
+        "体温（腋窩）",
+        "36〜37℃前後（個人差あり）"
+      ],
+      [
+        "血圧（診察室）",
+        "正常 120/80 mmHg 未満。高血圧 140/90 mmHg 以上"
+      ]
+    ],
+    "population": {
+      "ja": "成人・安静時"
+    },
+    "note": {
+      "ja": "平常時の値（ベースライン）との比較が大切です。基準値・参考値は施設・検査法・測定条件で異なります。所属施設の基準を優先してください。"
+    }
+  },
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

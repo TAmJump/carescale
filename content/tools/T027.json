@@ -3,19 +3,19 @@
   "slug": "t027",
   "category": "circulation",
   "type": "AUDIO",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "呼吸副雑音"
   },
   "summary": {
-    "ja": "正常/異常音の参照"
+    "ja": "呼吸音（副雑音）の名称と特徴"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,82 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "respiratory"
+  "icon": "respiratory",
+  "table": {
+    "columns": [
+      {
+        "ja": "名称"
+      },
+      {
+        "ja": "聞こえ方"
+      },
+      {
+        "ja": "主に聞こえる時相"
+      }
+    ],
+    "rows": [
+      [
+        "細かい断続性副雑音（捻髪音）",
+        "「パチパチ」細かい音",
+        "吸気の終わり"
+      ],
+      [
+        "粗い断続性副雑音（水泡音）",
+        "「ブクブク」粗い音",
+        "吸気の初め〜呼気"
+      ],
+      [
+        "高音性連続性副雑音（笛音）",
+        "「ヒューヒュー」",
+        "呼気に多い"
+      ],
+      [
+        "低音性連続性副雑音（いびき音）",
+        "「グーグー」",
+        "呼気に多い"
+      ],
+      [
+        "ストライダー",
+        "上気道で聞こえる高い音",
+        "吸気"
+      ],
+      [
+        "胸膜摩擦音",
+        "「ギュッギュッ」こすれる音",
+        "吸気・呼気"
+      ]
+    ]
+  },
+  "limits": [
+    {
+      "ja": "音源は監修・許諾済みのものを今後収録します"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

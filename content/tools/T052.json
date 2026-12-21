@@ -3,25 +3,43 @@
   "slug": "t052",
   "category": "lab",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "採血管種類"
   },
   "summary": {
-    "ja": "メーカー・施設差"
+    "ja": "採血管の種類と主な用途"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
-  "assets": [],
-  "referenceIds": [],
+  "assets": [
+    {
+      "id": "dev-6",
+      "kind": "image",
+      "publicPath": "/img/draft/dev6.jpg",
+      "alt": {
+        "ja": "採血管（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "採血管"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
+  "referenceIds": [
+    "REF-T052-1"
+  ],
   "sourceCandidates": "JCCLS／採血関連ガイドライン／PMDA／機器添付文書",
   "rights": {
     "status": "pending",
@@ -50,5 +68,68 @@
     "action": "機種・メーカー添付文書の選定が必要。色だけで用途を特定しない。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "lab"
+  "icon": "lab",
+  "table": {
+    "columns": [
+      {
+        "ja": "採血管（添加剤）"
+      },
+      {
+        "ja": "主な検査"
+      }
+    ],
+    "rows": [
+      [
+        "血清用（凝固促進剤・分離剤）",
+        "生化学・免疫・感染症"
+      ],
+      [
+        "クエン酸ナトリウム（3.2%）",
+        "凝固検査（規定量まで採血）"
+      ],
+      [
+        "EDTA",
+        "血算・HbA1c・血液型"
+      ],
+      [
+        "ヘパリン",
+        "血漿での生化学・血液ガス"
+      ],
+      [
+        "フッ化ナトリウム（解糖阻止剤）",
+        "血糖"
+      ],
+      [
+        "血液培養ボトル（好気・嫌気）",
+        "血液培養"
+      ]
+    ],
+    "note": {
+      "ja": "キャップの色はメーカーにより異なります。色だけで判断せず、ラベルの表示で確認してください。"
+    }
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [
+      "REF-T052-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

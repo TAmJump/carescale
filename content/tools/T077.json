@@ -3,26 +3,28 @@
   "slug": "t077",
   "category": "emergency",
   "type": "TABLE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "JTAS参照"
   },
   "summary": {
-    "ja": "公式利用許諾・研修要件確認後"
+    "ja": "緊急度判定（JTAS）の5段階"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
   "assets": [],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-T077-1"
+  ],
   "sourceCandidates": "RCP NEWS2／JRC／救急医学関連学会／地域プロトコル",
   "rights": {
     "status": "pending",
@@ -51,5 +53,77 @@
     "action": "商用電子化、研修要件、図表の使用条件を照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "emergency"
+  "icon": "emergency",
+  "table": {
+    "columns": [
+      {
+        "ja": "レベル"
+      },
+      {
+        "ja": "名称"
+      },
+      {
+        "ja": "再評価・診察までの目安"
+      }
+    ],
+    "rows": [
+      [
+        "1",
+        "蘇生",
+        "直ちに"
+      ],
+      [
+        "2",
+        "緊急",
+        "15分以内"
+      ],
+      [
+        "3",
+        "準緊急",
+        "30分以内"
+      ],
+      [
+        "4",
+        "低緊急",
+        "60分以内"
+      ],
+      [
+        "5",
+        "非緊急",
+        "120分以内"
+      ]
+    ],
+    "note": {
+      "ja": "判定は研修を受けた者が、公式の判定基準（へるす出版）に従って行います。"
+    }
+  },
+  "cautions": [
+    {
+      "ja": "JTASの判定基準そのものは許諾後に収録します。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [
+      "REF-T077-1"
+    ],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

@@ -10,8 +10,10 @@ fs.rmSync(assetDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 fs.mkdirSync(assetDir, { recursive: true });
 const lines = [];
+const seen = new Set();
 for (const t of man.tools) for (const a of t.assets) {
-  if (!a.publicPath) continue;
+  if (!a.publicPath || seen.has(a.publicPath)) continue;
+  seen.add(a.publicPath);
   const rel = a.publicPath.replace(/^\//, "");
   fs.mkdirSync(path.dirname(path.join(assetDir, rel)), { recursive: true });
   fs.copyFileSync(path.join(src, rel), path.join(assetDir, rel));

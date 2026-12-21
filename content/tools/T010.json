@@ -3,18 +3,18 @@
   "slug": "t010",
   "category": "skin",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "肉芽・壊死組織"
   },
   "summary": {
-    "ja": "外観参照、深部を断定しない"
+    "ja": "創面の肉芽と壊死組織の見え方の目安"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -45,5 +45,77 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "skin"
+  "icon": "skin",
+  "table": {
+    "columns": [
+      {
+        "ja": "組織"
+      },
+      {
+        "ja": "見え方"
+      },
+      {
+        "ja": "観察のポイント"
+      }
+    ],
+    "rows": [
+      [
+        "良性肉芽",
+        "鮮紅色・つやがある・細かい粒状",
+        "治癒が進んでいるサイン"
+      ],
+      [
+        "不良肉芽",
+        "暗赤色・浮腫状・もろく出血しやすい",
+        "臨界的定着・感染・圧迫の可能性"
+      ],
+      [
+        "過剰肉芽",
+        "創縁より盛り上がる",
+        "治療方針を確認"
+      ],
+      [
+        "スラフ（柔らかい壊死）",
+        "黄色〜白色・軟らかい・付着",
+        "DESIGN-R N3 相当の目安"
+      ],
+      [
+        "エスカー（硬い壊死）",
+        "黒色〜茶色・硬く乾燥",
+        "DESIGN-R N6 相当の目安。下の深さは判定できない"
+      ]
+    ]
+  },
+  "limits": [
+    {
+      "ja": "外観から深部の状態は断定できません"
+    }
+  ],
+  "cautions": [
+    {
+      "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

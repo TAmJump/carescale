@@ -3,18 +3,18 @@
   "slug": "t060",
   "category": "rehab",
   "type": "VISUAL",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "ROM"
   },
   "summary": {
-    "ja": "測定部位・肢位の参照"
+    "ja": "関節可動域（ROM）の参考値（主な関節）"
   },
   "roles": [
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -45,5 +45,95 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "rom"
+  "icon": "rom",
+  "table": {
+    "columns": [
+      {
+        "ja": "関節"
+      },
+      {
+        "ja": "運動"
+      },
+      {
+        "ja": "参考可動域"
+      }
+    ],
+    "rows": [
+      [
+        "肩",
+        "屈曲／伸展",
+        "180°／50°"
+      ],
+      [
+        "肩",
+        "外転／内転",
+        "180°／0°"
+      ],
+      [
+        "肩",
+        "外旋／内旋",
+        "60°／80°"
+      ],
+      [
+        "肘",
+        "屈曲／伸展",
+        "145°／5°"
+      ],
+      [
+        "手",
+        "掌屈／背屈",
+        "90°／70°"
+      ],
+      [
+        "股",
+        "屈曲／伸展",
+        "125°／15°"
+      ],
+      [
+        "股",
+        "外転／内転",
+        "45°／20°"
+      ],
+      [
+        "膝",
+        "屈曲／伸展",
+        "130°／0°"
+      ],
+      [
+        "足",
+        "背屈／底屈",
+        "20°／45°"
+      ],
+      [
+        "頸部",
+        "屈曲／伸展",
+        "60°／50°"
+      ]
+    ],
+    "note": {
+      "ja": "日本整形外科学会・日本リハビリテーション医学会の参考可動域（2022年改訂）に基づく目安。測定法は原典に従ってください。"
+    }
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

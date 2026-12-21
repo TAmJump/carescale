@@ -5,13 +5,16 @@ import { Tool } from "../packages/schema/src/index.ts";
 import { evaluate, runTestCases, searchTools, normalize, UNKNOWN, NA } from "../packages/core/src/index.ts";
 
 const dir = (d: string) => fs.readdirSync(d).map((f) => Tool.parse(JSON.parse(fs.readFileSync(path.join(d, f), "utf8"))));
-const demo = dir("content/demo");
+const demo = dir("tests/fixtures-demo");
 const drafts = dir("content/tools");
 
 describe("content", () => {
-  it("100 drafts parse and stay draft/pending", () => {
+  it("100 tools parse, are review (not published) and rights are pending", () => {
     expect(drafts).toHaveLength(100);
-    for (const t of drafts) { expect(t.status).toBe("draft"); expect(t.rights.status).toBe("pending"); }
+    for (const t of drafts) { expect(t.status).toBe("review"); expect(t.rights.status).toBe("pending"); expect(t.clinicalReview.status).toBe("pending"); }
+  });
+  it("all 100 golden cases pass", () => {
+    for (const t of drafts) expect(runTestCases(t)).toEqual([]);
   });
   it("demo golden cases all pass", () => {
     for (const t of demo) expect(runTestCases(t)).toEqual([]);

@@ -3,25 +3,56 @@
   "slug": "t033",
   "category": "circulation",
   "type": "TABLE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "酸素デバイス比較"
   },
   "summary": {
-    "ja": "構造と用途、投与指示は扱わない"
+    "ja": "酸素投与器具の種類と特徴"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "dev-9",
+      "kind": "image",
+      "publicPath": "/img/draft/dev9.jpg",
+      "alt": {
+        "ja": "酸素マスク（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "酸素マスク"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    },
+    {
+      "id": "dev-10",
+      "kind": "image",
+      "publicPath": "/img/draft/dev10.jpg",
+      "alt": {
+        "ja": "鼻カニューレ（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "鼻カニューレ"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "approvalId": null,
+      "clinicalReviewed": false
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "日本循環器学会／日本呼吸器学会／JRC／原典・施設資料",
   "rights": {
@@ -46,5 +77,75 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "respiratory"
+  "icon": "respiratory",
+  "table": {
+    "columns": [
+      {
+        "ja": "器具"
+      },
+      {
+        "ja": "流量の目安"
+      },
+      {
+        "ja": "吸入酸素濃度の目安"
+      }
+    ],
+    "rows": [
+      [
+        "鼻カニューレ",
+        "1〜5 L/分",
+        "約24〜40%"
+      ],
+      [
+        "簡易酸素マスク",
+        "5〜10 L/分",
+        "約35〜50%"
+      ],
+      [
+        "リザーバー付きマスク",
+        "10〜15 L/分",
+        "約60〜90%"
+      ],
+      [
+        "ベンチュリーマスク",
+        "器具の指定による",
+        "24〜50%（設定どおり）"
+      ],
+      [
+        "高流量鼻カニューレ",
+        "〜60 L/分",
+        "21〜100%（設定どおり）"
+      ]
+    ],
+    "note": {
+      "ja": "酸素の流量・器具の変更は医師の指示によります。簡易マスクは5 L/分未満で使わない（呼気の再吸入）。"
+    }
+  },
+  "cautions": [
+    {
+      "ja": "酸素投与中は火気厳禁。CO2がたまりやすい方（COPDなど）は指示された目標SpO2を守ってください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

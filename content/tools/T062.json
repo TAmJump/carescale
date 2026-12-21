@@ -3,22 +3,257 @@
   "slug": "t062",
   "category": "rehab",
   "type": "CHOICE",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "IADL"
   },
   "summary": {
-    "ja": "使用版の明示"
+    "ja": "手段的日常生活動作（IADL）を8項目で評価する（Lawtonの尺度）。各項目 自立1点"
   },
   "roles": [
     "care",
     "nurse"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
-  "fields": [],
+  "contentVersion": "1.0-review",
+  "fields": [
+    {
+      "id": "phone",
+      "label": {
+        "ja": "電話の使用"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "自分でしている（自立）"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "一部または全部に介助が必要"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "label": {
+        "ja": "買い物"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "自分でしている（自立）"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "一部または全部に介助が必要"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "label": {
+        "ja": "食事の準備"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "自分でしている（自立）"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "一部または全部に介助が必要"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "label": {
+        "ja": "家事"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "自分でしている（自立）"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "一部または全部に介助が必要"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "laundry",
+      "label": {
+        "ja": "洗濯"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "自分でしている（自立）"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "一部または全部に介助が必要"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "label": {
+        "ja": "外出時の移動・交通機関"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "自分でしている（自立）"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "一部または全部に介助が必要"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "med",
+      "label": {
+        "ja": "服薬の管理"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "自分でしている（自立）"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "一部または全部に介助が必要"
+          },
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "label": {
+        "ja": "金銭の管理"
+      },
+      "type": "enum",
+      "required": true,
+      "unknownAllowed": true,
+      "naAllowed": true,
+      "choices": [
+        {
+          "value": "1",
+          "label": {
+            "ja": "自分でしている（自立）"
+          },
+          "score": 1
+        },
+        {
+          "value": "0",
+          "label": {
+            "ja": "一部または全部に介助が必要"
+          },
+          "score": 0
+        }
+      ]
+    }
+  ],
   "formula": {
-    "kind": "none",
+    "kind": "sum",
+    "bands": [
+      {
+        "label": {
+          "ja": "すべて自立"
+        },
+        "level": "info",
+        "min": 8,
+        "max": 8
+      },
+      {
+        "label": {
+          "ja": "一部に支援が必要"
+        },
+        "level": "caution",
+        "min": 4,
+        "max": 7
+      },
+      {
+        "label": {
+          "ja": "多くに支援が必要"
+        },
+        "level": "alert",
+        "min": 0,
+        "max": 3
+      }
+    ],
     "validated": false
   },
   "assets": [],
@@ -38,7 +273,43 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": [],
+  "testCases": [
+    {
+      "name": "8",
+      "values": {
+        "phone": "1",
+        "shop": "1",
+        "cook": "1",
+        "house": "1",
+        "laundry": "1",
+        "transport": "1",
+        "med": "1",
+        "money": "1"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 8,
+        "label": "すべて自立"
+      }
+    },
+    {
+      "name": "0",
+      "values": {
+        "phone": "0",
+        "shop": "0",
+        "cook": "0",
+        "house": "0",
+        "laundry": "0",
+        "transport": "0",
+        "med": "0",
+        "money": "0"
+      },
+      "expect": {
+        "status": "ok",
+        "score": 0
+      }
+    }
+  ],
   "ledger": {
     "status": "原典・権利未確認",
     "holder": "日本リハビリテーション医学会／原著／利用条件",
@@ -46,5 +317,32 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "adl"
+  "icon": "adl",
+  "cautions": [
+    {
+      "ja": "原典では性別・生活状況により評価する項目が異なります。行っていない項目の扱いは施設で統一してください。"
+    }
+  ],
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "fields",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

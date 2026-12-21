@@ -3,19 +3,19 @@
   "slug": "t044",
   "category": "neuro",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "神経学的左右差"
   },
   "summary": {
-    "ja": "観察部位・追加確認"
+    "ja": "左右差（麻痺・感覚）の確認"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,96 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "brain"
+  "icon": "brain",
+  "flow": {
+    "start": "q1",
+    "nodes": [
+      {
+        "id": "q1",
+        "text": {
+          "ja": "両腕を前に伸ばし手のひらを上にして目を閉じてもらうと、片方が下がる・内側に回りますか？（バレー徴候）"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "q2"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": {
+          "ja": "手を握る力・足の動き・触った感じに左右差がありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "e_ok"
+          }
+        ]
+      },
+      {
+        "id": "e_alert",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "新しい左右差は脳卒中などの可能性。発症時刻を確認し、直ちに報告・緊急手順へ。"
+          }
+        }
+      },
+      {
+        "id": "e_ok",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "左右差はありません。以前の状態と比べて変化がないか確認してください。"
+          }
+        }
+      }
+    ]
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }

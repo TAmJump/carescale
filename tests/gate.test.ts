@@ -11,11 +11,12 @@ describe("release gate", () => {
     expect(manifest().tools).toHaveLength(0);
     run("demo");
     const m = manifest();
-    expect(m.tools.every((t: { status: string }) => t.status === "demo")).toBe(true);
+    expect(m.tools.every((t: { status: string }) => t.status === "review")).toBe(true);
+    expect(m.tools.length).toBe(100);
   });
   it("a published tool that fails its golden case breaks the build", () => {
     const f = "content/tools/T999_tmp.json";
-    const t = JSON.parse(fs.readFileSync("content/demo/DEMO-001.json", "utf8"));
+    const t = JSON.parse(fs.readFileSync("tests/fixtures-demo/DEMO-001.json", "utf8"));
     Object.assign(t, { id: "T999", status: "published", sourceVerified: true, regulatoryReview: { status: "completed" }, rights: { status: "approved", approvalId: "X", display: "approved", print: "pending", pdfDistribution: "pending" }, clinicalReview: { status: "approved", reviewedAt: "2026-12-21", reviewerId: "R" } });
     t.testCases[0].expect.score = 99;
     t.assets = []; delete t.quickView;
@@ -26,7 +27,7 @@ describe("release gate", () => {
 
 import { Tool, canDisplay, canPrint, canPdf } from "../packages/schema/src/index.ts";
 describe("v1.1 display / print gates", () => {
-  const base = JSON.parse(fs.readFileSync("content/demo/DEMO-001.json", "utf8"));
+  const base = JSON.parse(fs.readFileSync("tests/fixtures-demo/DEMO-001.json", "utf8"));
   const pub = (over: object) => Tool.parse({ ...base, id: "T998", status: "published", sourceVerified: true, regulatoryReview: { status: "completed" }, clinicalReview: { status: "approved", reviewedAt: "x", reviewerId: "r" }, ...over });
   it("display needs rights.display", () => {
     expect(canDisplay(pub({ rights: { status: "approved", approvalId: "A", display: "pending" } }))).toBe(false);
@@ -66,7 +67,7 @@ describe("v1.2 paper master", () => {
 });
 
 describe("ledger release flag", () => {
-  const base = JSON.parse(fs.readFileSync("content/demo/DEMO-001.json", "utf8"));
+  const base = JSON.parse(fs.readFileSync("tests/fixtures-demo/DEMO-001.json", "utf8"));
   const mk = (o: object) => Tool.parse({ ...base, id: "T997", status: "published", clinicalReview: { status: "approved", reviewedAt: "x", reviewerId: "r" }, rights: { status: "approved", approvalId: "A", display: "approved" }, sourceVerified: true, regulatoryReview: { status: "completed" }, ...o });
   it("needs source verification and regulatory review", () => {
     expect(canDisplay(mk({}))).toBe(true);

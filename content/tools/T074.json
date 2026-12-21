@@ -3,19 +3,19 @@
   "slug": "t074",
   "category": "emergency",
   "type": "FLOW",
-  "status": "draft",
+  "status": "review",
   "title": {
     "ja": "外傷の観察"
   },
   "summary": {
-    "ja": "状態・追加観察"
+    "ja": "外傷の初期観察（生命に関わる所見を先に）"
   },
   "roles": [
     "nurse",
     "ems"
   ],
   "aliases": [],
-  "contentVersion": "0.1-draft",
+  "contentVersion": "1.0-review",
   "fields": [],
   "formula": {
     "kind": "none",
@@ -46,5 +46,172 @@
     "action": "候補先から最新版原典・版を確定。図・数値・音源・計算式を個別検証し、商用条件照会。",
     "updatedAt": "2026-12-21"
   },
-  "icon": "emergency"
+  "icon": "emergency",
+  "flow": {
+    "start": "q1",
+    "nodes": [
+      {
+        "id": "q1",
+        "text": {
+          "ja": "大量の出血がありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_bleed"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "q2"
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": {
+          "ja": "気道・呼吸・意識に異常がありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_alert"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "q3"
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": {
+          "ja": "頭を打った・首の痛み・手足のしびれがありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_neck"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "q4"
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": {
+          "ja": "変形・腫れ・強い痛みがある部位がありますか？"
+        },
+        "options": [
+          {
+            "label": {
+              "ja": "ある"
+            },
+            "next": "e_caution"
+          },
+          {
+            "label": {
+              "ja": "ない"
+            },
+            "next": "e_ok"
+          }
+        ]
+      },
+      {
+        "id": "e_bleed",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "清潔なガーゼ等で強く圧迫して止血し、応援・救急要請。"
+          }
+        }
+      },
+      {
+        "id": "e_alert",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "救急要請・施設の緊急手順へ。"
+          }
+        }
+      },
+      {
+        "id": "e_neck",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "alert",
+          "message": {
+            "ja": "首を動かさないようにして応援を呼び、医師へ報告。"
+          }
+        }
+      },
+      {
+        "id": "e_caution",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "caution",
+          "message": {
+            "ja": "無理に動かさず固定・冷却し、看護職・医師へ報告。"
+          }
+        }
+      },
+      {
+        "id": "e_ok",
+        "text": {
+          "ja": "終了"
+        },
+        "end": {
+          "level": "info",
+          "message": {
+            "ja": "受傷状況を記録し、時間をおいて再確認してください（頭部打撲後の変化など）。"
+          }
+        }
+      }
+    ]
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "flow",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  }
 }
