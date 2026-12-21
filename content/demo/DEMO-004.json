@@ -4,7 +4,10 @@
   "referenceIds": [],
   "rights": {
     "status": "not_required",
-    "approvalId": null
+    "approvalId": null,
+    "display": "not_required",
+    "print": "not_required",
+    "pdfDistribution": "not_required"
   },
   "clinicalReview": {
     "status": "pending",

@@ -47,7 +47,10 @@
   "referenceIds": [],
   "rights": {
     "status": "not_required",
-    "approvalId": null
+    "approvalId": null,
+    "display": "not_required",
+    "print": "not_required",
+    "pdfDistribution": "not_required"
   },
   "clinicalReview": {
     "status": "pending",
@@ -85,7 +88,7 @@
   "category": "excretion",
   "type": "VISUAL",
   "title": {
-    "ja": "デモ｜画像比較（形状の分類図）"
+    "ja": "デモ｜便の性状 早見表（架空の形状図）"
   },
   "summary": {
     "ja": "VISUAL型とカメラ比較の動作確認用。架空の形状分類図と撮影画像を並べる"
@@ -188,5 +191,42 @@
         }
       }
     ]
+  },
+  "quickView": {
+    "enabled": true,
+    "type": "visual-grid",
+    "panels": [
+      {
+        "label": {
+          "ja": "形状A"
+        },
+        "assetId": "demo-shape-a"
+      },
+      {
+        "label": {
+          "ja": "形状B"
+        },
+        "assetId": "demo-shape-b"
+      },
+      {
+        "label": {
+          "ja": "形状C"
+        },
+        "assetId": "demo-shape-c"
+      }
+    ],
+    "reviewedVersion": null
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
   }
 }

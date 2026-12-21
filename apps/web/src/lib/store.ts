@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from "react";
 
 export type RoleSetting = "" | "care" | "nurse" | "ems";
-export interface Settings { favorites: string[]; role: RoleSetting; locale: "ja" }
+export interface Settings { favorites: string[]; cards: string[]; role: RoleSetting; locale: "ja" }
 
 const KEY = "carescale.settings.v1";
 const ALLOWED_ROLES: RoleSetting[] = ["", "care", "nurse", "ems"];
@@ -13,11 +13,12 @@ function load(): Settings {
     const raw = JSON.parse(localStorage.getItem(KEY) || "{}");
     return {
       favorites: Array.isArray(raw.favorites) ? raw.favorites.filter((x: unknown) => typeof x === "string" && /^(T\d{3}|DEMO-\d{3})$/.test(x)) : [],
+      cards: Array.isArray(raw.cards) ? raw.cards.filter((x: unknown) => typeof x === "string" && /^(T\d{3}|DEMO-\d{3})$/.test(x)) : [],
       role: ALLOWED_ROLES.includes(raw.role) ? raw.role : "",
       locale: "ja",
     };
   } catch {
-    return { favorites: [], role: "", locale: "ja" };
+    return { favorites: [], cards: [], role: "", locale: "ja" };
   }
 }
 
@@ -41,5 +42,12 @@ export const settings = {
     if (i < 0 || j < 0 || j >= f.length) return;
     [f[i], f[j]] = [f[j], f[i]]; save({ ...state, favorites: f });
   },
-  reset: () => { try { localStorage.removeItem(KEY); } catch { /* noop */ } save({ favorites: [], role: "", locale: "ja" }); },
+  toggleCard: (id: string) =>
+    save({ ...state, cards: state.cards.includes(id) ? state.cards.filter((x) => x !== id) : [...state.cards, id] }),
+  moveCard: (id: string, dir: -1 | 1) => {
+    const f = [...state.cards]; const i = f.indexOf(id); const j = i + dir;
+    if (i < 0 || j < 0 || j >= f.length) return;
+    [f[i], f[j]] = [f[j], f[i]]; save({ ...state, cards: f });
+  },
+  reset: () => { try { localStorage.removeItem(KEY); } catch { /* noop */ } save({ favorites: [], cards: [], role: "", locale: "ja" }); },
 };

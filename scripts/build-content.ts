@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
-import { Tool, Reference } from "../packages/schema/src/index.ts";
+import { Tool, Reference, canDisplay } from "../packages/schema/src/index.ts";
 import { runTestCases } from "../packages/core/src/index.ts";
 
 const mode = process.env.CONTENT_MODE === "production" ? "production" : "demo";
@@ -27,9 +27,8 @@ for (const { f, raw } of files) {
   ids.add(t.id);
   const scored = t.type === "CHOICE" || t.type === "CALC";
   const publishable =
-    t.status === "published" && t.rights.status !== "pending" && t.rights.status !== "denied" &&
-    t.clinicalReview.status === "approved" && (!scored || t.formula.validated) &&
-    t.assets.every((a) => a.approvalId && a.clinicalReviewed);
+    t.status === "published" && canDisplay(t) && t.rights.status !== "pending" && t.rights.status !== "denied" &&
+    (!scored || t.formula.validated) && t.assets.every((a) => a.approvalId && a.clinicalReviewed);
   const ok = publishable || (mode === "demo" && t.status === "demo");
   if (!ok) { excluded.push(`${t.id}(${t.status})`); continue; }
   if (scored && t.testCases.length === 0) errors.push(`${t.id}: 判定系ツールにゴールデンケースがありません`);

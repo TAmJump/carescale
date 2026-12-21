@@ -4,7 +4,10 @@
   "referenceIds": [],
   "rights": {
     "status": "not_required",
-    "approvalId": null
+    "approvalId": null,
+    "display": "not_required",
+    "print": "not_required",
+    "pdfDistribution": "not_required"
   },
   "clinicalReview": {
     "status": "pending",
@@ -106,7 +109,7 @@
   "category": "skin",
   "type": "CHOICE",
   "title": {
-    "ja": "デモ｜選択式スケール（合計点）"
+    "ja": "デモ｜褥瘡カテゴリ用 早見表"
   },
   "summary": {
     "ja": "CHOICE型の動作確認用。3項目を選び合計点を出す架空スケール"
@@ -253,5 +256,54 @@
         "level": "alert"
       }
     ]
+  },
+  "quickView": {
+    "enabled": true,
+    "type": "placeholder",
+    "panels": [
+      {
+        "label": {
+          "ja": "段階1"
+        }
+      },
+      {
+        "label": {
+          "ja": "段階2"
+        }
+      },
+      {
+        "label": {
+          "ja": "段階3"
+        }
+      },
+      {
+        "label": {
+          "ja": "段階4"
+        }
+      },
+      {
+        "label": {
+          "ja": "段階5"
+        }
+      },
+      {
+        "label": {
+          "ja": "段階6"
+        }
+      }
+    ],
+    "reviewedVersion": null
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
   }
 }

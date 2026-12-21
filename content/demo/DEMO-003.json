@@ -4,7 +4,10 @@
   "referenceIds": [],
   "rights": {
     "status": "not_required",
-    "approvalId": null
+    "approvalId": null,
+    "display": "not_required",
+    "print": "not_required",
+    "pdfDistribution": "not_required"
   },
   "clinicalReview": {
     "status": "pending",
@@ -57,7 +60,7 @@
   "category": "neuro",
   "type": "CHOICE",
   "title": {
-    "ja": "デモ｜判定表（反応レベル）"
+    "ja": "デモ｜意識・反応 早見表"
   },
   "summary": {
     "ja": "判定表（decision-table）の動作確認用。2項目の組み合わせで区分を出す架空ツール"
@@ -154,5 +157,48 @@
         }
       }
     ]
+  },
+  "quickView": {
+    "enabled": true,
+    "type": "steps",
+    "panels": [
+      {
+        "label": {
+          "ja": "区分1（架空）"
+        },
+        "note": {
+          "ja": "呼びかけに反応あり・開眼あり"
+        }
+      },
+      {
+        "label": {
+          "ja": "区分2（架空）"
+        },
+        "note": {
+          "ja": "呼びかけに反応あり・開眼なし"
+        }
+      },
+      {
+        "label": {
+          "ja": "区分3（架空）"
+        },
+        "note": {
+          "ja": "呼びかけに反応なし"
+        }
+      }
+    ],
+    "reviewedVersion": null
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
   }
 }

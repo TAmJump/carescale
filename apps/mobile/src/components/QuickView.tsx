@@ -1,0 +1,69 @@
+import { Text, View, useWindowDimensions } from "react-native";
+import { Image } from "expo-image";
+import type { Tool } from "@carescale/schema";
+import { ASSETS } from "../content/assets";
+import { C } from "../lib/theme";
+import { T } from "./ui";
+
+// 早見表（v1.1）：入力なしで見比べる表示。Web版と同じデータ定義を使う。
+export default function QuickView({ tool }: { tool: Tool }) {
+  const { width } = useWindowDimensions();
+  const qv = tool.quickView;
+  const type = qv?.enabled ? qv.type : tool.table ? "table" : "none";
+  const cell = { borderWidth: 1, borderColor: C.line, padding: 8 } as const;
+
+  if (type === "table" && tool.table) {
+    const rows = [tool.table.columns.map((c) => c.ja), ...tool.table.rows];
+    return (
+      <View style={{ borderWidth: 1, borderColor: C.line }}>
+        {rows.map((r, i) => (
+          <View key={i} style={{ flexDirection: "row", backgroundColor: i === 0 ? C.surface : C.white }}>
+            {r.map((c, j) => <Text key={j} style={[cell, { flex: 1, fontWeight: i === 0 || j === 0 ? "700" : "400", color: C.ink, fontSize: 15 }]}>{c}</Text>)}
+          </View>
+        ))}
+      </View>
+    );
+  }
+  if (type === "scale") {
+    const f = tool.fields[0];
+    const bands = tool.formula.kind === "sum" ? tool.formula.bands : [];
+    return (
+      <View style={{ gap: 8 }}>
+        <View style={{ flexDirection: "row", gap: 3 }}>
+          {f?.choices?.map((c) => {
+            const v = typeof c.score === "number" ? c.score : Number(c.value);
+            const b = bands.find((x) => (x.min === undefined || v >= x.min) && (x.max === undefined || v <= x.max));
+            return <Text key={String(c.value)} style={[cell, { flex: 1, textAlign: "center", borderRadius: 6, fontWeight: "700", color: C.ink, backgroundColor: b?.level === "alert" ? C.redBg : b?.level === "caution" ? C.amberBg : C.white, paddingHorizontal: 0 }]}>{c.label.ja}</Text>;
+          })}
+        </View>
+        {bands.map((b, i) => <T key={i} small>{b.level === "alert" ? "！" : b.level === "caution" ? "△" : "i"}　{b.min ?? ""}〜{b.max ?? ""}：{b.label.ja}</T>)}
+      </View>
+    );
+  }
+  if (type === "steps" && qv) {
+    return <View style={{ gap: 6 }}>{qv.panels.map((p, i) => <View key={i} style={[cell, { borderRadius: 10, flexDirection: "row", gap: 10 }]}><T b>{p.label.ja}</T>{p.note && <T small muted>{p.note.ja}</T>}</View>)}</View>;
+  }
+  if ((type === "visual-grid" || type === "placeholder") && qv) {
+    const cols = 3;
+    const w = (Math.min(width, 700) - 32 - 32 - 8 * (cols - 1)) / cols;
+    const assets = Object.fromEntries(tool.assets.map((a) => [a.id, a]));
+    return (
+      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
+        {qv.panels.map((p, i) => {
+          const a = p.assetId ? assets[p.assetId] : undefined;
+          const src = a?.publicPath ? ASSETS[a.publicPath] : undefined;
+          return (
+            <View key={i} style={{ width: w, gap: 4 }}>
+              {src ? <Image source={src} style={{ width: w, height: w * 0.67, borderRadius: 8, backgroundColor: C.surface }} contentFit="contain" accessibilityLabel={a!.alt.ja} />
+                : <View style={{ width: w, height: w * 0.67, borderRadius: 8, backgroundColor: C.surface, borderWidth: 1, borderColor: C.line, alignItems: "center", justifyContent: "center" }}><T small muted>図版欄</T></View>}
+              <T b style={{ textAlign: "center", fontSize: 14 }}>{p.label.ja}</T>
+            </View>
+          );
+        })}
+      </View>
+    );
+  }
+  const f = tool.fields.find((x) => x.type === "enum");
+  if (f?.choices) return <View style={{ gap: 6 }}>{f.choices.map((c) => <View key={String(c.value)} style={[cell, { borderRadius: 10 }]}><T b>{c.label.ja}{c.score !== undefined ? `　${c.score}点` : ""}</T></View>)}</View>;
+  return <T muted>{tool.summary.ja}</T>;
+}

@@ -1,0 +1,99 @@
+{
+  "id": "DEMO-009",
+  "slug": "demo-labs",
+  "category": "lab",
+  "type": "TABLE",
+  "status": "demo",
+  "title": {
+    "ja": "デモ｜血液検査 早見表（架空の値）"
+  },
+  "summary": {
+    "ja": "検査値の早見表の表示確認用。値はすべて架空"
+  },
+  "roles": [
+    "nurse"
+  ],
+  "aliases": [
+    "血液検査",
+    "けつえき",
+    "検査値",
+    "採血"
+  ],
+  "contentVersion": "0.1-demo",
+  "cautions": [
+    {
+      "ja": "基準値は施設・検査法で異なります。実在の表では単位・母集団・出典を明記します。"
+    }
+  ],
+  "table": {
+    "columns": [
+      {
+        "ja": "項目（架空）"
+      },
+      {
+        "ja": "参考範囲（架空）"
+      },
+      {
+        "ja": "単位"
+      }
+    ],
+    "rows": [
+      [
+        "検査X",
+        "10〜20",
+        "a/b"
+      ],
+      [
+        "検査Y",
+        "3.0〜5.0",
+        "c/d"
+      ],
+      [
+        "検査Z",
+        "100〜200",
+        "e/f"
+      ]
+    ],
+    "population": {
+      "ja": "架空の母集団"
+    }
+  },
+  "assets": [],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null,
+    "display": "not_required",
+    "print": "not_required",
+    "pdfDistribution": "not_required"
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "reviewedVersion": null
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  },
+  "testCases": []
+}

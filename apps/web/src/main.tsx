@@ -14,6 +14,8 @@ import Favorites from "./routes/Favorites";
 import Settings from "./routes/Settings";
 import About from "./routes/About";
 import NotFound from "./routes/NotFound";
+import Quick from "./routes/Quick";
+import Cards, { CardSheets } from "./routes/Cards";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
@@ -24,9 +26,13 @@ createRoot(document.getElementById("root")!).render(
           <Route path="search" element={<Search />} />
           <Route path="category/:id" element={<Category />} />
           <Route path="tool/:id" element={<ToolPage />} />
+          <Route path="tool/:id/quick" element={<Quick />} />
           <Route path="tool/:id/assess" element={<Assess />} />
           <Route path="tool/:id/compare" element={<Compare />} />
           <Route path="tool/:id/assist" element={<Assist />} />
+          <Route path="cards" element={<Cards />} />
+          <Route path="cards/preview" element={<CardSheets />} />
+          <Route path="cards/print" element={<CardSheets auto />} />
           <Route path="favorites" element={<Favorites />} />
           <Route path="settings" element={<Settings />} />
           <Route path="about" element={<About />} />

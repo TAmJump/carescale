@@ -1,6 +1,6 @@
 import { Link, useNavigate } from "react-router";
 import { useState } from "react";
-import { CATEGORY_LABEL } from "@carescale/schema";
+import { CATEGORY_LABEL, SHORTCUTS } from "@carescale/schema";
 import { useContent } from "../lib/content";
 import { settings, useSettings, type RoleSetting } from "../lib/store";
 import { Loading, ToolRow } from "../components/ui";
@@ -42,6 +42,24 @@ export default function Home() {
 
       {content.status !== "ready" ? <Loading state={content} /> : (
         <>
+          <section>
+            <h2 className="h2">すぐに確認</h2>
+            <div className="tiles tiles-quick">
+              {SHORTCUTS.map((sc) => {
+                const t = sc.ids.map((id) => tools.find((x) => x.id === id)).find(Boolean);
+                return t ? (
+                  <Link key={sc.key} to={`/tool/${t.id}`} className="tile">
+                    <span className="glyph" aria-hidden>{sc.glyph}</span><span>{sc.label}</span>
+                  </Link>
+                ) : (
+                  <div key={sc.key} className="tile tile-empty" aria-disabled>
+                    <span className="glyph" aria-hidden>{sc.glyph}</span><span>{sc.label}</span><small>準備中</small>
+                  </div>
+                );
+              })}
+            </div>
+            <Link to="/cards" className="btn cardbtn">カードを作る・印刷</Link>
+          </section>
           <section>
             <h2 className="h2">評価ツール</h2>
             <div className="tiles">

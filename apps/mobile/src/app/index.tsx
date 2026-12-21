@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Pressable, Text, TextInput, View, useWindowDimensions } from "react-native";
 import { Link, router } from "expo-router";
-import { CATEGORY_LABEL } from "@carescale/schema";
+import { CATEGORY_LABEL, SHORTCUTS } from "@carescale/schema";
 import { useContent } from "../lib/content";
 import { useSettings } from "../lib/store";
 import { C, R } from "../lib/theme";
@@ -27,6 +27,19 @@ export default function Home() {
         />
       </View>
       <RoleFilter />
+      <H>すぐに確認</H>
+      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
+        {SHORTCUTS.map((sc) => {
+          const t = sc.ids.map((id) => manifest.tools.find((x) => x.id === id)).find(Boolean);
+          return (
+            <Pressable key={sc.key} disabled={!t} onPress={() => t && router.push(`/tool/${t.id}`)} style={{ width: `${100 / (cols === 4 ? 6 : 3) - 2}%`, flexGrow: 1, minHeight: 88, borderWidth: 1, borderColor: C.line, borderRadius: R, alignItems: "center", justifyContent: "center", padding: 8 }}>
+              <Text style={{ fontSize: 24, color: t ? C.red : "#C9CFD6" }}>{sc.glyph}</Text>
+              <T b style={{ color: t ? C.ink : C.muted, fontSize: 15 }}>{sc.label}</T>
+              {!t && <T small muted>準備中</T>}
+            </Pressable>
+          );
+        })}
+      </View>
       <H>評価ツール</H>
       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 10 }}>
         {Object.entries(CATEGORY_LABEL).map(([id, c]) => {

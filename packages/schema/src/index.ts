@@ -119,6 +119,9 @@ export const TestCase = z.object({
   }),
 });
 
+const RightState = z.enum(["pending", "approved", "denied", "not_required"]);
+const ok = (r: string) => r === "approved" || r === "not_required";
+
 export const Tool = z.object({
   id: z.string().regex(/^(T\d{3}|DEMO-\d{3})$/),
   slug: z.string(),
@@ -151,7 +154,33 @@ export const Tool = z.object({
     action: z.string(),
     updatedAt: z.string(),
   }).optional(),
-  rights: z.object({ status: z.enum(["pending", "approved", "denied", "not_required"]), approvalId: z.string().nullable() }),
+  rights: z.object({
+    status: z.enum(["pending", "approved", "denied", "not_required"]),
+    approvalId: z.string().nullable(),
+    // v1.1：画面表示・紙印刷・PDF配布で許諾範囲が異なるため個別に管理
+    display: RightState.default("pending"),
+    print: RightState.default("pending"),
+    pdfDistribution: RightState.default("pending"),
+  }),
+  // v1.1 早見表（詳細画面の既定表示）
+  quickView: z.object({
+    enabled: z.boolean().default(false),
+    type: z.enum(["visual-grid", "table", "scale", "steps", "placeholder"]),
+    panels: z.array(z.object({ label: Localized, assetId: z.string().optional(), note: Localized.optional() })).default([]),
+    approvedAssetIds: z.array(z.string()).default([]),
+    referenceIds: z.array(z.string()).default([]),
+    reviewedVersion: z.string().nullable().default(null),
+  }).optional(),
+  // v1.1 印刷カード
+  printCard: z.object({
+    enabled: z.boolean().default(false),
+    printRightsApproved: z.boolean().default(false),
+    redistributionApproved: z.boolean().default(false),
+    paperSizes: z.array(z.enum(["card", "a6", "a5"])).default(["card"]),
+    colorRequired: z.boolean().default(false),
+    templateVersion: z.string().default("1"),
+    approvedAssetIds: z.array(z.string()).default([]),
+  }).optional(),
   clinicalReview: z.object({
     status: z.enum(["pending", "approved", "rejected"]),
     reviewedAt: z.string().nullable(),
@@ -203,3 +232,33 @@ export const CATEGORY_LABEL: Record<z.infer<typeof Category>, { ja: string; glyp
 };
 
 export const ROLE_LABEL = { care: "介護", nurse: "看護", ems: "救急" } as const;
+
+// ---- v1.1 公開・印刷条件 ----
+// 表示：clinicalReview approved AND rights.display approved AND（早見表があれば）standardVersion == reviewedVersion
+export function canDisplay(t: Tool): boolean {
+  if (t.status === "demo") return true;
+  if (t.status !== "published" || t.clinicalReview.status !== "approved" || !ok(t.rights.display)) return false;
+  if (t.quickView?.enabled && t.quickView.reviewedVersion !== (t.standardEdition ?? null)) return false;
+  return true;
+}
+export function canPrint(t: Tool): boolean {
+  const pc = t.printCard;
+  if (!pc?.enabled) return false;
+  if (t.status === "demo") return true;
+  return canDisplay(t) && pc.printRightsApproved && ok(t.rights.print);
+}
+export function canPdf(t: Tool): boolean {
+  if (!canPrint(t)) return false;
+  if (t.status === "demo") return true;
+  return !!t.printCard?.redistributionApproved && ok(t.rights.pdfDistribution);
+}
+
+// ホームの頻用ショートカット（v1.1）。先頭から順に、公開済みのツールを開く
+export const SHORTCUTS: { key: string; label: string; glyph: string; ids: string[] }[] = [
+  { key: "pressure", label: "褥瘡", glyph: "▤", ids: ["T001", "T002", "DEMO-001"] },
+  { key: "stool", label: "便の性状", glyph: "◉", ids: ["T013", "DEMO-002"] },
+  { key: "vitals", label: "バイタル", glyph: "⌁", ids: ["T023", "DEMO-005"] },
+  { key: "conscious", label: "意識・瞳孔", glyph: "◔", ids: ["T035", "T036", "T039", "DEMO-003"] },
+  { key: "pain", label: "疼痛", glyph: "◇", ids: ["T084", "DEMO-008"] },
+  { key: "labs", label: "血液検査", glyph: "≡", ids: ["T045", "DEMO-009"] },
+];

@@ -8,6 +8,8 @@ import { useTool } from "../../../lib/content";
 import { ASSETS } from "../../../content/assets";
 import { C } from "../../../lib/theme";
 import { Btn, Card, Empty, FavButton, Level, Screen, T } from "../../../components/ui";
+import QuickView from "../../../components/QuickView";
+import { Linking } from "react-native";
 
 type Asset = Tool["assets"][number];
 
@@ -39,6 +41,13 @@ export default function ToolScreen() {
       <Stack.Screen options={{ title: tool.title.ja, headerRight: () => <FavButton id={tool.id} /> }} />
       <T small muted>{CATEGORY_LABEL[tool.category].ja} · {tool.roles.map((r) => ROLE_LABEL[r]).join("・")}向け · 版 {tool.standardEdition ?? tool.contentVersion}</T>
       {tool.status === "demo" && <Level level="caution">架空のデモデータです。実際の評価には使用できません。</Level>}
+      <Card>
+        <T b muted>早見表</T>
+        <QuickView tool={tool} />
+        {tool.quickView?.type === "placeholder" && <T small muted>正式な図版は承認後に収録します。※画面イメージで、分類基準の表示例ではありません。</T>}
+        <T small muted>版 {tool.standardEdition ?? tool.contentVersion} ／ 出典 {refs.length ? refs.map((r) => r.title).join("、") : tool.status === "demo" ? "なし（架空データ）" : "—"} ／ 監修 {tool.clinicalReview.status === "approved" ? tool.clinicalReview.reviewedAt : "未監修"}</T>
+      </Card>
+      {tool.printCard?.enabled && <Btn title="カードを作る・印刷（Web版で開く）" onPress={() => Linking.openURL("https://care.115en.com/cards")} />}
       <T style={{ fontSize: 18, lineHeight: 28 }}>{tool.summary.ja}</T>
 
       {images.length > 0 && (
@@ -53,7 +62,7 @@ export default function ToolScreen() {
       )}
       {audios.map((a) => <AudioAsset key={a.id} a={a} />)}
 
-      {tool.table && (
+      {tool.table && tool.quickView?.type !== "table" && (
         <Card>
           <ScrollView horizontal>
             <View>

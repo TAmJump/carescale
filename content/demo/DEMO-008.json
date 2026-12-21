@@ -4,7 +4,10 @@
   "referenceIds": [],
   "rights": {
     "status": "not_required",
-    "approvalId": null
+    "approvalId": null,
+    "display": "not_required",
+    "print": "not_required",
+    "pdfDistribution": "not_required"
   },
   "clinicalReview": {
     "status": "pending",
@@ -47,7 +50,7 @@
   "category": "nutrition",
   "type": "CHOICE",
   "title": {
-    "ja": "デモ｜段階選択（0〜10）"
+    "ja": "デモ｜疼痛 段階表示（0〜10）"
   },
   "summary": {
     "ja": "自己申告型スケールの表示確認用。0〜10から1つ選ぶ架空ツール"
@@ -179,5 +182,23 @@
         "level": "alert"
       }
     ]
+  },
+  "quickView": {
+    "enabled": true,
+    "type": "scale",
+    "panels": [],
+    "reviewedVersion": null
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
   }
 }

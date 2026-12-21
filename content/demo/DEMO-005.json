@@ -4,7 +4,10 @@
   "referenceIds": [],
   "rights": {
     "status": "not_required",
-    "approvalId": null
+    "approvalId": null,
+    "display": "not_required",
+    "print": "not_required",
+    "pdfDistribution": "not_required"
   },
   "clinicalReview": {
     "status": "pending",
@@ -24,7 +27,7 @@
   "category": "circulation",
   "type": "TABLE",
   "title": {
-    "ja": "デモ｜早見表"
+    "ja": "デモ｜バイタル 早見表（架空の値）"
   },
   "summary": {
     "ja": "TABLE型の動作確認用。架空の値で構成した早見表"
@@ -75,5 +78,23 @@
     "note": {
       "ja": "実在の表では、測定条件・単位・出典・施設差を明記します"
     }
+  },
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "reviewedVersion": null
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
   }
 }

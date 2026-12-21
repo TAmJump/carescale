@@ -4,6 +4,9 @@ import { CATEGORY_LABEL, ROLE_LABEL, type Tool } from "@carescale/schema";
 import { useTool } from "../lib/content";
 import { FLAGS } from "../lib/flags";
 import { FavButton, Level, Loading, PageHead } from "../components/ui";
+import QuickView from "../components/QuickView";
+import { canPrint } from "@carescale/schema";
+import { settings, useSettings } from "../lib/store";
 import NotFound from "./NotFound";
 
 export function AssetFigure({ a, onOpen }: { a: Tool["assets"][number]; onOpen?: () => void }) {
@@ -41,6 +44,8 @@ export default function ToolPage() {
   const { id } = useParams();
   const { tool, state } = useTool(id);
   const [zoom, setZoom] = useState<Tool["assets"][number] | null>(null);
+  const [details, setDetails] = useState(false);
+  const st = useSettings();
   if (state.status !== "ready") return <Loading state={state} />;
   if (!tool) return <NotFound />;
   const refs = state.manifest!.references.filter((r) => tool.referenceIds.includes(r.id));
@@ -57,7 +62,36 @@ export default function ToolPage() {
       />
       {tool.status === "demo" && <Level level="caution">架空のデモデータです。実際の評価には使用できません。</Level>}
 
-      <div className="tool-grid">
+      <section className="qv card" aria-label="早見表">
+        <div className="qv-head">
+          <b>早見表</b>
+          <Link to={`/tool/${tool.id}/quick`} className="qv-full">全画面で見る</Link>
+        </div>
+        <QuickView tool={tool} />
+        {tool.quickView?.type === "placeholder" && <p className="small muted">正式な図版は承認後に収録します。※画面イメージで、分類基準の表示例ではありません。</p>}
+        <p className="qv-meta">
+          版 {tool.standardEdition ?? tool.contentVersion} ／ 出典 {refs.length ? refs.map((r) => r.title).join("、") : tool.status === "demo" ? "なし（架空データ）" : "—"} ／ 監修 {tool.clinicalReview.status === "approved" ? tool.clinicalReview.reviewedAt : "未監修"}
+          {tool.target && <> ／ 対象 {tool.target.ja}</>}
+        </p>
+      </section>
+      {tool.cautions.map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}
+
+      <div className="qv-actions">
+        <button className="btn" aria-expanded={details} onClick={() => setDetails((v) => !v)}>{details ? "詳しい基準を閉じる" : "詳しい基準"}</button>
+        {hasInput && (
+          <Link className={"btn btn-primary" + (state.expired && tool.type !== "FLOW" ? " disabled" : "")} to={`/tool/${tool.id}/assess`} aria-disabled={state.expired}>
+            {tool.type === "FLOW" ? "観察フロー" : tool.type === "CALC" ? "計算する" : "評価する"}
+          </Link>
+        )}
+        {FLAGS.camera_local && tool.permissions.cameraLocal && <Link className="btn" to={`/tool/${tool.id}/compare`}>写真を比較</Link>}
+        {canPrint(tool) && (
+          <button className={"btn" + (st.cards.includes(tool.id) ? " btn-on" : "")} aria-pressed={st.cards.includes(tool.id)} onClick={() => settings.toggleCard(tool.id)}>
+            {st.cards.includes(tool.id) ? "カードに追加済み" : "カードに追加"}
+          </button>
+        )}
+      </div>
+
+      {details && <div className="tool-grid">
         <div className="stack">
           <p className="lead">{tool.summary.ja}</p>
 
@@ -69,7 +103,7 @@ export default function ToolPage() {
           {audios.map((a) => <AssetFigure key={a.id} a={a} />)}
           {tool.type === "AUDIO" && audios.length === 0 && <div className="ph">承認済み音源の表示領域<br /><small>（音源は未収録）</small></div>}
 
-          {tool.table && (
+          {tool.table && tool.quickView?.type !== "table" && (
             <div className="card">
               <div className="tablewrap">
                 <table>
@@ -100,17 +134,7 @@ export default function ToolPage() {
         </div>
 
         <div className="stack actions">
-          {hasInput && (
-            <Link className={"btn btn-primary" + (state.expired && tool.type !== "FLOW" ? " disabled" : "")} to={`/tool/${tool.id}/assess`} aria-disabled={state.expired}>
-              {tool.type === "FLOW" ? "観察フローを開始" : tool.type === "CALC" ? "計算を開始" : "評価を開始"}
-            </Link>
-          )}
-          {FLAGS.camera_local && tool.permissions.cameraLocal && (
-            <Link className="btn" to={`/tool/${tool.id}/compare`}>画像を並べて比較</Link>
-          )}
           <Link className="btn btn-ghost" to={`/tool/${tool.id}/assist`}>AI支援（検証中）</Link>
-
-          {tool.cautions.map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}
 
           <details className="card">
             <summary>根拠資料・版・監修</summary>
@@ -126,7 +150,7 @@ export default function ToolPage() {
           </details>
           <p className="small muted">このツールは観察情報の参照を補助するものです。医療専門職の評価や施設の手順に代わるものではありません。</p>
         </div>
-      </div>
+      </div>}
       {zoom?.publicPath && <Lightbox src={zoom.publicPath} alt={zoom.alt.ja} onClose={() => setZoom(null)} />}
     </div>
   );
