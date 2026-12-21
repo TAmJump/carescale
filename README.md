@@ -74,12 +74,12 @@ npx eas-cli@latest build --platform all --profile preview   # テスト配布用
 `apps/web/src/lib/flags.ts`：`camera_local=true`、`ai_reference=false`、`ai_vision_eval=false`、`ai_clinical_image=false`。
 AI系はサーバー側（`services/assist`）でも拒否する。
 
-## デプロイ（Cloudflare Pages）
+## デプロイ（GitHub Pages）
 
-- ビルドコマンド：`npm install && npm run build`（本番は `npm run build:prod`）
-- 出力ディレクトリ：`apps/web/dist`
-- セキュリティヘッダは `apps/web/public/_headers`（CSP・HSTS・Permissions-Policy: camera=(self)）
-- ステージングは `robots.txt` で検索除外済み
+- 公開URL：https://care.115en.com （DNS：Cloudflare の 115en.com に `care` CNAME → `tamjump.github.io`、DNSのみ）
+- `main` に push すると `.github/workflows/pages.yml` がテスト・ビルドして自動公開
+- 本番（承認済みツールだけ）に切り替えるときは、ワークフローの `npm run build` を `npm run build:prod` に変える
+- GitHub Pages では `_headers` が効かないため、CSP 等のヘッダは Cloudflare 経由にする場合に別途設定する
 
 ## 未実装・今後
 
