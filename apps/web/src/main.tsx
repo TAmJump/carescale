@@ -9,6 +9,7 @@ import Category from "./routes/Category";
 import ToolPage from "./routes/ToolPage";
 import Assess from "./routes/Assess";
 import Compare from "./routes/Compare";
+import Measure from "./routes/Measure";
 import Assist from "./routes/Assist";
 import Favorites from "./routes/Favorites";
 import Settings from "./routes/Settings";
@@ -29,6 +30,7 @@ createRoot(document.getElementById("root")!).render(
           <Route path="tool/:id/quick" element={<Quick />} />
           <Route path="tool/:id/assess" element={<Assess />} />
           <Route path="tool/:id/compare" element={<Compare />} />
+          <Route path="tool/:id/measure" element={<Measure />} />
           <Route path="tool/:id/assist" element={<Assist />} />
           <Route path="cards" element={<Cards />} />
           <Route path="cards/preview" element={<CardSheets />} />

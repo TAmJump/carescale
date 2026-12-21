@@ -1,4 +1,4 @@
-# CARE SCALE.
+# sやるゼ！.
 
 看護・介護・救急の観察・評価・確認基準を参照するツール（運営：株式会社GMS）。
 Web版（PWA）とネイティブアプリ（iOS / Android, Expo）で、判定エンジン・データ形式・コンテンツを共用する。
@@ -87,3 +87,12 @@ AI系はサーバー側（`services/assist`）でも拒否する。
 - 撮影画像のトリミング（現状は拡大・移動で代替）、ネイティブ版の端末画像選択
 - 英語表示、AI基準ナビ（承認後）
 - 正式な利用規約・プライバシーポリシー
+
+
+## 指示書 v4.0 の反映（2026-12-21）
+- ブランド：sやるゼ！（ロゴ #F05B87／主要操作 #B72D5F／危険度は別の赤 #C0392B）
+- 素材：`content/assets/v4/asset_manifest.json`（117点）。Web 用は `apps/web/public/img/v4/*.webp` に変換。旧 v2 画像は臨床画面で使わない（ビルドで拒否）
+- 割当：`python3 scripts/content_v1.py && python3 scripts/content_v4.py` のあと `npm run content`
+- 画像直下に日本語ラベル（figcaption）。縦2列・横4列。PNG 内に枠があるので UI で枠を重ねない（`frameEmbedded=false` のみ CSS 枠）
+- 対象選択（年齢・性別・体格・肌色）はメモリのみ。肌色で参照画像を絞り込み、年齢は `ageRange` と照合して注意を出す
+- カメラ計測（試作）：`/tool/:id/measure`。校正マーカー四隅＋利用者が確認した輪郭から長径・直交最大径・積・投影面積を推定（`packages/core` の `measureWound`）。保存・送信なし、深さは扱わない

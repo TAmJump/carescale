@@ -200,7 +200,7 @@ export function PrintCard({ tool, size }: { tool: Tool; size: Size }) {
   return (
     <article className={"pcard pcard-" + size}>
       <header>
-        <span className="pc-brand">CARE <b>SCALE.</b></span>
+        <span className="pc-brand">s<b>やるゼ！</b></span>
         <h3>{tool.title.ja.replace(/^デモ｜/, "")}</h3>
         {tool.status === "demo" && <span className="pc-demo">DEMO</span>}
         {tool.status === "review" && <span className="pc-demo">確認版</span>}
@@ -274,7 +274,7 @@ export function CardSheets({ auto }: { auto?: boolean }) {
                 {Array.from({ length: per }, (_, k) => <div key={k} className="slot slot-test" style={slotStyle(k)}><span>{k + 1}</span></div>)}
                 <div className="ruler ruler-h" style={{ left: "20mm", top: "12mm" }}><span>50mm</span></div>
                 <div className="ruler ruler-v" style={{ left: "6mm", top: "60mm" }}><span>50mm</span></div>
-                <div className="test-note">CARE SCALE. 試し刷り ／ {paper!.model} ／ {paper!.cardWidthMm}×{paper!.cardHeightMm}mm ／ 補正 左右{off.x}mm・上下{off.y}mm ／ 倍率100%で印刷し、線の長さと枠の位置を確認</div>
+                <div className="test-note">sやるゼ！ 試し刷り ／ {paper!.model} ／ {paper!.cardWidthMm}×{paper!.cardHeightMm}mm ／ 補正 左右{off.x}mm・上下{off.y}mm ／ 倍率100%で印刷し、線の長さと枠の位置を確認</div>
               </>
             ) : pg.map((t, k) => (
               <div key={t.id} className="slot" style={slotStyle(k)}>

@@ -271,7 +271,8 @@
   "permissions": {
     "cameraLocal": false,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [
     {
@@ -344,5 +345,6 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": []
 }

@@ -23,94 +23,148 @@
   },
   "assets": [
     {
-      "id": "adl-8",
+      "id": "supine",
       "kind": "image",
-      "publicPath": "/img/draft/adl8.jpg",
+      "publicPath": "/img/v4/supine.webp",
       "alt": {
-        "ja": "仰臥位（生成画像のドラフト・未監修）"
+        "ja": "仰臥位"
       },
       "caption": {
         "ja": "仰臥位"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "posture",
+      "frameEmbedded": true,
+      "sha256": "062b515a4b197dae5834a7ea027ff7eb8f5a05db69127363b231237259e66a07"
     },
     {
-      "id": "adl-9",
+      "id": "lateral",
       "kind": "image",
-      "publicPath": "/img/draft/adl9.jpg",
+      "publicPath": "/img/v4/lateral.webp",
       "alt": {
-        "ja": "側臥位（生成画像のドラフト・未監修）"
+        "ja": "側臥位"
       },
       "caption": {
         "ja": "側臥位"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "posture",
+      "frameEmbedded": true,
+      "sha256": "4d2e3d09d457e7fbe423b73786c6bac643e2b5648b477840acfcb8eff051353f"
     },
     {
-      "id": "adl-7",
+      "id": "prone",
       "kind": "image",
-      "publicPath": "/img/draft/adl7.jpg",
+      "publicPath": "/img/v4/prone.webp",
       "alt": {
-        "ja": "座位（生成画像のドラフト・未監修）"
+        "ja": "腹臥位"
       },
       "caption": {
-        "ja": "座位"
+        "ja": "腹臥位"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "posture",
+      "frameEmbedded": true,
+      "sha256": "448f55af46dc8e18c5c28bd96856b92db299cc8f71f934822f8f46304c4737fa"
     },
     {
-      "id": "adl-5",
+      "id": "raised",
       "kind": "image",
-      "publicPath": "/img/draft/adl5.jpg",
+      "publicPath": "/img/v4/raised.webp",
       "alt": {
-        "ja": "立位（生成画像のドラフト・未監修）"
+        "ja": "上体挙上"
+      },
+      "caption": {
+        "ja": "上体挙上"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "posture",
+      "frameEmbedded": true,
+      "sha256": "4429bdbc16ed53f8d8a1921970c941b0f65885e107ed6701965ff0cf1cc05c1b"
+    },
+    {
+      "id": "edge_sit",
+      "kind": "image",
+      "publicPath": "/img/v4/edge_sit.webp",
+      "alt": {
+        "ja": "端座位"
+      },
+      "caption": {
+        "ja": "端座位"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "posture",
+      "frameEmbedded": true,
+      "sha256": "a7be1238cf510a1db9476c9c2e13094cab1ab2782708888e9dbcc4a7bb3d5094"
+    },
+    {
+      "id": "stand",
+      "kind": "image",
+      "publicPath": "/img/v4/stand.webp",
+      "alt": {
+        "ja": "立位"
       },
       "caption": {
         "ja": "立位"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "posture",
+      "frameEmbedded": true,
+      "sha256": "ae3254a359cb2ec0ef71f157306e89fb56d24fbac1f9e5342204a4030f752d0b"
     },
     {
-      "id": "adl-10",
+      "id": "walker_pose",
       "kind": "image",
-      "publicPath": "/img/draft/adl10.jpg",
+      "publicPath": "/img/v4/walker_pose.webp",
       "alt": {
-        "ja": "車椅子座位（生成画像のドラフト・未監修）"
+        "ja": "歩行器使用"
       },
       "caption": {
-        "ja": "車椅子座位"
+        "ja": "歩行器使用"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "posture",
+      "frameEmbedded": true,
+      "sha256": "04d26ceb614f10db7d65855215181619d7315aba4f7bc9bc96e8c0f6e2736938"
     },
     {
-      "id": "adl-12",
+      "id": "wheelchair_pose",
       "kind": "image",
-      "publicPath": "/img/draft/adl12.jpg",
+      "publicPath": "/img/v4/wheelchair_pose.webp",
       "alt": {
-        "ja": "飲水時の座位（生成画像のドラフト・未監修）"
+        "ja": "車いす座位"
       },
       "caption": {
-        "ja": "飲水時の座位"
+        "ja": "車いす座位"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "posture",
+      "frameEmbedded": true,
+      "sha256": "69810bb7e511f6a29e6bf37224500f5adbb788e6306be68871452370feba69d9"
     }
   ],
   "referenceIds": [],
@@ -127,7 +181,8 @@
   "permissions": {
     "cameraLocal": true,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [],
   "ledger": {
@@ -146,37 +201,49 @@
         "label": {
           "ja": "仰臥位"
         },
-        "assetId": "adl-8"
+        "assetId": "supine"
       },
       {
         "label": {
           "ja": "側臥位"
         },
-        "assetId": "adl-9"
+        "assetId": "lateral"
       },
       {
         "label": {
-          "ja": "座位"
+          "ja": "腹臥位"
         },
-        "assetId": "adl-7"
+        "assetId": "prone"
+      },
+      {
+        "label": {
+          "ja": "上体挙上"
+        },
+        "assetId": "raised"
+      },
+      {
+        "label": {
+          "ja": "端座位"
+        },
+        "assetId": "edge_sit"
       },
       {
         "label": {
           "ja": "立位"
         },
-        "assetId": "adl-5"
+        "assetId": "stand"
       },
       {
         "label": {
-          "ja": "車椅子座位"
+          "ja": "歩行器使用"
         },
-        "assetId": "adl-10"
+        "assetId": "walker_pose"
       },
       {
         "label": {
-          "ja": "飲水時の座位"
+          "ja": "車いす座位"
         },
-        "assetId": "adl-12"
+        "assetId": "wheelchair_pose"
       }
     ],
     "referenceIds": [],
@@ -240,5 +307,6 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": []
 }

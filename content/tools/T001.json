@@ -383,7 +383,358 @@
     ],
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "wound_detail_granulation",
+      "kind": "image",
+      "publicPath": "/img/v4/wound_detail_granulation.webp",
+      "alt": {
+        "ja": "赤い肉芽様の外観"
+      },
+      "caption": {
+        "ja": "赤い肉芽様の外観"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound",
+      "frameEmbedded": false,
+      "sha256": "bedbdb8f3acc2baf8acadf4b4d7148b3f7a3ba6384067c94ea3f3dbcdd8d92e4"
+    },
+    {
+      "id": "wound_detail_slough",
+      "kind": "image",
+      "publicPath": "/img/v4/wound_detail_slough.webp",
+      "alt": {
+        "ja": "黄色の付着物の外観"
+      },
+      "caption": {
+        "ja": "黄色の付着物の外観"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound",
+      "frameEmbedded": false,
+      "sha256": "dd2a880823fc50148aadfd9467cf44634ca4e3650771916ac2556ab0bd0c7707"
+    },
+    {
+      "id": "wound_detail_eschar",
+      "kind": "image",
+      "publicPath": "/img/v4/wound_detail_eschar.webp",
+      "alt": {
+        "ja": "暗褐色の乾燥した付着物"
+      },
+      "caption": {
+        "ja": "暗褐色の乾燥した付着物"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound",
+      "frameEmbedded": false,
+      "sha256": "28eb60821e79506093417eeb34c2878640d5cd6d37af574f2d02658c8c54d9e7"
+    },
+    {
+      "id": "wound_detail_red_surround",
+      "kind": "image",
+      "publicPath": "/img/v4/wound_detail_red_surround.webp",
+      "alt": {
+        "ja": "赤みを伴う表面欠損様の外観"
+      },
+      "caption": {
+        "ja": "赤みを伴う表面欠損様の外観"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound",
+      "frameEmbedded": false,
+      "sha256": "02f5afc56aed03a540d3ae415204a1373c7e78e8d3b90d905b156553fd365921"
+    },
+    {
+      "id": "skin_tone_1",
+      "kind": "image",
+      "publicPath": "/img/v4/skin_tone_1.webp",
+      "alt": {
+        "ja": "明るい肌色・変化のない外観（例）"
+      },
+      "caption": {
+        "ja": "明るい肌色・変化のない外観（例）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound2",
+      "frameEmbedded": true,
+      "sha256": "fa952b6c114492af5c700e7aeea8344f5d017d53815aa25ddaf7c87d60fc81dd",
+      "skinTone": "1"
+    },
+    {
+      "id": "skin_tone_2",
+      "kind": "image",
+      "publicPath": "/img/v4/skin_tone_2.webp",
+      "alt": {
+        "ja": "やや明るい肌色・変化のない外観（例）"
+      },
+      "caption": {
+        "ja": "やや明るい肌色・変化のない外観（例）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound2",
+      "frameEmbedded": true,
+      "sha256": "770dfe435390f08bf74dc17d50a0f5234bd1fc6b88495d732bfcba569e729c41",
+      "skinTone": "2"
+    },
+    {
+      "id": "skin_tone_3",
+      "kind": "image",
+      "publicPath": "/img/v4/skin_tone_3.webp",
+      "alt": {
+        "ja": "やや濃い肌色・変化のない外観（例）"
+      },
+      "caption": {
+        "ja": "やや濃い肌色・変化のない外観（例）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound2",
+      "frameEmbedded": true,
+      "sha256": "917d8f6cc4f66c9724b3f66d700777e910cff464da2ba683f8b644e99d551e3c",
+      "skinTone": "3"
+    },
+    {
+      "id": "skin_tone_4",
+      "kind": "image",
+      "publicPath": "/img/v4/skin_tone_4.webp",
+      "alt": {
+        "ja": "濃い肌色・変化のない外観（例）"
+      },
+      "caption": {
+        "ja": "濃い肌色・変化のない外観（例）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound2",
+      "frameEmbedded": true,
+      "sha256": "e6a5a77e5b0a20ae42659e2f2ac41856b2c496adaaa100fd1be0b569362196f2",
+      "skinTone": "4"
+    },
+    {
+      "id": "skin_tone_5",
+      "kind": "image",
+      "publicPath": "/img/v4/skin_tone_5.webp",
+      "alt": {
+        "ja": "明るい肌色・局所の色の変化（例）"
+      },
+      "caption": {
+        "ja": "明るい肌色・局所の色の変化（例）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound2",
+      "frameEmbedded": true,
+      "sha256": "f02523f7d9aed4c12652aa161b6e33a93f003fdb533f92a98592fb9dcfff7097",
+      "skinTone": "1"
+    },
+    {
+      "id": "skin_tone_6",
+      "kind": "image",
+      "publicPath": "/img/v4/skin_tone_6.webp",
+      "alt": {
+        "ja": "やや明るい肌色・局所の色の変化（例）"
+      },
+      "caption": {
+        "ja": "やや明るい肌色・局所の色の変化（例）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound2",
+      "frameEmbedded": true,
+      "sha256": "2a9fbb03b7074de6cad24351af774b83b4f19ba78241dd04d25cc15725005cc3",
+      "skinTone": "2"
+    },
+    {
+      "id": "skin_tone_7",
+      "kind": "image",
+      "publicPath": "/img/v4/skin_tone_7.webp",
+      "alt": {
+        "ja": "やや濃い肌色・局所の色の変化（例）"
+      },
+      "caption": {
+        "ja": "やや濃い肌色・局所の色の変化（例）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound2",
+      "frameEmbedded": true,
+      "sha256": "019bf720c4c3b7dec79002d48c7d32064214a121928a93e91ce5a476fab52a60",
+      "skinTone": "3"
+    },
+    {
+      "id": "skin_tone_8",
+      "kind": "image",
+      "publicPath": "/img/v4/skin_tone_8.webp",
+      "alt": {
+        "ja": "濃い肌色・局所の色の変化（例）"
+      },
+      "caption": {
+        "ja": "濃い肌色・局所の色の変化（例）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound2",
+      "frameEmbedded": true,
+      "sha256": "45090c5fe4796882964436e00a089ca868a9d351e5690c2ca41599274d0857ee",
+      "skinTone": "4"
+    },
+    {
+      "id": "gauze_dry",
+      "kind": "image",
+      "publicPath": "/img/v4/gauze_dry.webp",
+      "alt": {
+        "ja": "乾いたガーゼ"
+      },
+      "caption": {
+        "ja": "乾いたガーゼ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "e84329bc3b135616ee4af8658bea3d2620c4590f8dddd20cbd1b51f2100d07cb"
+    },
+    {
+      "id": "gauze_spot",
+      "kind": "image",
+      "publicPath": "/img/v4/gauze_spot.webp",
+      "alt": {
+        "ja": "一部に湿りのあるガーゼ"
+      },
+      "caption": {
+        "ja": "一部に湿りのあるガーゼ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "054a3bbb1646e9458a392fd2ef2aef690a9dcb6c1b06dc893f71c0cdfae2e90f"
+    },
+    {
+      "id": "gauze_large",
+      "kind": "image",
+      "publicPath": "/img/v4/gauze_large.webp",
+      "alt": {
+        "ja": "広範囲に湿りのあるガーゼ"
+      },
+      "caption": {
+        "ja": "広範囲に湿りのあるガーゼ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "883974ad827bab81eeff53eb8e3b02a20035787e1009f5b96d22fb7de00892cc"
+    },
+    {
+      "id": "gauze_wet",
+      "kind": "image",
+      "publicPath": "/img/v4/gauze_wet.webp",
+      "alt": {
+        "ja": "全体に湿りのあるガーゼ"
+      },
+      "caption": {
+        "ja": "全体に湿りのあるガーゼ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "9b60ece0d5ec79cee69ec98820a41a6ee8177c31d3354347f207f127adcaac9e"
+    },
+    {
+      "id": "axes_demo",
+      "kind": "image",
+      "publicPath": "/img/v4/axes_demo.webp",
+      "alt": {
+        "ja": "長径・直交短径の概念図"
+      },
+      "caption": {
+        "ja": "長径・直交短径の概念図"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "9f49a64d4ef72c6a4bfc28b40a93bd411fc232f9247e7d401a023c96286bbe04"
+    },
+    {
+      "id": "marker_demo",
+      "kind": "image",
+      "publicPath": "/img/v4/marker_demo.webp",
+      "alt": {
+        "ja": "校正マーカーの概念図"
+      },
+      "caption": {
+        "ja": "校正マーカーの概念図"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "8822c0f1c0c0efd2904b0033e3683d4de4a8a16b5824da2dafb769b91442b52d"
+    },
+    {
+      "id": "ruler",
+      "kind": "image",
+      "publicPath": "/img/v4/ruler.webp",
+      "alt": {
+        "ja": "創傷の測定（概念）"
+      },
+      "caption": {
+        "ja": "創傷の測定（概念）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "ea79543a525e26208847b8a733e13d373bddfe0d9893f2357b5ca4845d1500a4"
+    }
+  ],
   "referenceIds": [
     "REF-T001-1",
     "REF-T001-2"
@@ -401,7 +752,8 @@
   "permissions": {
     "cameraLocal": false,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": true
   },
   "testCases": [
     {
@@ -522,5 +874,74 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": [
+    {
+      "title": {
+        "ja": "創傷の外観（観察例）"
+      },
+      "assetIds": [
+        "wound_detail_granulation",
+        "wound_detail_slough",
+        "wound_detail_eschar",
+        "wound_detail_red_surround"
+      ],
+      "skinFilter": false,
+      "position": "first",
+      "note": {
+        "ja": "関連する外観の例。正式な分類・点数との対応は医療監修後に設定します。図だけで判定しないでください。"
+      }
+    },
+    {
+      "title": {
+        "ja": "肌の色による見え方（観察例）"
+      },
+      "assetIds": [
+        "skin_tone_1",
+        "skin_tone_2",
+        "skin_tone_3",
+        "skin_tone_4",
+        "skin_tone_5",
+        "skin_tone_6",
+        "skin_tone_7",
+        "skin_tone_8"
+      ],
+      "skinFilter": true,
+      "position": "first",
+      "note": {
+        "ja": "肌の色によって発赤・暗色変化の見え方が変わる例。熱感・硬さ・痛み・指押しでの消退も確認してください。"
+      }
+    },
+    {
+      "title": {
+        "ja": "ガーゼの湿り具合（滲出液の観察例）"
+      },
+      "assetIds": [
+        "gauze_dry",
+        "gauze_spot",
+        "gauze_large",
+        "gauze_wet"
+      ],
+      "skinFilter": false,
+      "position": "first",
+      "note": {
+        "ja": "滲出液の点数はドレッシング交換の頻度で決めます。ガーゼの見た目だけで採点しないでください。"
+      }
+    },
+    {
+      "title": {
+        "ja": "大きさの測り方"
+      },
+      "assetIds": [
+        "axes_demo",
+        "marker_demo",
+        "ruler"
+      ],
+      "skinFilter": false,
+      "position": "after",
+      "note": {
+        "ja": "長径と、それに直交する最大径を測ります。"
+      }
+    }
+  ]
 }

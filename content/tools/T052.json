@@ -22,19 +22,58 @@
   },
   "assets": [
     {
-      "id": "dev-6",
+      "id": "blood_tubes",
       "kind": "image",
-      "publicPath": "/img/draft/dev6.jpg",
+      "publicPath": "/img/v4/blood_tubes.webp",
       "alt": {
-        "ja": "採血管（生成画像のドラフト・未監修）"
+        "ja": "採血管"
       },
       "caption": {
         "ja": "採血管"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "equipment2",
+      "frameEmbedded": true,
+      "sha256": "f70b1db155653e05f8ca97705a1d589fd0823943c2ee2faeecd34ff0cdf80997"
+    },
+    {
+      "id": "syringe",
+      "kind": "image",
+      "publicPath": "/img/v4/syringe.webp",
+      "alt": {
+        "ja": "注射器"
+      },
+      "caption": {
+        "ja": "注射器"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "f72bf86b5e02aa36253d80dd1f2dc23bb4c04c0d14f0d82393f6e02676c96d50"
+    },
+    {
+      "id": "specimen_cup",
+      "kind": "image",
+      "publicPath": "/img/v4/specimen_cup.webp",
+      "alt": {
+        "ja": "検体容器"
+      },
+      "caption": {
+        "ja": "検体容器"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment2",
+      "frameEmbedded": true,
+      "sha256": "96fe2c31377694bd51e867f3efc6f8f2f05007184667f3ff1a9d26862f33b492"
     }
   ],
   "referenceIds": [
@@ -53,7 +92,8 @@
   "permissions": {
     "cameraLocal": true,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [],
   "ledger": {
@@ -131,5 +171,22 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": [
+    {
+      "title": {
+        "ja": "採血の器具"
+      },
+      "assetIds": [
+        "blood_tubes",
+        "syringe",
+        "specimen_cup"
+      ],
+      "skinFilter": false,
+      "position": "after",
+      "note": {
+        "ja": "キャップの色はメーカーで異なります。ラベルで確認してください。"
+      }
+    }
+  ]
 }

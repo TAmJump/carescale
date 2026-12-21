@@ -23,49 +23,40 @@
   },
   "assets": [
     {
-      "id": "pe-4",
+      "id": "skin_press",
       "kind": "image",
-      "publicPath": "/img/draft/pe4.jpg",
+      "publicPath": "/img/v4/skin_press.webp",
       "alt": {
-        "ja": "足の外観（生成画像のドラフト・未監修）"
+        "ja": "皮膚への圧迫（概念）"
       },
       "caption": {
-        "ja": "足の外観"
+        "ja": "皮膚への圧迫（概念）"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "303e2ccec6a91c6eca171ed5b08d19aca4113021c6c2cfb0ad92aef85f10477b"
     },
     {
-      "id": "pe-5",
+      "id": "ankle",
       "kind": "image",
-      "publicPath": "/img/draft/pe5.jpg",
+      "publicPath": "/img/v4/ankle.webp",
       "alt": {
-        "ja": "足の腫脹（生成画像のドラフト・未監修）"
+        "ja": "足関節周辺"
       },
       "caption": {
-        "ja": "足の腫脹"
+        "ja": "足関節周辺"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
-    },
-    {
-      "id": "pe-6",
-      "kind": "image",
-      "publicPath": "/img/draft/pe6.jpg",
-      "alt": {
-        "ja": "圧痕の観察（生成画像のドラフト・未監修）"
-      },
-      "caption": {
-        "ja": "圧痕の観察"
-      },
-      "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
-      "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "f1229bf2b8c42c31f12a1cfb5d8a5bfdfdeab2668cd3a169b6073767c4c5c8de"
     }
   ],
   "referenceIds": [],
@@ -82,7 +73,8 @@
   "permissions": {
     "cameraLocal": true,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [],
   "ledger": {
@@ -164,5 +156,18 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": [
+    {
+      "title": {
+        "ja": "観察する場所・方法"
+      },
+      "assetIds": [
+        "skin_press",
+        "ankle"
+      ],
+      "skinFilter": false,
+      "position": "after"
+    }
+  ]
 }

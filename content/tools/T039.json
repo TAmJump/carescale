@@ -23,49 +23,58 @@
   },
   "assets": [
     {
-      "id": "pe-1",
+      "id": "eye",
       "kind": "image",
-      "publicPath": "/img/draft/pe1.jpg",
+      "publicPath": "/img/v4/eye.webp",
       "alt": {
-        "ja": "瞳孔の外観（生成画像のドラフト・未監修）"
+        "ja": "眼・瞳孔"
       },
       "caption": {
-        "ja": "瞳孔の外観"
+        "ja": "眼・瞳孔"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "903cb81c4a30ad3ce7462d657051d4b07322f699e41ec32ed922ec9f19215eae"
     },
     {
-      "id": "pe-2",
+      "id": "closed_eye",
       "kind": "image",
-      "publicPath": "/img/draft/pe2.jpg",
+      "publicPath": "/img/v4/closed_eye.webp",
       "alt": {
-        "ja": "瞳孔の左右差（生成画像のドラフト・未監修）"
+        "ja": "閉眼"
       },
       "caption": {
-        "ja": "瞳孔の左右差"
+        "ja": "閉眼"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "ec4a1e8f3e3e45bfca52e2645f5328dbda9d56c7ba0ed00ea2fbbfd88fa36164"
     },
     {
-      "id": "pe-3",
+      "id": "penlight",
       "kind": "image",
-      "publicPath": "/img/draft/pe3.jpg",
+      "publicPath": "/img/v4/penlight.webp",
       "alt": {
-        "ja": "対光反射の観察（生成画像のドラフト・未監修）"
+        "ja": "ペンライト"
       },
       "caption": {
-        "ja": "対光反射の観察"
+        "ja": "ペンライト"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "emergency",
+      "frameEmbedded": true,
+      "sha256": "ec328c989a2a0f6084534feb6e71d14c7e01e634896e87a6095c033b7905fd23"
     }
   ],
   "referenceIds": [],
@@ -82,7 +91,8 @@
   "permissions": {
     "cameraLocal": true,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [],
   "ledger": {
@@ -95,27 +105,8 @@
   "icon": "pupil",
   "quickView": {
     "enabled": true,
-    "type": "visual-grid",
-    "panels": [
-      {
-        "label": {
-          "ja": "瞳孔の外観"
-        },
-        "assetId": "pe-1"
-      },
-      {
-        "label": {
-          "ja": "左右差"
-        },
-        "assetId": "pe-2"
-      },
-      {
-        "label": {
-          "ja": "対光反射"
-        },
-        "assetId": "pe-3"
-      }
-    ],
+    "type": "table",
+    "panels": [],
     "referenceIds": [],
     "reviewedVersion": null,
     "approvedAssetIds": []
@@ -171,5 +162,19 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": [
+    {
+      "title": {
+        "ja": "観察"
+      },
+      "assetIds": [
+        "eye",
+        "closed_eye",
+        "penlight"
+      ],
+      "skinFilter": false,
+      "position": "first"
+    }
+  ]
 }

@@ -22,7 +22,80 @@
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "aed",
+      "kind": "image",
+      "publicPath": "/img/v4/aed.webp",
+      "alt": {
+        "ja": "AED"
+      },
+      "caption": {
+        "ja": "AED"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "emergency",
+      "frameEmbedded": true,
+      "sha256": "926f1c68c75a410f1b61b91dd48c755868d98e39f5784a66b7dcdceed8a50356"
+    },
+    {
+      "id": "bvm",
+      "kind": "image",
+      "publicPath": "/img/v4/bvm.webp",
+      "alt": {
+        "ja": "バッグバルブマスク"
+      },
+      "caption": {
+        "ja": "バッグバルブマスク"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "emergency",
+      "frameEmbedded": true,
+      "sha256": "234d9ce722614f3310fca635020b165e036904237343d5d76a4aaf1b649e2b62"
+    },
+    {
+      "id": "suction",
+      "kind": "image",
+      "publicPath": "/img/v4/suction.webp",
+      "alt": {
+        "ja": "吸引器"
+      },
+      "caption": {
+        "ja": "吸引器"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "emergency",
+      "frameEmbedded": true,
+      "sha256": "9c0bc26f6633c9a3f5d4370583c956cec917a32281f980892f7cc98236f937fb"
+    },
+    {
+      "id": "oxygen_cylinder",
+      "kind": "image",
+      "publicPath": "/img/v4/oxygen_cylinder.webp",
+      "alt": {
+        "ja": "酸素ボンベ"
+      },
+      "caption": {
+        "ja": "酸素ボンベ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "emergency",
+      "frameEmbedded": true,
+      "sha256": "d73ad837d98f0261085f9e594a7924a5dbe234043f908c22f82f58c8c8d1b925"
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "RCP NEWS2／JRC／救急医学関連学会／地域プロトコル",
   "rights": {
@@ -37,7 +110,8 @@
   "permissions": {
     "cameraLocal": false,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [],
   "ledger": {
@@ -187,5 +261,20 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": [
+    {
+      "title": {
+        "ja": "急変時の器具"
+      },
+      "assetIds": [
+        "aed",
+        "bvm",
+        "suction",
+        "oxygen_cylinder"
+      ],
+      "skinFilter": false,
+      "position": "after"
+    }
+  ]
 }

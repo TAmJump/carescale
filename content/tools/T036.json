@@ -215,7 +215,8 @@
   "permissions": {
     "cameraLocal": false,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [
     {
@@ -296,5 +297,12 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
+  },
+  "gallery": [],
+  "ageRange": {
+    "note": {
+      "ja": "成人・年長児向け。乳幼児は「小児意識評価参照」を使ってください。"
+    },
+    "min": 5
   }
 }

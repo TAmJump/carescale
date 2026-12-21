@@ -20,7 +20,26 @@
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "blood_tubes",
+      "kind": "image",
+      "publicPath": "/img/v4/blood_tubes.webp",
+      "alt": {
+        "ja": "採血管"
+      },
+      "caption": {
+        "ja": "採血管"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment2",
+      "frameEmbedded": true,
+      "sha256": "f70b1db155653e05f8ca97705a1d589fd0823943c2ee2faeecd34ff0cdf80997"
+    }
+  ],
   "referenceIds": [
     "REF-T053-1"
   ],
@@ -37,7 +56,8 @@
   "permissions": {
     "cameraLocal": false,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [],
   "ledger": {
@@ -119,5 +139,17 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": [
+    {
+      "title": {
+        "ja": "採血管"
+      },
+      "assetIds": [
+        "blood_tubes"
+      ],
+      "skinFilter": false,
+      "position": "after"
+    }
+  ]
 }

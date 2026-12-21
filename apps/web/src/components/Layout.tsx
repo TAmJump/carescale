@@ -4,8 +4,8 @@ import { useContent, useOnline } from "../lib/content";
 
 export function Logo() {
   return (
-    <span className="logo" aria-label="CARE SCALE">
-      CARE <b>SCALE.</b>
+    <span className="logo" aria-label="sやるゼ！">
+      s<b>やるゼ！</b>
     </span>
   );
 }

@@ -47,7 +47,7 @@ export function Card({ children, style }: { children: ReactNode; style?: StylePr
 const LV = {
   info: { bg: C.blueBg, line: C.blueLine, mark: C.blue, ch: "i", word: "参考" },
   caution: { bg: C.amberBg, line: C.amberLine, mark: C.amber, ch: "△", word: "注意" },
-  alert: { bg: C.redBg, line: C.redLine, mark: C.red, ch: "！", word: "要確認" },
+  alert: { bg: C.dangerBg, line: C.dangerLine, mark: C.danger, ch: "！", word: "要確認" },
 };
 export function Level({ level = "info", children }: { level?: "info" | "caution" | "alert"; children: ReactNode }) {
   const l = LV[level];

@@ -64,3 +64,36 @@ describe("search", () => {
     expect(searchTools(demo, "", { role: "ems" }).every((t) => t.roles.includes("ems"))).toBe(true);
   });
 });
+
+import { homography, applyH, measureWound } from "../packages/core/src/index";
+describe("v4.0 camera measurement", () => {
+  const marker = [{ x: 100, y: 100 }, { x: 300, y: 100 }, { x: 300, y: 300 }, { x: 100, y: 300 }]; // 200px = 50mm
+  it("homography maps the marker corners", () => {
+    const H = homography(marker, [{ x: 0, y: 0 }, { x: 50, y: 0 }, { x: 50, y: 50 }, { x: 0, y: 50 }])!;
+    const p = applyH(H, { x: 200, y: 200 });
+    expect(p.x).toBeCloseTo(25); expect(p.y).toBeCloseTo(25);
+  });
+  it("measures a rectangle: long axis, perpendicular, product and area", () => {
+    // 40mm x 20mm の長方形（160px x 80px）
+    const outline = [{ x: 400, y: 400 }, { x: 560, y: 400 }, { x: 560, y: 480 }, { x: 400, y: 480 }];
+    const r = measureWound({ markerPx: marker, markerMm: { w: 50, h: 50 }, outlinePx: outline, boundaryReviewed: true });
+    expect(r.ok).toBe(true);
+    expect(r.longAxisMm).toBeCloseTo(Math.hypot(40, 20), 0);
+    expect(r.projectedAreaCm2).toBeCloseTo(8, 1);
+  });
+  it("perspective-skewed marker still recovers true size", () => {
+    const sk = [{ x: 120, y: 100 }, { x: 280, y: 100 }, { x: 320, y: 300 }, { x: 80, y: 300 }];
+    const H = homography([{ x: 0, y: 0 }, { x: 50, y: 0 }, { x: 50, y: 50 }, { x: 0, y: 50 }], sk)!; // 平面→画像
+    const sq = [{ x: 10, y: 10 }, { x: 40, y: 10 }, { x: 40, y: 40 }, { x: 10, y: 40 }].map((p) => applyH(H, p));
+    const r = measureWound({ markerPx: sk, markerMm: { w: 50, h: 50 }, outlinePx: sq, boundaryReviewed: true });
+    expect(r.ok).toBe(true);
+    expect(r.projectedAreaCm2).toBeCloseTo(9, 1);
+    expect(r.perpendicularAxisMm).toBeGreaterThan(29);
+  });
+  it("refuses without review, with too small or reversed marker", () => {
+    const outline = [{ x: 400, y: 400 }, { x: 560, y: 400 }, { x: 560, y: 480 }];
+    expect(measureWound({ markerPx: marker, markerMm: { w: 50, h: 50 }, outlinePx: outline, boundaryReviewed: false }).ok).toBe(false);
+    expect(measureWound({ markerPx: marker.map((p) => ({ x: p.x / 10, y: p.y / 10 })), markerMm: { w: 50, h: 50 }, outlinePx: outline, boundaryReviewed: true }).ok).toBe(false);
+    expect(measureWound({ markerPx: [marker[0], marker[2], marker[1], marker[3]], markerMm: { w: 50, h: 50 }, outlinePx: outline, boundaryReviewed: true }).ok).toBe(false);
+  });
+});

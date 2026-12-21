@@ -87,7 +87,80 @@
     ],
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "wound_detail_granulation",
+      "kind": "image",
+      "publicPath": "/img/v4/wound_detail_granulation.webp",
+      "alt": {
+        "ja": "赤い肉芽様の外観"
+      },
+      "caption": {
+        "ja": "赤い肉芽様の外観"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound",
+      "frameEmbedded": false,
+      "sha256": "bedbdb8f3acc2baf8acadf4b4d7148b3f7a3ba6384067c94ea3f3dbcdd8d92e4"
+    },
+    {
+      "id": "wound_detail_slough",
+      "kind": "image",
+      "publicPath": "/img/v4/wound_detail_slough.webp",
+      "alt": {
+        "ja": "黄色の付着物の外観"
+      },
+      "caption": {
+        "ja": "黄色の付着物の外観"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound",
+      "frameEmbedded": false,
+      "sha256": "dd2a880823fc50148aadfd9467cf44634ca4e3650771916ac2556ab0bd0c7707"
+    },
+    {
+      "id": "wound_detail_eschar",
+      "kind": "image",
+      "publicPath": "/img/v4/wound_detail_eschar.webp",
+      "alt": {
+        "ja": "暗褐色の乾燥した付着物"
+      },
+      "caption": {
+        "ja": "暗褐色の乾燥した付着物"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound",
+      "frameEmbedded": false,
+      "sha256": "28eb60821e79506093417eeb34c2878640d5cd6d37af574f2d02658c8c54d9e7"
+    },
+    {
+      "id": "wound_detail_red_surround",
+      "kind": "image",
+      "publicPath": "/img/v4/wound_detail_red_surround.webp",
+      "alt": {
+        "ja": "赤みを伴う表面欠損様の外観"
+      },
+      "caption": {
+        "ja": "赤みを伴う表面欠損様の外観"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "wound",
+      "frameEmbedded": false,
+      "sha256": "02f5afc56aed03a540d3ae415204a1373c7e78e8d3b90d905b156553fd365921"
+    }
+  ],
   "referenceIds": [
     "REF-T005-1"
   ],
@@ -104,7 +177,8 @@
   "permissions": {
     "cameraLocal": true,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": true
   },
   "testCases": [
     {
@@ -177,5 +251,23 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": [
+    {
+      "title": {
+        "ja": "創傷の外観（観察例）"
+      },
+      "assetIds": [
+        "wound_detail_granulation",
+        "wound_detail_slough",
+        "wound_detail_eschar",
+        "wound_detail_red_surround"
+      ],
+      "skinFilter": false,
+      "position": "first",
+      "note": {
+        "ja": "関連する外観の例。正式な分類・点数との対応は医療監修後に設定します。図だけで判定しないでください。"
+      }
+    }
+  ]
 }

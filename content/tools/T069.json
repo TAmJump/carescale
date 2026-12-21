@@ -477,7 +477,8 @@
   "permissions": {
     "cameraLocal": false,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [
     {
@@ -594,5 +595,12 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
+  },
+  "gallery": [],
+  "ageRange": {
+    "note": {
+      "ja": "16歳以上が対象です。妊婦・小児は対象外です。"
+    },
+    "min": 16
   }
 }

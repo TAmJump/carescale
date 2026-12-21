@@ -129,109 +129,130 @@
   },
   "assets": [
     {
-      "id": "stool-1",
+      "id": "stool_1",
       "kind": "image",
-      "publicPath": "/img/draft/type1.jpg",
+      "publicPath": "/img/v4/stool_1.webp",
       "alt": {
-        "ja": "タイプ1（生成画像のドラフト・未監修）"
+        "ja": "粒状で硬い便"
       },
       "caption": {
-        "ja": "タイプ1"
+        "ja": "粒状で硬い便"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "54232076a1e37bd30748d61251f5eed1d652afa1c93d55a3a75baf3b6019d11f"
     },
     {
-      "id": "stool-2",
+      "id": "stool_2",
       "kind": "image",
-      "publicPath": "/img/draft/type2.jpg",
+      "publicPath": "/img/v4/stool_2.webp",
       "alt": {
-        "ja": "タイプ2（生成画像のドラフト・未監修）"
+        "ja": "塊が連なった便"
       },
       "caption": {
-        "ja": "タイプ2"
+        "ja": "塊が連なった便"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "97b28b9a7f0ab4bba4e1482c1a3a5b208dbebe98b4f7ed03d7b7553cd0bd447b"
     },
     {
-      "id": "stool-3",
+      "id": "stool_3",
       "kind": "image",
-      "publicPath": "/img/draft/type3.jpg",
+      "publicPath": "/img/v4/stool_3.webp",
       "alt": {
-        "ja": "タイプ3（生成画像のドラフト・未監修）"
+        "ja": "表面にひびのある便"
       },
       "caption": {
-        "ja": "タイプ3"
+        "ja": "表面にひびのある便"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "a84a2b9a17e0d1ff9ddeee4ec96ffe025946fc6735d37342ee2fbd6d73023811"
     },
     {
-      "id": "stool-4",
+      "id": "stool_4",
       "kind": "image",
-      "publicPath": "/img/draft/type4.jpg",
+      "publicPath": "/img/v4/stool_4.webp",
       "alt": {
-        "ja": "タイプ4（生成画像のドラフト・未監修）"
+        "ja": "滑らかな棒状便"
       },
       "caption": {
-        "ja": "タイプ4"
+        "ja": "滑らかな棒状便"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "b59806451ead020c2adce394263e14062dbdec8f5e857f5848d94dd67d1212b2"
     },
     {
-      "id": "stool-5",
+      "id": "stool_5",
       "kind": "image",
-      "publicPath": "/img/draft/type5.jpg",
+      "publicPath": "/img/v4/stool_5.webp",
       "alt": {
-        "ja": "タイプ5（生成画像のドラフト・未監修）"
+        "ja": "柔らかな個別の塊"
       },
       "caption": {
-        "ja": "タイプ5"
+        "ja": "柔らかな個別の塊"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "e7c824d6ad20a788db6d693f3563c8ca640f204832c1f09c39d2fba2a935ff66"
     },
     {
-      "id": "stool-6",
+      "id": "stool_6",
       "kind": "image",
-      "publicPath": "/img/draft/type6.jpg",
+      "publicPath": "/img/v4/stool_6.webp",
       "alt": {
-        "ja": "タイプ6（生成画像のドラフト・未監修）"
+        "ja": "形が崩れた泥状便"
       },
       "caption": {
-        "ja": "タイプ6"
+        "ja": "形が崩れた泥状便"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "91caae1056115541e0efbdff137bca1805dd85c4f7d46f4ec1f39d4234266b81"
     },
     {
-      "id": "stool-7",
+      "id": "stool_7",
       "kind": "image",
-      "publicPath": "/img/draft/type7.jpg",
+      "publicPath": "/img/v4/stool_7.webp",
       "alt": {
-        "ja": "タイプ7（生成画像のドラフト・未監修）"
+        "ja": "液状便"
       },
       "caption": {
-        "ja": "タイプ7"
+        "ja": "液状便"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "b0bfc34f7245a28e035912b9bbc6a8123534c2d1ba0fb5bbc8320f17d8a58045"
     }
   ],
   "referenceIds": [
@@ -251,7 +272,8 @@
   "permissions": {
     "cameraLocal": true,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [
     {
@@ -308,45 +330,45 @@
     "panels": [
       {
         "label": {
-          "ja": "タイプ1"
+          "ja": "粒状で硬い便"
         },
-        "assetId": "stool-1"
+        "assetId": "stool_1"
       },
       {
         "label": {
-          "ja": "タイプ2"
+          "ja": "塊が連なった便"
         },
-        "assetId": "stool-2"
+        "assetId": "stool_2"
       },
       {
         "label": {
-          "ja": "タイプ3"
+          "ja": "表面にひびのある便"
         },
-        "assetId": "stool-3"
+        "assetId": "stool_3"
       },
       {
         "label": {
-          "ja": "タイプ4"
+          "ja": "滑らかな棒状便"
         },
-        "assetId": "stool-4"
+        "assetId": "stool_4"
       },
       {
         "label": {
-          "ja": "タイプ5"
+          "ja": "柔らかな個別の塊"
         },
-        "assetId": "stool-5"
+        "assetId": "stool_5"
       },
       {
         "label": {
-          "ja": "タイプ6"
+          "ja": "形が崩れた泥状便"
         },
-        "assetId": "stool-6"
+        "assetId": "stool_6"
       },
       {
         "label": {
-          "ja": "タイプ7"
+          "ja": "液状便"
         },
-        "assetId": "stool-7"
+        "assetId": "stool_7"
       }
     ],
     "referenceIds": [
@@ -357,6 +379,9 @@
     "approvedAssetIds": []
   },
   "observationPoints": [
+    {
+      "ja": "形状7例を同じ条件で並べた独自イラスト。色・量は別に評価します。"
+    },
     {
       "ja": "タイプ1：硬くてコロコロ（木の実のような便）"
     },
@@ -381,7 +406,7 @@
   ],
   "limits": [
     {
-      "ja": "画像は生成画像のドラフトです。正式な図版は許諾後に差し替えます"
+      "ja": "画像は独自制作の形状例で、原典の分類図ではありません。正式な分類図・番号との対応は権利確認・監修後に設定します"
     },
     {
       "ja": "形だけで病気や原因は判断できない"
@@ -404,5 +429,6 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": []
 }

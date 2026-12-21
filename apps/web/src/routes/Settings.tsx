@@ -48,7 +48,7 @@ export default function Settings() {
         <Link to="/about#terms">利用規約</Link>
         <a href="mailto:info@115en.com?subject=CARE%20SCALE%20%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">お問い合わせ・誤りの報告</a>
       </section>
-      <p className="small muted center">CARE SCALE. v{__APP_VERSION__}</p>
+      <p className="small muted center">sやるゼ！ v{__APP_VERSION__}</p>
     </div>
   );
 }

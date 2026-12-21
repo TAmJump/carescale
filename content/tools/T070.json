@@ -279,7 +279,8 @@
   "permissions": {
     "cameraLocal": false,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [
     {
@@ -346,5 +347,12 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
+  },
+  "gallery": [],
+  "ageRange": {
+    "note": {
+      "ja": "成人が対象です。"
+    },
+    "min": 16
   }
 }

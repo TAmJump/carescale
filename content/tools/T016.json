@@ -23,124 +23,148 @@
   },
   "assets": [
     {
-      "id": "urine-1",
+      "id": "fluid_clear",
       "kind": "image",
-      "publicPath": "/img/draft/u1.jpg",
+      "publicPath": "/img/v4/fluid_clear.webp",
       "alt": {
-        "ja": "淡い黄色（生成画像のドラフト・未監修）"
+        "ja": "無色に近い色"
       },
       "caption": {
-        "ja": "淡い黄色"
+        "ja": "無色に近い色"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "13e6f8d391103b6ebc9654caada73da212d7c198993afa5b47c0b709aea3c74e"
     },
     {
-      "id": "urine-2",
+      "id": "fluid_light",
       "kind": "image",
-      "publicPath": "/img/draft/u2.jpg",
+      "publicPath": "/img/v4/fluid_light.webp",
       "alt": {
-        "ja": "黄色（生成画像のドラフト・未監修）"
+        "ja": "薄い黄白色"
+      },
+      "caption": {
+        "ja": "薄い黄白色"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "926f1e17b0a9e352de43a89d34efbc56e21cae769520d0bfd190fbf30fe0c8bc"
+    },
+    {
+      "id": "fluid_pale",
+      "kind": "image",
+      "publicPath": "/img/v4/fluid_pale.webp",
+      "alt": {
+        "ja": "淡黄色"
+      },
+      "caption": {
+        "ja": "淡黄色"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "e565627d35cf12ade6d2dccb13ea107632f9f6c173b62903a18aa4533a81856a"
+    },
+    {
+      "id": "fluid_gold",
+      "kind": "image",
+      "publicPath": "/img/v4/fluid_gold.webp",
+      "alt": {
+        "ja": "黄色"
       },
       "caption": {
         "ja": "黄色"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "969a70606d4b007d310ef28719029230dd7e8a672cd96c9c0e22913d352c4bd2"
     },
     {
-      "id": "urine-3",
+      "id": "fluid_amber",
       "kind": "image",
-      "publicPath": "/img/draft/u3.jpg",
+      "publicPath": "/img/v4/fluid_amber.webp",
       "alt": {
-        "ja": "濃い黄色（生成画像のドラフト・未監修）"
-      },
-      "caption": {
-        "ja": "濃い黄色"
-      },
-      "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
-      "approvalId": null,
-      "clinicalReviewed": false
-    },
-    {
-      "id": "urine-4",
-      "kind": "image",
-      "publicPath": "/img/draft/u4.jpg",
-      "alt": {
-        "ja": "琥珀色（生成画像のドラフト・未監修）"
+        "ja": "琥珀色"
       },
       "caption": {
         "ja": "琥珀色"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "f912ae3587b698d8300c0c142ad9f15ef393672c9b311bf81d4cd03f8271e24e"
     },
     {
-      "id": "urine-5",
+      "id": "fluid_pink",
       "kind": "image",
-      "publicPath": "/img/draft/u5.jpg",
+      "publicPath": "/img/v4/fluid_pink.webp",
       "alt": {
-        "ja": "橙色（生成画像のドラフト・未監修）"
+        "ja": "ピンク色"
       },
       "caption": {
-        "ja": "橙色"
+        "ja": "ピンク色"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "8e590a30002e463fab91377fe77a71ff4a4f7c1046d515b988be5e5df4a042ed"
     },
     {
-      "id": "urine-6",
+      "id": "fluid_brown",
       "kind": "image",
-      "publicPath": "/img/draft/u6.jpg",
+      "publicPath": "/img/v4/fluid_brown.webp",
       "alt": {
-        "ja": "赤色・ピンク色（生成画像のドラフト・未監修）"
+        "ja": "茶色"
       },
       "caption": {
-        "ja": "赤色・ピンク色"
+        "ja": "茶色"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "adb4010ea38ee1792530760e2c5a66cda20d95361966d5ef6aaa3bfb2cbbe3b4"
     },
     {
-      "id": "urine-7",
+      "id": "fluid_green",
       "kind": "image",
-      "publicPath": "/img/draft/u7.jpg",
+      "publicPath": "/img/v4/fluid_green.webp",
       "alt": {
-        "ja": "茶色（コーラ色）（生成画像のドラフト・未監修）"
+        "ja": "緑色調"
       },
       "caption": {
-        "ja": "茶色（コーラ色）"
+        "ja": "緑色調"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
-    },
-    {
-      "id": "urine-8",
-      "kind": "image",
-      "publicPath": "/img/draft/u8.jpg",
-      "alt": {
-        "ja": "白く濁っている（生成画像のドラフト・未監修）"
-      },
-      "caption": {
-        "ja": "白く濁っている"
-      },
-      "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
-      "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "10c05a1deadee4a1e3237ccbc24a5793d6e32aec8fbe10ee2e3dc522a5bca707"
     }
   ],
   "referenceIds": [],
@@ -157,7 +181,8 @@
   "permissions": {
     "cameraLocal": true,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [],
   "ledger": {
@@ -174,51 +199,51 @@
     "panels": [
       {
         "label": {
-          "ja": "淡い黄色"
+          "ja": "無色に近い色"
         },
-        "assetId": "urine-1"
+        "assetId": "fluid_clear"
+      },
+      {
+        "label": {
+          "ja": "薄い黄白色"
+        },
+        "assetId": "fluid_light"
+      },
+      {
+        "label": {
+          "ja": "淡黄色"
+        },
+        "assetId": "fluid_pale"
       },
       {
         "label": {
           "ja": "黄色"
         },
-        "assetId": "urine-2"
-      },
-      {
-        "label": {
-          "ja": "濃い黄色"
-        },
-        "assetId": "urine-3"
+        "assetId": "fluid_gold"
       },
       {
         "label": {
           "ja": "琥珀色"
         },
-        "assetId": "urine-4"
+        "assetId": "fluid_amber"
       },
       {
         "label": {
-          "ja": "橙色"
+          "ja": "ピンク色"
         },
-        "assetId": "urine-5"
+        "assetId": "fluid_pink"
       },
       {
         "label": {
-          "ja": "赤色・ピンク色"
+          "ja": "茶色"
         },
-        "assetId": "urine-6"
+        "assetId": "fluid_brown"
       },
       {
         "label": {
-          "ja": "茶色（コーラ色）"
+          "ja": "緑色調"
         },
-        "assetId": "urine-7"
-      },
-      {
-        "label": {
-          "ja": "白く濁っている"
-        },
-        "assetId": "urine-8"
+        "assetId": "fluid_green"
       }
     ],
     "referenceIds": [],
@@ -278,7 +303,11 @@
       "ja": "変化や気になる所見は、看護職・医師へ報告し、施設の手順に従ってください。"
     }
   ],
-  "observationPoints": [],
+  "observationPoints": [
+    {
+      "ja": "照明・容器・画面で色は変わります。色だけで原因を判断しないでください。"
+    }
+  ],
   "printCard": {
     "enabled": true,
     "printRightsApproved": false,
@@ -291,5 +320,6 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": []
 }

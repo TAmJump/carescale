@@ -35,6 +35,12 @@ for (const { f, raw } of files) {
   const fails = runTestCases(t);
   errors.push(...fails);
   for (const a of t.assets) if (a.publicPath && !fs.existsSync(path.join(root, "apps/web/public", a.publicPath))) errors.push(`${t.id}: asset missing ${a.publicPath}`);
+  // v4.0：旧 v2 画像は臨床画面に使わない／ギャラリーと早見表の画像はツールの assets にあること
+  for (const a of t.assets) if (a.publicPath?.startsWith("/img/draft/")) errors.push(`${t.id}: 旧v2画像は使用不可 ${a.publicPath}`);
+  const assetIds = new Set(t.assets.map((a) => a.id));
+  for (const g of t.gallery) for (const id of g.assetIds) if (!assetIds.has(id)) errors.push(`${t.id}: gallery asset ${id} がありません`);
+  for (const p of t.quickView?.panels ?? []) if (p.assetId && !assetIds.has(p.assetId)) errors.push(`${t.id}: quickView asset ${p.assetId} がありません`);
+  for (const a of t.assets) if (a.kind === "image" && !a.caption) errors.push(`${t.id}: ${a.id} に画像直下のラベルがありません`);
   included.push(t);
 }
 

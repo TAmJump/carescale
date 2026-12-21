@@ -23,19 +23,22 @@
   },
   "assets": [
     {
-      "id": "dev-5",
+      "id": "body_front",
       "kind": "image",
-      "publicPath": "/img/draft/dev5.jpg",
+      "publicPath": "/img/v4/body_front.webp",
       "alt": {
-        "ja": "心電図の電極（生成画像のドラフト・未監修）"
+        "ja": "身体前面"
       },
       "caption": {
-        "ja": "心電図の電極"
+        "ja": "身体前面"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "94fb5c42f6140746c7abdc9a099ef7650088ebd493108cbd9a215b132ef5296d"
     }
   ],
   "referenceIds": [],
@@ -52,7 +55,8 @@
   "permissions": {
     "cameraLocal": true,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [],
   "ledger": {
@@ -152,5 +156,17 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": [
+    {
+      "title": {
+        "ja": "装着する部位"
+      },
+      "assetIds": [
+        "body_front"
+      ],
+      "skinFilter": false,
+      "position": "after"
+    }
+  ]
 }

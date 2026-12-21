@@ -28,7 +28,7 @@ export default function Settings() {
       {!!msg && <T small>{msg}</T>}
       <Btn kind="ghost" title="このアプリについて・プライバシー・利用規約" onPress={() => router.push("/about")} />
       <Btn kind="ghost" title="お問い合わせ・誤りの報告" onPress={() => Linking.openURL("mailto:info@115en.com?subject=CARE%20SCALE")} />
-      <T small muted style={{ textAlign: "center" }}>CARE SCALE. v{Constants.expoConfig?.version}</T>
+      <T small muted style={{ textAlign: "center" }}>sやるゼ！ v{Constants.expoConfig?.version}</T>
     </Screen>
   );
 }

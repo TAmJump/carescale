@@ -5,6 +5,8 @@ import { useTool } from "../lib/content";
 import { FLAGS } from "../lib/flags";
 import { FavButton, Level, Loading, PageHead } from "../components/ui";
 import QuickView from "../components/QuickView";
+import Gallery from "../components/Gallery";
+import TargetPicker, { AgeNotice } from "../components/TargetPicker";
 import { canPrint } from "@carescale/schema";
 import { settings, useSettings } from "../lib/store";
 import NotFound from "./NotFound";
@@ -62,6 +64,9 @@ export default function ToolPage() {
       />
       {tool.status === "demo" && <Level level="caution">架空のデモデータです。実際の評価には使用できません。</Level>}
       {tool.status === "review" && <Level level="caution">確認版：医療監修・利用許諾の手続き前の内容です。原典・施設の基準と照らして使ってください。</Level>}
+      {(tool.ageRange || tool.gallery.some((g) => g.skinFilter)) && <TargetPicker skin={tool.gallery.some((g) => g.skinFilter)} />}
+      <AgeNotice tool={tool} />
+      <Gallery tool={tool} position="first" />
 
       <section className="qv card" aria-label="早見表">
         <div className="qv-head">
@@ -76,6 +81,7 @@ export default function ToolPage() {
         </p>
       </section>
       {tool.cautions.map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}
+      <Gallery tool={tool} position="after" />
 
       <div className="qv-actions">
         <button className="btn" aria-expanded={details} onClick={() => setDetails((v) => !v)}>{details ? "詳しい基準を閉じる" : "詳しい基準"}</button>
@@ -85,6 +91,7 @@ export default function ToolPage() {
           </Link>
         )}
         {FLAGS.camera_local && tool.permissions.cameraLocal && <Link className="btn" to={`/tool/${tool.id}/compare`}>写真を比較</Link>}
+        {FLAGS.camera_local && tool.permissions.measureLocal && <Link className="btn" to={`/tool/${tool.id}/measure`}>大きさを測る（試作）</Link>}
         {canPrint(tool) && (
           <button className={"btn" + (st.cards.includes(tool.id) ? " btn-on" : "")} aria-pressed={st.cards.includes(tool.id)} onClick={() => settings.toggleCard(tool.id)}>
             {st.cards.includes(tool.id) ? "カードに追加済み" : "カードに追加"}
@@ -96,9 +103,9 @@ export default function ToolPage() {
         <div className="stack">
           <p className="lead">{tool.summary.ja}</p>
 
-          {images.length > 0 && (
+          {images.filter((a) => !tool.gallery.some((g) => g.assetIds.includes(a.id)) && !tool.quickView?.panels.some((p) => p.assetId === a.id)).length > 0 && (
             <div className={"figs figs-" + Math.min(images.length, 3)}>
-              {images.map((a) => <AssetFigure key={a.id} a={a} onOpen={() => setZoom(a)} />)}
+              {images.filter((a) => !tool.gallery.some((g) => g.assetIds.includes(a.id)) && !tool.quickView?.panels.some((p) => p.assetId === a.id)).map((a) => <AssetFigure key={a.id} a={a} onOpen={() => setZoom(a)} />)}
             </div>
           )}
           {audios.map((a) => <AssetFigure key={a.id} a={a} />)}

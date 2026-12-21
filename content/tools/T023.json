@@ -22,7 +22,80 @@
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "bp_cuff",
+      "kind": "image",
+      "publicPath": "/img/v4/bp_cuff.webp",
+      "alt": {
+        "ja": "血圧計"
+      },
+      "caption": {
+        "ja": "血圧計"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "fd695583cb7bab2c739687112b3ede59de6fc48cd4de60d16df3a9a2ac6427a6"
+    },
+    {
+      "id": "thermometer",
+      "kind": "image",
+      "publicPath": "/img/v4/thermometer.webp",
+      "alt": {
+        "ja": "体温計"
+      },
+      "caption": {
+        "ja": "体温計"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "dbd152b4d7ea52e3ae1a709b1f9e4c308a586024011ee7b9b9d61f8f61964f6f"
+    },
+    {
+      "id": "pulse_ox",
+      "kind": "image",
+      "publicPath": "/img/v4/pulse_ox.webp",
+      "alt": {
+        "ja": "パルスオキシメータ"
+      },
+      "caption": {
+        "ja": "パルスオキシメータ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "af4c48b2d11f2b5529da2761906533f0f0abeb28e9577d1eb1544a200cf48c78"
+    },
+    {
+      "id": "stethoscope",
+      "kind": "image",
+      "publicPath": "/img/v4/stethoscope.webp",
+      "alt": {
+        "ja": "聴診器"
+      },
+      "caption": {
+        "ja": "聴診器"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "77f4e6d138444ccce706bb9d7dc355702177daa61a8935762ed899a0aa8a3343"
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "日本循環器学会／日本呼吸器学会／JRC／原典・施設資料",
   "rights": {
@@ -37,7 +110,8 @@
   "permissions": {
     "cameraLocal": false,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [],
   "ledger": {
@@ -112,5 +186,26 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
+  },
+  "gallery": [
+    {
+      "title": {
+        "ja": "測定に使う器具"
+      },
+      "assetIds": [
+        "bp_cuff",
+        "thermometer",
+        "pulse_ox",
+        "stethoscope"
+      ],
+      "skinFilter": false,
+      "position": "after"
+    }
+  ],
+  "ageRange": {
+    "note": {
+      "ja": "成人の参考値です。小児は「小児バイタル早見」を使ってください。"
+    },
+    "min": 18
   }
 }

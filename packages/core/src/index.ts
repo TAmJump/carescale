@@ -223,3 +223,105 @@ export function searchTools(tools: Tool[], q: string, opts: { role?: string; cat
     .sort((a, b) => b.s - a.s || a.t.id.localeCompare(b.t.id))
     .map((x) => x.t);
 }
+
+// ---- v4.0 カメラ計測（校正マーカーによる平面射影補正） ----
+// 端末内の計算のみ。結果は推定値で、記録・送信しない。深さは扱わない。
+export type Pt = { x: number; y: number };
+
+/** 画像上の4点 src を平面上の4点 dst に写す射影変換（3x3, h33=1）を求める。解けなければ null。 */
+export function homography(src: Pt[], dst: Pt[]): number[] | null {
+  if (src.length !== 4 || dst.length !== 4) return null;
+  const A: number[][] = [];
+  for (let i = 0; i < 4; i++) {
+    const { x, y } = src[i], { x: u, y: v } = dst[i];
+    A.push([x, y, 1, 0, 0, 0, -u * x, -u * y, u]);
+    A.push([0, 0, 0, x, y, 1, -v * x, -v * y, v]);
+  }
+  // ガウスの消去法（部分ピボット）
+  for (let c = 0; c < 8; c++) {
+    let p = c;
+    for (let r = c + 1; r < 8; r++) if (Math.abs(A[r][c]) > Math.abs(A[p][c])) p = r;
+    if (Math.abs(A[p][c]) < 1e-12) return null;
+    [A[c], A[p]] = [A[p], A[c]];
+    for (let r = 0; r < 8; r++) {
+      if (r === c) continue;
+      const f = A[r][c] / A[c][c];
+      for (let k = c; k < 9; k++) A[r][k] -= f * A[c][k];
+    }
+  }
+  return [...A.map((row, i) => row[8] / row[i]), 1];
+}
+
+export function applyH(H: number[], p: Pt): Pt {
+  const w = H[6] * p.x + H[7] * p.y + H[8];
+  return { x: (H[0] * p.x + H[1] * p.y + H[2]) / w, y: (H[3] * p.x + H[4] * p.y + H[5]) / w };
+}
+
+function isConvexQuad(q: Pt[]): boolean {
+  let sign = 0;
+  for (let i = 0; i < 4; i++) {
+    const a = q[i], b = q[(i + 1) % 4], c = q[(i + 2) % 4];
+    const z = (b.x - a.x) * (c.y - b.y) - (b.y - a.y) * (c.x - b.x);
+    if (Math.abs(z) < 1e-9) return false;
+    const s = Math.sign(z);
+    if (sign && s !== sign) return false;
+    sign = s;
+  }
+  return true;
+}
+
+export interface MeasureInput {
+  markerPx: Pt[];            // 画像上の基準マーカー四隅（左上→右上→右下→左下）
+  markerMm: { w: number; h: number };
+  outlinePx: Pt[];           // 画像上の輪郭点（利用者が確認・修正したもの）
+  boundaryReviewed: boolean; // 輪郭と基準を利用者が目で確認した
+}
+export interface MeasureResult {
+  ok: boolean;
+  failureReason?: string;
+  warnings: string[];
+  longAxisMm?: number;
+  perpendicularAxisMm?: number;
+  productCm2?: number;       // 長径×直交最大径（DESIGN-R の大きさ評価に使う値）
+  projectedAreaCm2?: number; // 輪郭から求める投影面積（別の値）
+}
+
+const dist = (a: Pt, b: Pt) => Math.hypot(a.x - b.x, a.y - b.y);
+
+export function measureWound(m: MeasureInput): MeasureResult {
+  const warnings: string[] = [];
+  const fail = (failureReason: string): MeasureResult => ({ ok: false, failureReason, warnings });
+  if (m.markerPx.length !== 4) return fail("基準マーカーの四隅を指定してください");
+  if (!(m.markerMm.w > 0 && m.markerMm.h > 0)) return fail("基準マーカーの実寸を入力してください");
+  if (!isConvexQuad(m.markerPx)) return fail("基準マーカーの四隅の順番・位置を確認してください（左上→右上→右下→左下）");
+  const sides = m.markerPx.map((p, i) => dist(p, m.markerPx[(i + 1) % 4]));
+  if (Math.min(...sides) < 60) return fail("基準マーカーが小さすぎます。近づいて撮影してください");
+  const r1 = Math.max(sides[0], sides[2]) / Math.min(sides[0], sides[2]);
+  const r2 = Math.max(sides[1], sides[3]) / Math.min(sides[1], sides[3]);
+  if (Math.max(r1, r2) > 2) return fail("撮影角度が大きすぎます。真上から撮影してください");
+  if (Math.max(r1, r2) > 1.3) warnings.push("撮影角度が斜めです。誤差が大きくなります");
+  if (m.outlinePx.length < 3) return fail("輪郭を3点以上指定してください");
+  if (!m.boundaryReviewed) return fail("輪郭と基準マーカーを目で確認してください");
+  const H = homography(m.markerPx, [{ x: 0, y: 0 }, { x: m.markerMm.w, y: 0 }, { x: m.markerMm.w, y: m.markerMm.h }, { x: 0, y: m.markerMm.h }]);
+  if (!H) return fail("基準マーカーから補正を計算できません");
+  const pts = m.outlinePx.map((p) => applyH(H, p));
+  if (pts.some((p) => !Number.isFinite(p.x) || !Number.isFinite(p.y))) return fail("補正後の座標が不正です");
+  // 長径：輪郭上の2点間の最大距離
+  let L = 0, a = pts[0], b = pts[0];
+  for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+    const d = dist(pts[i], pts[j]);
+    if (d > L) { L = d; a = pts[i]; b = pts[j]; }
+  }
+  if (L <= 0) return fail("輪郭が小さすぎます");
+  // 直交する最大径：長径に直交する方向への投影幅
+  const nx = -(b.y - a.y) / L, ny = (b.x - a.x) / L;
+  const proj = pts.map((p) => p.x * nx + p.y * ny);
+  const W = Math.max(...proj) - Math.min(...proj);
+  let area = 0;
+  for (let i = 0; i < pts.length; i++) { const p = pts[i], q = pts[(i + 1) % pts.length]; area += p.x * q.y - q.x * p.y; }
+  area = Math.abs(area) / 2;
+  const span = Math.max(m.markerMm.w, m.markerMm.h);
+  if (L > span * 6) warnings.push("基準マーカーに比べて範囲が大きく、誤差が増えます");
+  const r = (v: number, d: number) => Math.round(v * 10 ** d) / 10 ** d;
+  return { ok: true, warnings, longAxisMm: r(L, 1), perpendicularAxisMm: r(W, 1), productCm2: r((L * W) / 100, 2), projectedAreaCm2: r(area / 100, 2) };
+}

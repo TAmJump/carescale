@@ -7,7 +7,7 @@ import { T } from "./ui";
 
 // 早見表（v1.1）：入力なしで見比べる表示。Web版と同じデータ定義を使う。
 export default function QuickView({ tool }: { tool: Tool }) {
-  const { width } = useWindowDimensions();
+  const { width, height } = useWindowDimensions();
   const qv = tool.quickView;
   const type = qv?.enabled ? qv.type : tool.table ? "table" : "none";
   const cell = { borderWidth: 1, borderColor: C.line, padding: 8 } as const;
@@ -70,8 +70,9 @@ export default function QuickView({ tool }: { tool: Tool }) {
     return <View style={{ gap: 6 }}>{qv.panels.map((p, i) => <View key={i} style={[cell, { borderRadius: 10, flexDirection: "row", gap: 10 }]}><T b>{p.label.ja}</T>{p.note && <T small muted>{p.note.ja}</T>}</View>)}</View>;
   }
   if ((type === "visual-grid" || type === "placeholder") && qv) {
-    const cols = qv.panels.length > 6 ? 4 : 3;
-    const w = (Math.min(width, 700) - 32 - 32 - 8 * (cols - 1)) / cols;
+    const landscape = width > height || width >= 600;
+    const cols = qv.panels.length <= 3 ? qv.panels.length : landscape ? 4 : 2;
+    const w = Math.floor((Math.min(width, 700) - 32 - 32 - 6 - 8 * (cols - 1)) / cols);
     const assets = Object.fromEntries(tool.assets.map((a) => [a.id, a]));
     return (
       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
@@ -80,9 +81,9 @@ export default function QuickView({ tool }: { tool: Tool }) {
           const src = a?.publicPath ? ASSETS[a.publicPath] : undefined;
           return (
             <View key={i} style={{ width: w, gap: 4 }}>
-              {src ? <Image source={src} style={{ width: w, height: w * 0.67, borderRadius: 8, backgroundColor: C.white, borderWidth: 1, borderColor: C.line }} contentFit="contain" accessibilityLabel={a!.alt.ja} />
+              {src ? <Image source={src} style={{ width: w, height: w, borderRadius: 6, backgroundColor: C.white, borderWidth: a!.frameEmbedded === false ? 2 : 0, borderColor: C.brand }} contentFit="contain" accessibilityLabel={a!.alt.ja} />
                 : <View style={{ width: w, height: w * 0.67, borderRadius: 8, backgroundColor: C.surface, borderWidth: 1, borderColor: C.line, alignItems: "center", justifyContent: "center" }}><T small muted>図版欄</T></View>}
-              <T b style={{ textAlign: "center", fontSize: 14 }}>{p.label.ja}</T>
+              <Text style={{ textAlign: "center", fontSize: 15, lineHeight: 21, fontWeight: "600", color: C.ink }}>{p.label.ja}</Text>
             </View>
           );
         })}

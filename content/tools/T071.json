@@ -94,7 +94,8 @@
   "permissions": {
     "cameraLocal": false,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [
     {
@@ -159,5 +160,12 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
+  },
+  "gallery": [],
+  "ageRange": {
+    "note": {
+      "ja": "成人の参考指標です。小児では基準が異なります。"
+    },
+    "min": 16
   }
 }

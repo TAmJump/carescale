@@ -1,4 +1,4 @@
-/* CARE SCALE service worker（ビルド時に生成）
+/* sやるゼ！ service worker（ビルド時に生成）
  * - 公開済みのアプリ・コンテンツだけを版付きで precache
  * - /api/ と blob はキャッシュしない（network only / no-store）
  * - 更新時は古いキャッシュを削除

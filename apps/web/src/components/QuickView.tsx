@@ -87,7 +87,7 @@ export default function QuickView({ tool, compact }: { tool: Tool; compact?: boo
           const a = p.assetId ? assets[p.assetId] : undefined;
           return (
             <figure key={i} className="qv-cell">
-              {a?.publicPath ? <img src={a.publicPath} alt={a.alt.ja} /> : <div className="qv-ph">図版欄</div>}
+              {a?.publicPath ? <img src={a.publicPath} alt={a.alt.ja} className={a.frameEmbedded === false ? "framed" : undefined} /> : <div className="qv-ph">図版欄</div>}
               <figcaption>{p.label.ja}</figcaption>
             </figure>
           );

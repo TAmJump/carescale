@@ -204,7 +204,8 @@
   "permissions": {
     "cameraLocal": false,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [
     {
@@ -267,5 +268,13 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
+  },
+  "gallery": [],
+  "ageRange": {
+    "note": {
+      "ja": "乳幼児が対象です。年長児・成人はGCSを使ってください。"
+    },
+    "min": 0,
+    "max": 4
   }
 }

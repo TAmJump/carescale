@@ -9,6 +9,7 @@ import { ASSETS } from "../../../content/assets";
 import { C } from "../../../lib/theme";
 import { Btn, Card, Empty, FavButton, Level, Screen, T } from "../../../components/ui";
 import QuickView from "../../../components/QuickView";
+import Gallery, { AgeNotice, FigCell, TargetPicker } from "../../../components/Gallery";
 import { Linking } from "react-native";
 
 type Asset = Tool["assets"][number];
@@ -30,7 +31,8 @@ export default function ToolScreen() {
   const [zoom, setZoom] = useState<Asset | null>(null);
   const { width } = useWindowDimensions();
   if (!tool) return <Screen><Empty>ツールが見つかりません。公開を終了した可能性があります。</Empty></Screen>;
-  const images = tool.assets.filter((a) => a.kind !== "audio" && a.publicPath && ASSETS[a.publicPath]);
+  const shown = new Set([...tool.gallery.flatMap((g) => g.assetIds), ...(tool.quickView?.panels ?? []).map((p) => p.assetId)]);
+  const images = tool.assets.filter((a) => a.kind !== "audio" && a.publicPath && ASSETS[a.publicPath] && !shown.has(a.id));
   const audios = tool.assets.filter((a) => a.kind === "audio" && a.publicPath && ASSETS[a.publicPath]);
   const refs = state.manifest.references.filter((r) => tool.referenceIds.includes(r.id));
   const hasInput = tool.fields.length > 0 || tool.type === "FLOW";
@@ -42,22 +44,24 @@ export default function ToolScreen() {
       <T small muted>{CATEGORY_LABEL[tool.category].ja} · {tool.roles.map((r) => ROLE_LABEL[r]).join("・")}向け · 版 {tool.standardEdition ?? tool.contentVersion}</T>
       {tool.status === "demo" && <Level level="caution">架空のデモデータです。実際の評価には使用できません。</Level>}
       {tool.status === "review" && <Level level="caution">確認版：医療監修・利用許諾の手続き前の内容です。原典・施設の基準と照らして使ってください。</Level>}
+      <TargetPicker tool={tool} />
+      <AgeNotice tool={tool} />
+      <Gallery tool={tool} position="first" />
       <Card>
         <T b muted>早見表</T>
         <QuickView tool={tool} />
         {tool.quickView?.type === "placeholder" && <T small muted>正式な図版は承認後に収録します。※画面イメージで、分類基準の表示例ではありません。</T>}
         <T small muted>版 {tool.standardEdition ?? tool.contentVersion} ／ 出典 {refs.length ? refs.map((r) => r.title.split("｜")[0]).filter((x, i, a) => a.indexOf(x) === i).join("、") : tool.status === "demo" ? "なし（架空データ）" : "照合中"} ／ 監修 {tool.clinicalReview.status === "approved" ? tool.clinicalReview.reviewedAt : "未監修"}</T>
       </Card>
+      <Gallery tool={tool} position="after" />
+      {tool.permissions.measureLocal && <Btn title="大きさを測る（試作・Web版で開く）" onPress={() => Linking.openURL(`https://care.115en.com/tool/${tool.id}/measure`)} />}
       {tool.printCard?.enabled && <Btn title="カードを作る・印刷（Web版で開く）" onPress={() => Linking.openURL("https://care.115en.com/cards")} />}
       <T style={{ fontSize: 18, lineHeight: 28 }}>{tool.summary.ja}</T>
 
       {images.length > 0 && (
         <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 10 }}>
           {images.map((a) => (
-            <Pressable key={a.id} onPress={() => setZoom(a)} accessibilityLabel={`${a.alt.ja}を拡大`} style={{ width: figW, gap: 4 }}>
-              <Image source={ASSETS[a.publicPath!]} style={{ width: figW, height: figW * 0.67, borderRadius: 12, backgroundColor: C.surface }} contentFit="contain" accessibilityLabel={a.alt.ja} />
-              <T small muted>[{a.isPhoto ? "実写" : "模式図"}] {a.caption?.ja}</T>
-            </Pressable>
+            <FigCell key={a.id} a={a} w={figW} onPress={() => setZoom(a)} />
           ))}
         </View>
       )}

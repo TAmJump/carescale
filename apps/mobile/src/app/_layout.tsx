@@ -10,7 +10,7 @@ function Logo() {
   return (
     <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
       <Text style={{ fontWeight: "900", fontSize: 20, letterSpacing: -0.8, color: C.ink }}>
-        CARE <Text style={{ color: C.red }}>SCALE.</Text>
+        s<Text style={{ color: C.brand }}>やるゼ！</Text>
       </Text>
       {manifest.mode === "demo" && (
         <Text style={{ fontSize: 11, fontWeight: "700", color: C.red, borderWidth: 1, borderColor: C.red, borderRadius: 999, paddingHorizontal: 8 }}>確認版</Text>
@@ -46,7 +46,7 @@ export default function RootLayout() {
           contentStyle: { backgroundColor: C.white },
         }}
       >
-        <Stack.Screen name="index" options={{ headerTitle: () => <Logo />, title: "CARE SCALE", headerRight: () => <HeaderIcons /> }} />
+        <Stack.Screen name="index" options={{ headerTitle: () => <Logo />, title: "sやるゼ！", headerRight: () => <HeaderIcons /> }} />
         <Stack.Screen name="search" options={{ title: "検索" }} />
         <Stack.Screen name="favorites" options={{ title: "お気に入り" }} />
         <Stack.Screen name="settings" options={{ title: "設定" }} />

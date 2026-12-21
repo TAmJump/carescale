@@ -11,7 +11,9 @@ fs.mkdirSync(outDir, { recursive: true });
 fs.mkdirSync(assetDir, { recursive: true });
 const lines = [];
 const seen = new Set();
-for (const t of man.tools) for (const a of t.assets) {
+// 対象選択の画像（年齢・体格・肌色）は各ツールの assets に無いので、v4 の UI 素材を一式同梱する
+const uiPaths = fs.readdirSync(path.join(src, "img/v4")).filter((f) => /^(age_|body_|skin_tone_)/.test(f)).map((f) => ({ publicPath: "/img/v4/" + f }));
+for (const a of [...man.tools.flatMap((t) => t.assets), ...uiPaths]) {
   if (!a.publicPath || seen.has(a.publicPath)) continue;
   seen.add(a.publicPath);
   const rel = a.publicPath.replace(/^\//, "");

@@ -235,7 +235,8 @@
   "permissions": {
     "cameraLocal": false,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [
     {
@@ -302,5 +303,13 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
+  },
+  "gallery": [],
+  "ageRange": {
+    "note": {
+      "ja": "概ね2か月〜7歳の、言葉で痛みを伝えにくい子どもが対象です。"
+    },
+    "min": 0,
+    "max": 7
   }
 }

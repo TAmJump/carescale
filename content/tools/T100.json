@@ -306,19 +306,40 @@
   },
   "assets": [
     {
-      "id": "anat-4",
+      "id": "mouth",
       "kind": "image",
-      "publicPath": "/img/draft/anat4.jpg",
+      "publicPath": "/img/v4/mouth.webp",
       "alt": {
-        "ja": "口腔・舌（生成画像のドラフト・未監修）"
+        "ja": "口腔・舌"
       },
       "caption": {
         "ja": "口腔・舌"
       },
       "isPhoto": false,
-      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）。正式な図版は許諾後に差し替え",
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
       "approvalId": null,
-      "clinicalReviewed": false
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "c59f267034795aa11d6d762a9ffc248011c0ca4f87c0eedbb833ef481f29489f"
+    },
+    {
+      "id": "brush",
+      "kind": "image",
+      "publicPath": "/img/v4/brush.webp",
+      "alt": {
+        "ja": "歯磨き"
+      },
+      "caption": {
+        "ja": "歯磨き"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "120409f169e9741d1e1170daf9dbfad76676ee4d60313e52e52793e893214728"
     }
   ],
   "referenceIds": [],
@@ -335,7 +356,8 @@
   "permissions": {
     "cameraLocal": true,
     "aiReference": false,
-    "aiClinicalImage": false
+    "aiClinicalImage": false,
+    "measureLocal": false
   },
   "testCases": [
     {
@@ -411,5 +433,18 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "gallery": [
+    {
+      "title": {
+        "ja": "観察・ケア"
+      },
+      "assetIds": [
+        "mouth",
+        "brush"
+      ],
+      "skinFilter": false,
+      "position": "after"
+    }
+  ]
 }

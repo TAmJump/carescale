@@ -96,6 +96,11 @@ export const Asset = z.object({
   copyright: z.string().optional(),
   approvalId: z.string().nullable().default(null),
   clinicalReviewed: z.boolean().default(false),
+  // v4.0 素材台帳
+  group: z.string().optional(),
+  frameEmbedded: z.boolean().default(true), // PNG 内に四角枠があるか（false のときだけ CSS で枠を付ける）
+  skinTone: z.enum(["1", "2", "3", "4"]).optional(), // 肌色の見え方の例（1 明るい〜4 濃い）。人種・疾患の推定には使わない
+  sha256: z.string().optional(),
 });
 
 export const TableBlock = z.object({
@@ -185,6 +190,16 @@ export const Tool = z.object({
     templateVersion: z.string().default("1"),
     approvedAssetIds: z.array(z.string()).default([]),
   }).optional(),
+  // v4.0 外観ギャラリー（画像直下に日本語ラベル）。position=first は早見表より前に出す
+  gallery: z.array(z.object({
+    title: Localized,
+    note: Localized.optional(),
+    assetIds: z.array(z.string()).min(1),
+    skinFilter: z.boolean().default(false), // 対象選択の肌色で絞り込む
+    position: z.enum(["first", "after"]).default("first"),
+  })).default([]),
+  // v4.0 対象年齢（対象選択の年齢と照合して注意を出す。保存しない）
+  ageRange: z.object({ min: z.number().optional(), max: z.number().optional(), note: Localized }).optional(),
   sourceVerified: z.boolean().default(false), // 原典・版の照合済み
   regulatoryReview: z.object({ status: z.enum(["pending", "completed", "not_required"]), note: z.string().optional() }).default({ status: "pending" }), // 医療機器該当性の確認
   clinicalReview: z.object({
@@ -196,6 +211,7 @@ export const Tool = z.object({
     cameraLocal: z.boolean().default(false),
     aiReference: z.boolean().default(false),
     aiClinicalImage: z.literal(false).default(false),
+    measureLocal: z.boolean().default(false), // v4.0 校正マーカーによる平面計測（端末内・推定値）
   }),
   testCases: z.array(TestCase).default([]),
 });
