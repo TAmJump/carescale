@@ -38,5 +38,17 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": []
+  "testCases": [],
+  "ledger": {
+    "status": "条件付き利用候補",
+    "holder": "RCP NEWS2",
+    "links": [
+      {
+        "label": "公式ページ",
+        "url": "https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/"
+      }
+    ],
+    "action": "ACVPUの定義を参照。図表の帰属・改変不可等の条件を遵守。",
+    "updatedAt": "2026-12-21"
+  }
 }

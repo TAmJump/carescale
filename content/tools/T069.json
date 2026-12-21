@@ -38,5 +38,17 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": []
+  "testCases": [],
+  "ledger": {
+    "status": "条件付き利用候補",
+    "holder": "Royal College of Physicians",
+    "links": [
+      {
+        "label": "公式ページ",
+        "url": "https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/"
+      }
+    ],
+    "action": "条件に従い原版のカラー図表を使用。改変不可、帰属・翻訳注記。計算UIの適用条件を確認。",
+    "updatedAt": "2026-12-21"
+  }
 }

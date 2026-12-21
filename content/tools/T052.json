@@ -37,5 +37,17 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": []
+  "testCases": [],
+  "ledger": {
+    "status": "関連資料確認済",
+    "holder": "PMDA",
+    "links": [
+      {
+        "label": "公式ページ",
+        "url": "https://www.pmda.go.jp/PmdaSearch/kikiSearch"
+      }
+    ],
+    "action": "機種・メーカー添付文書の選定が必要。色だけで用途を特定しない。",
+    "updatedAt": "2026-12-21"
+  }
 }

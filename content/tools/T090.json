@@ -37,5 +37,21 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": []
+  "testCases": [],
+  "ledger": {
+    "status": "条件付き利用候補",
+    "holder": "4AT開発者",
+    "links": [
+      {
+        "label": "公式ページ",
+        "url": "https://www.the4at.com/4at-japanese"
+      },
+      {
+        "label": "補足・許諾",
+        "url": "https://www.the4at.com/attribution"
+      }
+    ],
+    "action": "CC BY 4.0。日本語公式掲載版、原版/翻訳者の帰属・変更・ライセンス表示を確認。",
+    "updatedAt": "2026-12-21"
+  }
 }

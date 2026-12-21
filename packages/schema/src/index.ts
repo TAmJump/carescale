@@ -143,6 +143,14 @@ export const Tool = z.object({
   assets: z.array(Asset).default([]),
   referenceIds: z.array(z.string()).default([]),
   sourceCandidates: z.string().optional(), // 出典候補（要確定）
+  // 正式素材・利用許諾台帳（v1.0）の状態。公開可否の判定には使わない（判定は rights / clinicalReview）
+  ledger: z.object({
+    status: z.enum(["条件付き利用候補", "許諾照会", "原典・権利未確認", "原典確認済・条件未確認", "関連資料確認済"]),
+    holder: z.string(),
+    links: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
+    action: z.string(),
+    updatedAt: z.string(),
+  }).optional(),
   rights: z.object({ status: z.enum(["pending", "approved", "denied", "not_required"]), approvalId: z.string().nullable() }),
   clinicalReview: z.object({
     status: z.enum(["pending", "approved", "rejected"]),

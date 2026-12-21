@@ -38,5 +38,17 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": []
+  "testCases": [],
+  "ledger": {
+    "status": "原典確認済・条件未確認",
+    "holder": "ISTAP",
+    "links": [
+      {
+        "label": "公式ページ",
+        "url": "https://www.skintears.org/resources"
+      }
+    ],
+    "action": "分類図の商用配布・翻訳の条件を照会。",
+    "updatedAt": "2026-12-21"
+  }
 }

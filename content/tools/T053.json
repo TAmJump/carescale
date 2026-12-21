@@ -37,5 +37,17 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": []
+  "testCases": [],
+  "ledger": {
+    "status": "関連資料確認済",
+    "holder": "PMDA",
+    "links": [
+      {
+        "label": "公式ページ",
+        "url": "https://www.pmda.go.jp/PmdaSearch/kikiSearch"
+      }
+    ],
+    "action": "メーカー/施設別採血手順・適用条件を確認。PMDA検索だけで順序は確定しない。",
+    "updatedAt": "2026-12-21"
+  }
 }

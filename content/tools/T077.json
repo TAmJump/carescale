@@ -38,5 +38,17 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": []
+  "testCases": [],
+  "ledger": {
+    "status": "許諾照会",
+    "holder": "へるす出版／監修学会",
+    "links": [
+      {
+        "label": "公式ページ",
+        "url": "https://www.herusu-shuppan.co.jp/062-2/"
+      }
+    ],
+    "action": "商用電子化、研修要件、図表の使用条件を照会。",
+    "updatedAt": "2026-12-21"
+  }
 }

@@ -39,5 +39,17 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": []
+  "testCases": [],
+  "ledger": {
+    "status": "許諾照会",
+    "holder": "JRC／医学書院",
+    "links": [
+      {
+        "label": "公式ページ",
+        "url": "https://www.jrc-cpr.org/jrc-guideline-2025/"
+      }
+    ],
+    "action": "JRC 2025の図表転載窓口は医学書院。",
+    "updatedAt": "2026-12-21"
+  }
 }

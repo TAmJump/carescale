@@ -38,5 +38,21 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": []
+  "testCases": [],
+  "ledger": {
+    "status": "許諾照会",
+    "holder": "NPIAP",
+    "links": [
+      {
+        "label": "公式ページ",
+        "url": "https://npiap.com/page/licensing-content"
+      },
+      {
+        "label": "補足・許諾",
+        "url": "https://npiap.com/general/?type=permission"
+      }
+    ],
+    "action": "公式ステージ図・症例写真の使用契約を取得。DESIGN-Rとは別体系。",
+    "updatedAt": "2026-12-21"
+  }
 }

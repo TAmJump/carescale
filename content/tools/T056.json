@@ -37,5 +37,17 @@
     "aiReference": false,
     "aiClinicalImage": false
   },
-  "testCases": []
+  "testCases": [],
+  "ledger": {
+    "status": "関連資料確認済",
+    "holder": "PMDA",
+    "links": [
+      {
+        "label": "公式ページ",
+        "url": "https://www.pmda.go.jp/PmdaSearch/kikiSearch"
+      }
+    ],
+    "action": "製品別規格・資料の引用条件を確認。",
+    "updatedAt": "2026-12-21"
+  }
 }
