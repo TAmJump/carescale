@@ -2,44 +2,107 @@
   "contentVersion": "0.1-demo",
   "assets": [
     {
-      "id": "demo-shape-a",
-      "kind": "diagram",
-      "publicPath": "/demo/shape-a.svg",
+      "id": "stool-1",
+      "kind": "image",
+      "publicPath": "/img/draft/type1.jpg",
       "alt": {
-        "ja": "形状A 粒状の模式図（架空）"
+        "ja": "便の形状 形式1（生成画像のドラフト（未監修・判定には使えません））"
       },
       "caption": {
-        "ja": "形状A：粒状（模式図・架空）"
+        "ja": "便の形状 形式1（生成画像のドラフト（未監修・判定には使えません））"
       },
       "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
       "approvalId": "DEMO",
       "clinicalReviewed": false
     },
     {
-      "id": "demo-shape-b",
-      "kind": "diagram",
-      "publicPath": "/demo/shape-b.svg",
+      "id": "stool-2",
+      "kind": "image",
+      "publicPath": "/img/draft/type2.jpg",
       "alt": {
-        "ja": "形状B 棒状の模式図（架空）"
+        "ja": "便の形状 形式2（生成画像のドラフト（未監修・判定には使えません））"
       },
       "caption": {
-        "ja": "形状B：棒状（模式図・架空）"
+        "ja": "便の形状 形式2（生成画像のドラフト（未監修・判定には使えません））"
       },
       "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
       "approvalId": "DEMO",
       "clinicalReviewed": false
     },
     {
-      "id": "demo-shape-c",
-      "kind": "diagram",
-      "publicPath": "/demo/shape-c.svg",
+      "id": "stool-3",
+      "kind": "image",
+      "publicPath": "/img/draft/type3.jpg",
       "alt": {
-        "ja": "形状C 不定形の模式図（架空）"
+        "ja": "便の形状 形式3（生成画像のドラフト（未監修・判定には使えません））"
       },
       "caption": {
-        "ja": "形状C：不定形（模式図・架空）"
+        "ja": "便の形状 形式3（生成画像のドラフト（未監修・判定には使えません））"
       },
       "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "stool-4",
+      "kind": "image",
+      "publicPath": "/img/draft/type4.jpg",
+      "alt": {
+        "ja": "便の形状 形式4（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "便の形状 形式4（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "stool-5",
+      "kind": "image",
+      "publicPath": "/img/draft/type5.jpg",
+      "alt": {
+        "ja": "便の形状 形式5（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "便の形状 形式5（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "stool-6",
+      "kind": "image",
+      "publicPath": "/img/draft/type6.jpg",
+      "alt": {
+        "ja": "便の形状 形式6（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "便の形状 形式6（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "stool-7",
+      "kind": "image",
+      "publicPath": "/img/draft/type7.jpg",
+      "alt": {
+        "ja": "便の形状 形式7（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "便の形状 形式7（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
       "approvalId": "DEMO",
       "clinicalReviewed": false
     }
@@ -65,13 +128,13 @@
   "status": "demo",
   "testCases": [
     {
-      "name": "A",
+      "name": "F1",
       "values": {
-        "shape": "A"
+        "shape": "F1"
       },
       "expect": {
         "status": "ok",
-        "label": "分類A（架空）"
+        "label": "形式1（ドラフト）"
       }
     },
     {
@@ -88,10 +151,10 @@
   "category": "excretion",
   "type": "VISUAL",
   "title": {
-    "ja": "デモ｜便の性状 早見表（架空の形状図）"
+    "ja": "デモ｜便の性状 早見表（生成画像ドラフト）"
   },
   "summary": {
-    "ja": "VISUAL型とカメラ比較の動作確認用。架空の形状分類図と撮影画像を並べる"
+    "ja": "便の形状7種を同じ大きさで並べた見比べ用のドラフト。正式な分類図は原典照合・許諾後に差し替え"
   },
   "roles": [
     "care",
@@ -118,6 +181,9 @@
   ],
   "limits": [
     {
+      "ja": "生成画像のドラフトで、正式な分類図ではありません"
+    },
+    {
       "ja": "写真だけで原因や疾患は判断できない"
     },
     {
@@ -133,21 +199,45 @@
       "type": "enum",
       "choices": [
         {
-          "value": "A",
+          "value": "F1",
           "label": {
-            "ja": "形状A：粒状"
+            "ja": "形式1"
           }
         },
         {
-          "value": "B",
+          "value": "F2",
           "label": {
-            "ja": "形状B：棒状"
+            "ja": "形式2"
           }
         },
         {
-          "value": "C",
+          "value": "F3",
           "label": {
-            "ja": "形状C：不定形"
+            "ja": "形式3"
+          }
+        },
+        {
+          "value": "F4",
+          "label": {
+            "ja": "形式4"
+          }
+        },
+        {
+          "value": "F5",
+          "label": {
+            "ja": "形式5"
+          }
+        },
+        {
+          "value": "F6",
+          "label": {
+            "ja": "形式6"
+          }
+        },
+        {
+          "value": "F7",
+          "label": {
+            "ja": "形式7"
           }
         }
       ]
@@ -159,35 +249,79 @@
     "rules": [
       {
         "when": {
-          "shape": "A"
+          "shape": "F1"
         },
         "result": {
           "label": {
-            "ja": "分類A（架空）"
+            "ja": "形式1（ドラフト）"
           },
           "level": "info"
         }
       },
       {
         "when": {
-          "shape": "B"
+          "shape": "F2"
         },
         "result": {
           "label": {
-            "ja": "分類B（架空）"
+            "ja": "形式2（ドラフト）"
           },
           "level": "info"
         }
       },
       {
         "when": {
-          "shape": "C"
+          "shape": "F3"
         },
         "result": {
           "label": {
-            "ja": "分類C（架空）"
+            "ja": "形式3（ドラフト）"
           },
-          "level": "caution"
+          "level": "info"
+        }
+      },
+      {
+        "when": {
+          "shape": "F4"
+        },
+        "result": {
+          "label": {
+            "ja": "形式4（ドラフト）"
+          },
+          "level": "info"
+        }
+      },
+      {
+        "when": {
+          "shape": "F5"
+        },
+        "result": {
+          "label": {
+            "ja": "形式5（ドラフト）"
+          },
+          "level": "info"
+        }
+      },
+      {
+        "when": {
+          "shape": "F6"
+        },
+        "result": {
+          "label": {
+            "ja": "形式6（ドラフト）"
+          },
+          "level": "info"
+        }
+      },
+      {
+        "when": {
+          "shape": "F7"
+        },
+        "result": {
+          "label": {
+            "ja": "形式7（ドラフト）"
+          },
+          "level": "info"
         }
       }
     ]
@@ -198,21 +332,45 @@
     "panels": [
       {
         "label": {
-          "ja": "形状A"
+          "ja": "形式1"
         },
-        "assetId": "demo-shape-a"
+        "assetId": "stool-1"
       },
       {
         "label": {
-          "ja": "形状B"
+          "ja": "形式2"
         },
-        "assetId": "demo-shape-b"
+        "assetId": "stool-2"
       },
       {
         "label": {
-          "ja": "形状C"
+          "ja": "形式3"
         },
-        "assetId": "demo-shape-c"
+        "assetId": "stool-3"
+      },
+      {
+        "label": {
+          "ja": "形式4"
+        },
+        "assetId": "stool-4"
+      },
+      {
+        "label": {
+          "ja": "形式5"
+        },
+        "assetId": "stool-5"
+      },
+      {
+        "label": {
+          "ja": "形式6"
+        },
+        "assetId": "stool-6"
+      },
+      {
+        "label": {
+          "ja": "形式7"
+        },
+        "assetId": "stool-7"
       }
     ],
     "reviewedVersion": null

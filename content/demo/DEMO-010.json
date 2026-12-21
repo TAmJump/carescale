@@ -1,0 +1,252 @@
+{
+  "id": "DEMO-010",
+  "slug": "demo-urine",
+  "category": "excretion",
+  "type": "VISUAL",
+  "status": "demo",
+  "title": {
+    "ja": "デモ｜尿の色・混濁 早見表（生成画像ドラフト）"
+  },
+  "summary": {
+    "ja": "尿の色と混濁の見え方を並べた見比べ用のドラフト。疾患や脱水の判定基準ではありません"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [
+    "尿",
+    "にょう",
+    "尿色",
+    "おしっこ",
+    "混濁"
+  ],
+  "contentVersion": "0.1-demo",
+  "observationPoints": [
+    {
+      "ja": "色の濃さ・色調"
+    },
+    {
+      "ja": "にごり・浮遊物の有無"
+    }
+  ],
+  "limits": [
+    {
+      "ja": "生成画像のドラフトで、正式な色見本ではありません"
+    },
+    {
+      "ja": "色だけで病気・脱水・重症度は判断できない"
+    },
+    {
+      "ja": "照明・容器・端末で色は変わる"
+    }
+  ],
+  "assets": [
+    {
+      "id": "urine-1",
+      "kind": "image",
+      "publicPath": "/img/draft/u1.jpg",
+      "alt": {
+        "ja": "尿の色・混濁の見本1（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "尿の色・混濁の見本1（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-2",
+      "kind": "image",
+      "publicPath": "/img/draft/u2.jpg",
+      "alt": {
+        "ja": "尿の色・混濁の見本2（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "尿の色・混濁の見本2（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-3",
+      "kind": "image",
+      "publicPath": "/img/draft/u3.jpg",
+      "alt": {
+        "ja": "尿の色・混濁の見本3（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "尿の色・混濁の見本3（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-4",
+      "kind": "image",
+      "publicPath": "/img/draft/u4.jpg",
+      "alt": {
+        "ja": "尿の色・混濁の見本4（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "尿の色・混濁の見本4（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-5",
+      "kind": "image",
+      "publicPath": "/img/draft/u5.jpg",
+      "alt": {
+        "ja": "尿の色・混濁の見本5（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "尿の色・混濁の見本5（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-6",
+      "kind": "image",
+      "publicPath": "/img/draft/u6.jpg",
+      "alt": {
+        "ja": "尿の色・混濁の見本6（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "尿の色・混濁の見本6（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-7",
+      "kind": "image",
+      "publicPath": "/img/draft/u7.jpg",
+      "alt": {
+        "ja": "尿の色・混濁の見本7（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "尿の色・混濁の見本7（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "urine-8",
+      "kind": "image",
+      "publicPath": "/img/draft/u8.jpg",
+      "alt": {
+        "ja": "尿の色・混濁の見本8（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "尿の色・混濁の見本8（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    }
+  ],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null,
+    "display": "not_required",
+    "print": "not_required",
+    "pdfDistribution": "not_required"
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": true,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "quickView": {
+    "enabled": true,
+    "type": "visual-grid",
+    "panels": [
+      {
+        "label": {
+          "ja": "見本1"
+        },
+        "assetId": "urine-1"
+      },
+      {
+        "label": {
+          "ja": "見本2"
+        },
+        "assetId": "urine-2"
+      },
+      {
+        "label": {
+          "ja": "見本3"
+        },
+        "assetId": "urine-3"
+      },
+      {
+        "label": {
+          "ja": "見本4"
+        },
+        "assetId": "urine-4"
+      },
+      {
+        "label": {
+          "ja": "見本5"
+        },
+        "assetId": "urine-5"
+      },
+      {
+        "label": {
+          "ja": "見本6"
+        },
+        "assetId": "urine-6"
+      },
+      {
+        "label": {
+          "ja": "見本7"
+        },
+        "assetId": "urine-7"
+      },
+      {
+        "label": {
+          "ja": "見本8"
+        },
+        "assetId": "urine-8"
+      }
+    ],
+    "reviewedVersion": null
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  },
+  "testCases": []
+}

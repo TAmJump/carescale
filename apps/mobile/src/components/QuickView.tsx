@@ -44,7 +44,7 @@ export default function QuickView({ tool }: { tool: Tool }) {
     return <View style={{ gap: 6 }}>{qv.panels.map((p, i) => <View key={i} style={[cell, { borderRadius: 10, flexDirection: "row", gap: 10 }]}><T b>{p.label.ja}</T>{p.note && <T small muted>{p.note.ja}</T>}</View>)}</View>;
   }
   if ((type === "visual-grid" || type === "placeholder") && qv) {
-    const cols = 3;
+    const cols = qv.panels.length > 6 ? 4 : 3;
     const w = (Math.min(width, 700) - 32 - 32 - 8 * (cols - 1)) / cols;
     const assets = Object.fromEntries(tool.assets.map((a) => [a.id, a]));
     return (
@@ -54,7 +54,7 @@ export default function QuickView({ tool }: { tool: Tool }) {
           const src = a?.publicPath ? ASSETS[a.publicPath] : undefined;
           return (
             <View key={i} style={{ width: w, gap: 4 }}>
-              {src ? <Image source={src} style={{ width: w, height: w * 0.67, borderRadius: 8, backgroundColor: C.surface }} contentFit="contain" accessibilityLabel={a!.alt.ja} />
+              {src ? <Image source={src} style={{ width: w, height: w * 0.67, borderRadius: 8, backgroundColor: C.white, borderWidth: 1, borderColor: C.line }} contentFit="contain" accessibilityLabel={a!.alt.ja} />
                 : <View style={{ width: w, height: w * 0.67, borderRadius: 8, backgroundColor: C.surface, borderWidth: 1, borderColor: C.line, alignItems: "center", justifyContent: "center" }}><T small muted>図版欄</T></View>}
               <T b style={{ textAlign: "center", fontSize: 14 }}>{p.label.ja}</T>
             </View>

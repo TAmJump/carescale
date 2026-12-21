@@ -220,16 +220,16 @@ export const Manifest = z.object({
 });
 export type Manifest = z.infer<typeof Manifest>;
 
-export const CATEGORY_LABEL: Record<z.infer<typeof Category>, { ja: string; glyph: string }> = {
-  skin: { ja: "褥瘡・皮膚", glyph: "▤" },
-  excretion: { ja: "排泄", glyph: "◉" },
-  circulation: { ja: "呼吸・循環", glyph: "⌁" },
-  neuro: { ja: "意識・神経", glyph: "◔" },
-  emergency: { ja: "救急", glyph: "！" },
-  lab: { ja: "検査・処置", glyph: "≡" },
-  rehab: { ja: "ADL・運動", glyph: "↔" },
-  nutrition: { ja: "栄養・嚥下・疼痛", glyph: "◇" },
-  special: { ja: "認知症・小児等", glyph: "○" },
+export const CATEGORY_LABEL: Record<z.infer<typeof Category>, { ja: string; glyph: string; icon: string }> = {
+  skin: { ja: "褥瘡・皮膚", glyph: "▤", icon: "skin" },
+  excretion: { ja: "排泄", glyph: "◉", icon: "excretion" },
+  circulation: { ja: "呼吸・循環", glyph: "⌁", icon: "circulation" },
+  neuro: { ja: "意識・神経", glyph: "◔", icon: "brain" },
+  emergency: { ja: "救急", glyph: "！", icon: "emergency" },
+  lab: { ja: "検査・処置", glyph: "≡", icon: "lab" },
+  rehab: { ja: "ADL・運動", glyph: "↔", icon: "adl" },
+  nutrition: { ja: "栄養・嚥下・疼痛", glyph: "◇", icon: "nutrition" },
+  special: { ja: "認知症・小児等", glyph: "○", icon: "pediatric" },
 };
 
 export const ROLE_LABEL = { care: "介護", nurse: "看護", ems: "救急" } as const;
@@ -255,13 +255,13 @@ export function canPdf(t: Tool): boolean {
 }
 
 // ホームの頻用ショートカット（v1.1）。先頭から順に、公開済みのツールを開く
-export const SHORTCUTS: { key: string; label: string; glyph: string; ids: string[] }[] = [
-  { key: "pressure", label: "褥瘡", glyph: "▤", ids: ["T001", "T002", "DEMO-001"] },
-  { key: "stool", label: "便の性状", glyph: "◉", ids: ["T013", "DEMO-002"] },
-  { key: "vitals", label: "バイタル", glyph: "⌁", ids: ["T023", "DEMO-005"] },
-  { key: "conscious", label: "意識・瞳孔", glyph: "◔", ids: ["T035", "T036", "T039", "DEMO-003"] },
-  { key: "pain", label: "疼痛", glyph: "◇", ids: ["T084", "DEMO-008"] },
-  { key: "labs", label: "血液検査", glyph: "≡", ids: ["T045", "DEMO-009"] },
+export const SHORTCUTS: { key: string; label: string; glyph: string; icon: string; ids: string[] }[] = [
+  { key: "pressure", label: "褥瘡", glyph: "▤", icon: "skin", ids: ["T001", "T002", "DEMO-001"] },
+  { key: "stool", label: "便の性状", glyph: "◉", icon: "excretion", ids: ["T013", "DEMO-002"] },
+  { key: "vitals", label: "バイタル", glyph: "⌁", icon: "circulation", ids: ["T023", "DEMO-005"] },
+  { key: "conscious", label: "意識・瞳孔", glyph: "◔", icon: "pupil", ids: ["T035", "T036", "T039", "DEMO-003"] },
+  { key: "pain", label: "疼痛", glyph: "◇", icon: "pain", ids: ["T084", "DEMO-008"] },
+  { key: "labs", label: "血液検査", glyph: "≡", icon: "lab", ids: ["T045", "DEMO-009"] },
 ];
 
 // ---- v1.2 印刷用紙マスター ----

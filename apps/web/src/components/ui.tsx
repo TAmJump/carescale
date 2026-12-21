@@ -7,7 +7,7 @@ import { settings, useSettings } from "../lib/store";
 export function ToolRow({ tool }: { tool: Tool }) {
   return (
     <Link to={`/tool/${tool.id}`} className="toolrow">
-      <span className="toolrow-glyph" aria-hidden>{CATEGORY_LABEL[tool.category].glyph}</span>
+      <span className="toolrow-glyph" aria-hidden><img src={`/img/cat/${CATEGORY_LABEL[tool.category].icon}.png`} alt="" /></span>
       <span className="toolrow-body">
         <b>{tool.title.ja}</b>
         <small>{tool.summary.ja}</small>

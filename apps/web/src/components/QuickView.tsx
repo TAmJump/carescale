@@ -51,7 +51,7 @@ export default function QuickView({ tool, compact }: { tool: Tool; compact?: boo
   }
   if ((type === "visual-grid" || type === "placeholder") && qv) {
     return (
-      <div className={"qv-grid n" + Math.min(qv.panels.length, 6)}>
+      <div className={"qv-grid n" + Math.min(qv.panels.length, 8)}>
         {qv.panels.map((p, i) => {
           const a = p.assetId ? assets[p.assetId] : undefined;
           return (

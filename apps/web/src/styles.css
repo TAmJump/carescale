@@ -289,7 +289,7 @@ tbody th { font-weight: 700; background: #fff; }
 .pc-demo { margin-left: auto; flex: none; font-weight: 900; font-size: 6pt; color: #cc2935; border: .3mm solid #cc2935; padding: 0 1mm; }
 .pcard h3 { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .pcard-c91 .qv-grid.n5, .pcard-c91 .qv-grid.n6, .pcard-c86 .qv-grid.n5, .pcard-c86 .qv-grid.n6 { grid-template-columns: repeat(6, 1fr); }
-.pcard-c91 .qv-cell img, .pcard-c91 .qv-ph, .pcard-c86 .qv-cell img, .pcard-c86 .qv-ph { aspect-ratio: 4 / 3; }
+.pcard-c91 .qv-cell img, .pcard-c91 .qv-ph, .pcard-c86 .qv-cell img, .pcard-c86 .qv-ph { aspect-ratio: 1 / 1; }
 .pcard .qv-grid { gap: 1mm; } .pcard .qv-cell img, .pcard .qv-ph { border-radius: 1mm; } .pcard .qv-cell figcaption { font-size: 7pt; }
 .pcard .qv-ph { font-size: 6pt; }
 .pcard .qv-table { font-size: 7.5pt; } .pcard .qv-table th, .pcard .qv-table td { padding: .6mm 1.2mm; border-color: #bbb; }
@@ -331,3 +331,15 @@ tbody th { font-weight: 700; background: #fff; }
 .offsets .num span:first-child { min-width: 2.5em; }
 .steps { margin: 0; padding-left: 20px; }
 .check { align-items: flex-start; } .check span { font-size: 14px; font-weight: 700; }
+
+/* ---- 画像素材 v1.0 ---- */
+.ticon { width: 44px; height: 44px; object-fit: contain; }
+.tiles-quick .ticon { width: 40px; height: 40px; }
+.tile-empty .ticon { opacity: .3; filter: grayscale(1); }
+.toolrow-glyph { background: #fff; border: 1px solid var(--line); }
+.toolrow-glyph img { width: 28px; height: 28px; object-fit: contain; }
+.qv-grid.n7, .qv-grid.n8 { grid-template-columns: repeat(4, 1fr); }
+.qv-cell img { background: #fff; }
+.pcard .qv-grid.n7, .pcard .qv-grid.n8 { grid-template-columns: repeat(8, 1fr); }
+.pcard-a6 .qv-grid.n7, .pcard-a6 .qv-grid.n8, .pcard-a5 .qv-grid.n7, .pcard-a5 .qv-grid.n8 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 420px) { .qv-grid.n7, .qv-grid.n8 { grid-template-columns: repeat(3, 1fr); } }

@@ -5,6 +5,8 @@ import { CATEGORY_LABEL, SHORTCUTS } from "@carescale/schema";
 import { useContent } from "../lib/content";
 import { useSettings } from "../lib/store";
 import { C, R } from "../lib/theme";
+import { Image } from "expo-image";
+import { CAT } from "../content/cat";
 import { H, List, RoleFilter, Screen, T } from "../components/ui";
 
 export default function Home() {
@@ -33,7 +35,7 @@ export default function Home() {
           const t = sc.ids.map((id) => manifest.tools.find((x) => x.id === id)).find(Boolean);
           return (
             <Pressable key={sc.key} disabled={!t} onPress={() => t && router.push(`/tool/${t.id}`)} style={{ width: `${100 / (cols === 4 ? 6 : 3) - 2}%`, flexGrow: 1, minHeight: 88, borderWidth: 1, borderColor: C.line, borderRadius: R, alignItems: "center", justifyContent: "center", padding: 8 }}>
-              <Text style={{ fontSize: 24, color: t ? C.red : "#C9CFD6" }}>{sc.glyph}</Text>
+              <Image source={CAT[sc.icon]} style={{ width: 36, height: 36, opacity: t ? 1 : 0.3 }} contentFit="contain" />
               <T b style={{ color: t ? C.ink : C.muted, fontSize: 15 }}>{sc.label}</T>
               {!t && <T small muted>準備中</T>}
             </Pressable>
@@ -47,7 +49,7 @@ export default function Home() {
           return (
             <Link key={id} href={`/category/${id}`} asChild>
               <Pressable style={{ width: `${100 / cols - 3}%`, flexGrow: 1, minHeight: 108, borderWidth: 1, borderColor: C.line, borderRadius: R, alignItems: "center", justifyContent: "center", padding: 10, gap: 2 }}>
-                <Text style={{ fontSize: 28, color: n ? C.red : "#C9CFD6" }}>{c.glyph}</Text>
+                <Image source={CAT[c.icon]} style={{ width: 40, height: 40, opacity: n ? 1 : 0.3 }} contentFit="contain" />
                 <T b style={{ color: n ? C.ink : C.muted, textAlign: "center" }}>{c.ja}</T>
                 <T small muted>{n ? `${n}件` : "準備中"}</T>
               </Pressable>

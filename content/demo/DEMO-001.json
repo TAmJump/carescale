@@ -1,6 +1,97 @@
 {
   "contentVersion": "0.1-demo",
-  "assets": [],
+  "assets": [
+    {
+      "id": "pi-1",
+      "kind": "image",
+      "publicPath": "/img/draft/pi1.jpg",
+      "alt": {
+        "ja": "皮膚断面の概念図1（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "皮膚断面の概念図1（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pi-2",
+      "kind": "image",
+      "publicPath": "/img/draft/pi2.jpg",
+      "alt": {
+        "ja": "皮膚断面の概念図2（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "皮膚断面の概念図2（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pi-3",
+      "kind": "image",
+      "publicPath": "/img/draft/pi3.jpg",
+      "alt": {
+        "ja": "皮膚断面の概念図3（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "皮膚断面の概念図3（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pi-4",
+      "kind": "image",
+      "publicPath": "/img/draft/pi4.jpg",
+      "alt": {
+        "ja": "皮膚断面の概念図4（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "皮膚断面の概念図4（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pi-5",
+      "kind": "image",
+      "publicPath": "/img/draft/pi5.jpg",
+      "alt": {
+        "ja": "皮膚断面の概念図5（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "皮膚断面の概念図5（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pi-6",
+      "kind": "image",
+      "publicPath": "/img/draft/pi6.jpg",
+      "alt": {
+        "ja": "皮膚断面の概念図6（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "caption": {
+        "ja": "皮膚断面の概念図6（生成画像のドラフト（未監修・判定には使えません））"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    }
+  ],
   "referenceIds": [],
   "rights": {
     "status": "not_required",
@@ -109,7 +200,7 @@
   "category": "skin",
   "type": "CHOICE",
   "title": {
-    "ja": "デモ｜褥瘡カテゴリ用 早見表"
+    "ja": "デモ｜褥瘡 皮膚断面の概念図（生成画像ドラフト）"
   },
   "summary": {
     "ja": "CHOICE型の動作確認用。3項目を選び合計点を出す架空スケール"
@@ -259,37 +350,43 @@
   },
   "quickView": {
     "enabled": true,
-    "type": "placeholder",
+    "type": "visual-grid",
     "panels": [
       {
         "label": {
-          "ja": "段階1"
-        }
+          "ja": "概念図1"
+        },
+        "assetId": "pi-1"
       },
       {
         "label": {
-          "ja": "段階2"
-        }
+          "ja": "概念図2"
+        },
+        "assetId": "pi-2"
       },
       {
         "label": {
-          "ja": "段階3"
-        }
+          "ja": "概念図3"
+        },
+        "assetId": "pi-3"
       },
       {
         "label": {
-          "ja": "段階4"
-        }
+          "ja": "概念図4"
+        },
+        "assetId": "pi-4"
       },
       {
         "label": {
-          "ja": "段階5"
-        }
+          "ja": "概念図5"
+        },
+        "assetId": "pi-5"
       },
       {
         "label": {
-          "ja": "段階6"
-        }
+          "ja": "概念図6"
+        },
+        "assetId": "pi-6"
       }
     ],
     "reviewedVersion": null
@@ -305,5 +402,13 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "limits": [
+    {
+      "ja": "DESIGN-R 2020 の採点画像や NPIAP の正式な分類図ではありません"
+    },
+    {
+      "ja": "深さ・感染・壊死の範囲は画像だけで判断できない"
+    }
+  ]
 }

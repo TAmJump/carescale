@@ -4,6 +4,8 @@ import type { ReactNode } from "react";
 import type { Tool } from "@carescale/schema";
 import { CATEGORY_LABEL, ROLE_LABEL } from "@carescale/schema";
 import { C, R } from "../lib/theme";
+import { Image } from "expo-image";
+import { CAT } from "../content/cat";
 import { settings, useSettings, type RoleSetting } from "../lib/store";
 
 export function Screen({ children, scroll = true }: { children: ReactNode; scroll?: boolean }) {
@@ -83,7 +85,7 @@ export function ToolRow({ tool, last }: { tool: Tool; last?: boolean }) {
   return (
     <Link href={`/tool/${tool.id}`} asChild>
       <Pressable style={StyleSheet.flatten([s.row, last && { borderBottomWidth: 0 }])} accessibilityRole="link">
-        <View style={s.glyph}><Text style={{ color: C.red, fontSize: 20 }}>{CATEGORY_LABEL[tool.category].glyph}</Text></View>
+        <View style={s.glyph}><Image source={CAT[CATEGORY_LABEL[tool.category].icon]} style={{ width: 28, height: 28 }} contentFit="contain" /></View>
         <View style={{ flex: 1, gap: 2 }}>
           <T b>{tool.title.ja}</T>
           <T small muted>{tool.summary.ja}</T>
@@ -136,7 +138,7 @@ export const s = StyleSheet.create({
   segOn: { backgroundColor: C.white, shadowColor: "#000", shadowOpacity: 0.12, shadowRadius: 3, shadowOffset: { width: 0, height: 1 }, elevation: 1 },
   list: { borderWidth: 1, borderColor: C.line, borderRadius: R, overflow: "hidden" },
   row: { flexDirection: "row", alignItems: "center", gap: 12, padding: 14, borderBottomWidth: 1, borderBottomColor: C.line, minHeight: 64, backgroundColor: C.white },
-  glyph: { width: 40, height: 40, borderRadius: 10, backgroundColor: C.redBg, alignItems: "center", justifyContent: "center" },
+  glyph: { width: 40, height: 40, borderRadius: 10, backgroundColor: C.white, borderWidth: 1, borderColor: C.line, alignItems: "center", justifyContent: "center" },
   meta: { fontSize: 11, fontWeight: "700", color: C.muted, borderWidth: 1, borderColor: C.line, borderRadius: 4, paddingHorizontal: 6, overflow: "hidden" },
   empty: { borderWidth: 1, borderStyle: "dashed", borderColor: C.line, borderRadius: R, padding: 32 },
 });

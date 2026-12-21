@@ -49,11 +49,11 @@ export default function Home() {
                 const t = sc.ids.map((id) => tools.find((x) => x.id === id)).find(Boolean);
                 return t ? (
                   <Link key={sc.key} to={`/tool/${t.id}`} className="tile">
-                    <span className="glyph" aria-hidden>{sc.glyph}</span><span>{sc.label}</span>
+                    <img className="ticon" src={`/img/cat/${sc.icon}.png`} alt="" /><span>{sc.label}</span>
                   </Link>
                 ) : (
                   <div key={sc.key} className="tile tile-empty" aria-disabled>
-                    <span className="glyph" aria-hidden>{sc.glyph}</span><span>{sc.label}</span><small>準備中</small>
+                    <img className="ticon" src={`/img/cat/${sc.icon}.png`} alt="" /><span>{sc.label}</span><small>準備中</small>
                   </div>
                 );
               })}
@@ -65,7 +65,7 @@ export default function Home() {
             <div className="tiles">
               {Object.entries(CATEGORY_LABEL).map(([id, c]) => (
                 <Link key={id} to={`/category/${id}`} className={"tile" + (counts[id] ? "" : " tile-empty")}>
-                  <span className="glyph" aria-hidden>{c.glyph}</span>
+                  <img className="ticon" src={`/img/cat/${c.icon}.png`} alt="" />
                   <span>{c.ja}</span>
                   <small>{counts[id] ? `${counts[id]}件` : "準備中"}</small>
                 </Link>

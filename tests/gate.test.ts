@@ -18,6 +18,7 @@ describe("release gate", () => {
     const t = JSON.parse(fs.readFileSync("content/demo/DEMO-001.json", "utf8"));
     Object.assign(t, { id: "T999", status: "published", rights: { status: "approved", approvalId: "X", display: "approved", print: "pending", pdfDistribution: "pending" }, clinicalReview: { status: "approved", reviewedAt: "2026-12-21", reviewerId: "R" } });
     t.testCases[0].expect.score = 99;
+    t.assets = []; delete t.quickView;
     fs.writeFileSync(f, JSON.stringify(t));
     try { expect(() => run("production")).toThrow(); } finally { fs.unlinkSync(f); run("demo"); }
   });
