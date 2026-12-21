@@ -321,6 +321,114 @@
       "group": "body",
       "frameEmbedded": true,
       "sha256": "87ea390df18492471de10301898b0e2f5bc9f9017cb894d4170a4f83ad7502be"
+    },
+    {
+      "id": "body_female_slender",
+      "kind": "image",
+      "publicPath": "/img/v4/body_female_slender.webp",
+      "alt": {
+        "ja": "やせ型（女性）"
+      },
+      "caption": {
+        "ja": "やせ型（女性）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "body",
+      "frameEmbedded": true,
+      "sha256": "3e2f1054f35acbac96eb40a7e654632158eeeaff285a1a0c94f68e8ff32f032e"
+    },
+    {
+      "id": "body_female_average",
+      "kind": "image",
+      "publicPath": "/img/v4/body_female_average.webp",
+      "alt": {
+        "ja": "標準体型（女性）"
+      },
+      "caption": {
+        "ja": "標準体型（女性）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "body",
+      "frameEmbedded": true,
+      "sha256": "e538b0ede2419da419614686bb0e25ab197571d9e4ae77e6ad106b11e226a030"
+    },
+    {
+      "id": "body_female_larger",
+      "kind": "image",
+      "publicPath": "/img/v4/body_female_larger.webp",
+      "alt": {
+        "ja": "大きめの体型（女性）"
+      },
+      "caption": {
+        "ja": "大きめの体型（女性）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "body",
+      "frameEmbedded": true,
+      "sha256": "202d1cf862cbc052aa88616c3380905ab0edb4306e9a1f5ca7863c88cd2d2336"
+    },
+    {
+      "id": "body_male_slender",
+      "kind": "image",
+      "publicPath": "/img/v4/body_male_slender.webp",
+      "alt": {
+        "ja": "やせ型（男性）"
+      },
+      "caption": {
+        "ja": "やせ型（男性）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "body",
+      "frameEmbedded": true,
+      "sha256": "7107421d8dc6fe6b9190885ba9c221bbe895e9b9196ec76af3f81974acbd782f"
+    },
+    {
+      "id": "body_male_average",
+      "kind": "image",
+      "publicPath": "/img/v4/body_male_average.webp",
+      "alt": {
+        "ja": "標準体型（男性）"
+      },
+      "caption": {
+        "ja": "標準体型（男性）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "body",
+      "frameEmbedded": true,
+      "sha256": "3396aede4afcc99735a122ceca054fc292d25143125783597a32b022c01a4f22"
+    },
+    {
+      "id": "body_male_larger",
+      "kind": "image",
+      "publicPath": "/img/v4/body_male_larger.webp",
+      "alt": {
+        "ja": "大きめの体型（男性）"
+      },
+      "caption": {
+        "ja": "大きめの体型（男性）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "body",
+      "frameEmbedded": true,
+      "sha256": "87ea390df18492471de10301898b0e2f5bc9f9017cb894d4170a4f83ad7502be"
     }
   ],
   "referenceIds": [

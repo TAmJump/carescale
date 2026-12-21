@@ -202,6 +202,96 @@
       "group": "fluid",
       "frameEmbedded": true,
       "sha256": "f912ae3587b698d8300c0c142ad9f15ef393672c9b311bf81d4cd03f8271e24e"
+    },
+    {
+      "id": "mouth",
+      "kind": "image",
+      "publicPath": "/img/v4/mouth.webp",
+      "alt": {
+        "ja": "口腔・舌"
+      },
+      "caption": {
+        "ja": "口腔・舌"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "c59f267034795aa11d6d762a9ffc248011c0ca4f87c0eedbb833ef481f29489f"
+    },
+    {
+      "id": "skin_press",
+      "kind": "image",
+      "publicPath": "/img/v4/skin_press.webp",
+      "alt": {
+        "ja": "皮膚への圧迫（概念）"
+      },
+      "caption": {
+        "ja": "皮膚への圧迫（概念）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "303e2ccec6a91c6eca171ed5b08d19aca4113021c6c2cfb0ad92aef85f10477b"
+    },
+    {
+      "id": "fluid_pale",
+      "kind": "image",
+      "publicPath": "/img/v4/fluid_pale.webp",
+      "alt": {
+        "ja": "淡黄色"
+      },
+      "caption": {
+        "ja": "淡黄色"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "e565627d35cf12ade6d2dccb13ea107632f9f6c173b62903a18aa4533a81856a"
+    },
+    {
+      "id": "fluid_gold",
+      "kind": "image",
+      "publicPath": "/img/v4/fluid_gold.webp",
+      "alt": {
+        "ja": "黄色"
+      },
+      "caption": {
+        "ja": "黄色"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "969a70606d4b007d310ef28719029230dd7e8a672cd96c9c0e22913d352c4bd2"
+    },
+    {
+      "id": "fluid_amber",
+      "kind": "image",
+      "publicPath": "/img/v4/fluid_amber.webp",
+      "alt": {
+        "ja": "琥珀色"
+      },
+      "caption": {
+        "ja": "琥珀色"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "f912ae3587b698d8300c0c142ad9f15ef393672c9b311bf81d4cd03f8271e24e"
     }
   ],
   "referenceIds": [],

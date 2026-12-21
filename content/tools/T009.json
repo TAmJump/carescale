@@ -237,6 +237,78 @@
       "group": "woundcare",
       "frameEmbedded": true,
       "sha256": "9b60ece0d5ec79cee69ec98820a41a6ee8177c31d3354347f207f127adcaac9e"
+    },
+    {
+      "id": "gauze_dry",
+      "kind": "image",
+      "publicPath": "/img/v4/gauze_dry.webp",
+      "alt": {
+        "ja": "乾いたガーゼ"
+      },
+      "caption": {
+        "ja": "乾いたガーゼ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "e84329bc3b135616ee4af8658bea3d2620c4590f8dddd20cbd1b51f2100d07cb"
+    },
+    {
+      "id": "gauze_spot",
+      "kind": "image",
+      "publicPath": "/img/v4/gauze_spot.webp",
+      "alt": {
+        "ja": "一部に湿りのあるガーゼ"
+      },
+      "caption": {
+        "ja": "一部に湿りのあるガーゼ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "054a3bbb1646e9458a392fd2ef2aef690a9dcb6c1b06dc893f71c0cdfae2e90f"
+    },
+    {
+      "id": "gauze_large",
+      "kind": "image",
+      "publicPath": "/img/v4/gauze_large.webp",
+      "alt": {
+        "ja": "広範囲に湿りのあるガーゼ"
+      },
+      "caption": {
+        "ja": "広範囲に湿りのあるガーゼ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "883974ad827bab81eeff53eb8e3b02a20035787e1009f5b96d22fb7de00892cc"
+    },
+    {
+      "id": "gauze_wet",
+      "kind": "image",
+      "publicPath": "/img/v4/gauze_wet.webp",
+      "alt": {
+        "ja": "全体に湿りのあるガーゼ"
+      },
+      "caption": {
+        "ja": "全体に湿りのあるガーゼ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "9b60ece0d5ec79cee69ec98820a41a6ee8177c31d3354347f207f127adcaac9e"
     }
   ],
   "referenceIds": [],

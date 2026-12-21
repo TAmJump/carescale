@@ -166,6 +166,150 @@
       "group": "equipment",
       "frameEmbedded": true,
       "sha256": "77f4e6d138444ccce706bb9d7dc355702177daa61a8935762ed899a0aa8a3343"
+    },
+    {
+      "id": "bp_cuff",
+      "kind": "image",
+      "publicPath": "/img/v4/bp_cuff.webp",
+      "alt": {
+        "ja": "血圧計"
+      },
+      "caption": {
+        "ja": "血圧計"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "fd695583cb7bab2c739687112b3ede59de6fc48cd4de60d16df3a9a2ac6427a6"
+    },
+    {
+      "id": "thermometer",
+      "kind": "image",
+      "publicPath": "/img/v4/thermometer.webp",
+      "alt": {
+        "ja": "体温計"
+      },
+      "caption": {
+        "ja": "体温計"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "dbd152b4d7ea52e3ae1a709b1f9e4c308a586024011ee7b9b9d61f8f61964f6f"
+    },
+    {
+      "id": "pulse_ox",
+      "kind": "image",
+      "publicPath": "/img/v4/pulse_ox.webp",
+      "alt": {
+        "ja": "パルスオキシメータ"
+      },
+      "caption": {
+        "ja": "パルスオキシメータ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "af4c48b2d11f2b5529da2761906533f0f0abeb28e9577d1eb1544a200cf48c78"
+    },
+    {
+      "id": "stethoscope",
+      "kind": "image",
+      "publicPath": "/img/v4/stethoscope.webp",
+      "alt": {
+        "ja": "聴診器"
+      },
+      "caption": {
+        "ja": "聴診器"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "77f4e6d138444ccce706bb9d7dc355702177daa61a8935762ed899a0aa8a3343"
+    },
+    {
+      "id": "person_3",
+      "kind": "image",
+      "publicPath": "/img/v4/person_3.webp",
+      "alt": {
+        "ja": "成人男性"
+      },
+      "caption": {
+        "ja": "成人男性"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "people",
+      "frameEmbedded": true,
+      "sha256": "ab3dec387d570b6d1101a7e0ccbb78fd65b8e6c62dab6e5042eeef0ba5cd9ccf"
+    },
+    {
+      "id": "person_4",
+      "kind": "image",
+      "publicPath": "/img/v4/person_4.webp",
+      "alt": {
+        "ja": "成人女性"
+      },
+      "caption": {
+        "ja": "成人女性"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "people",
+      "frameEmbedded": true,
+      "sha256": "829047f94286c8172a03b915c5ed73b9dd79334413521cd686f59d3511be22ad"
+    },
+    {
+      "id": "person_5",
+      "kind": "image",
+      "publicPath": "/img/v4/person_5.webp",
+      "alt": {
+        "ja": "高齢男性"
+      },
+      "caption": {
+        "ja": "高齢男性"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "people",
+      "frameEmbedded": true,
+      "sha256": "81278cce8db75d243445349eac72700bab7875dc041eeef34ebf6e760c350ac8"
+    },
+    {
+      "id": "person_6",
+      "kind": "image",
+      "publicPath": "/img/v4/person_6.webp",
+      "alt": {
+        "ja": "高齢女性"
+      },
+      "caption": {
+        "ja": "高齢女性"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "people",
+      "frameEmbedded": true,
+      "sha256": "3fea3efe8396b297337e5d1f0b30c8f613fffd7b9847278589bade32ab8dfe3e"
     }
   ],
   "referenceIds": [],
@@ -269,6 +413,19 @@
         "thermometer",
         "pulse_ox",
         "stethoscope"
+      ],
+      "skinFilter": false,
+      "position": "after"
+    },
+    {
+      "title": {
+        "ja": "対象者"
+      },
+      "assetIds": [
+        "person_3",
+        "person_4",
+        "person_5",
+        "person_6"
       ],
       "skinFilter": false,
       "position": "after"

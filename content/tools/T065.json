@@ -165,6 +165,78 @@
       "group": "posture",
       "frameEmbedded": true,
       "sha256": "a7be1238cf510a1db9476c9c2e13094cab1ab2782708888e9dbcc4a7bb3d5094"
+    },
+    {
+      "id": "transfer",
+      "kind": "image",
+      "publicPath": "/img/v4/transfer.webp",
+      "alt": {
+        "ja": "移乗"
+      },
+      "caption": {
+        "ja": "移乗"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "e2b12143577b8f205f9fc6c1c542501016df4a8aa297000b51084c391d8c62c1"
+    },
+    {
+      "id": "wheelchair",
+      "kind": "image",
+      "publicPath": "/img/v4/wheelchair.webp",
+      "alt": {
+        "ja": "車いす"
+      },
+      "caption": {
+        "ja": "車いす"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "e8069b1f261dc31b7731541182e1f03c7ec75f6b2042598bb96368ed435c34f6"
+    },
+    {
+      "id": "stand_up",
+      "kind": "image",
+      "publicPath": "/img/v4/stand_up.webp",
+      "alt": {
+        "ja": "立ち上がり"
+      },
+      "caption": {
+        "ja": "立ち上がり"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "4d7c110657cf5d4c6133974742bbab7d78899f005b8b4e3cf64e744409b42817"
+    },
+    {
+      "id": "edge_sit",
+      "kind": "image",
+      "publicPath": "/img/v4/edge_sit.webp",
+      "alt": {
+        "ja": "端座位"
+      },
+      "caption": {
+        "ja": "端座位"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "posture",
+      "frameEmbedded": true,
+      "sha256": "a7be1238cf510a1db9476c9c2e13094cab1ab2782708888e9dbcc4a7bb3d5094"
     }
   ],
   "referenceIds": [],

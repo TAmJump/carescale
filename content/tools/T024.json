@@ -165,6 +165,114 @@
       "group": "equipment",
       "frameEmbedded": true,
       "sha256": "77f4e6d138444ccce706bb9d7dc355702177daa61a8935762ed899a0aa8a3343"
+    },
+    {
+      "id": "bp_cuff",
+      "kind": "image",
+      "publicPath": "/img/v4/bp_cuff.webp",
+      "alt": {
+        "ja": "血圧計"
+      },
+      "caption": {
+        "ja": "血圧計"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "fd695583cb7bab2c739687112b3ede59de6fc48cd4de60d16df3a9a2ac6427a6"
+    },
+    {
+      "id": "thermometer",
+      "kind": "image",
+      "publicPath": "/img/v4/thermometer.webp",
+      "alt": {
+        "ja": "体温計"
+      },
+      "caption": {
+        "ja": "体温計"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "dbd152b4d7ea52e3ae1a709b1f9e4c308a586024011ee7b9b9d61f8f61964f6f"
+    },
+    {
+      "id": "pulse_ox",
+      "kind": "image",
+      "publicPath": "/img/v4/pulse_ox.webp",
+      "alt": {
+        "ja": "パルスオキシメータ"
+      },
+      "caption": {
+        "ja": "パルスオキシメータ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "af4c48b2d11f2b5529da2761906533f0f0abeb28e9577d1eb1544a200cf48c78"
+    },
+    {
+      "id": "stethoscope",
+      "kind": "image",
+      "publicPath": "/img/v4/stethoscope.webp",
+      "alt": {
+        "ja": "聴診器"
+      },
+      "caption": {
+        "ja": "聴診器"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "77f4e6d138444ccce706bb9d7dc355702177daa61a8935762ed899a0aa8a3343"
+    },
+    {
+      "id": "person_1",
+      "kind": "image",
+      "publicPath": "/img/v4/person_1.webp",
+      "alt": {
+        "ja": "乳幼児"
+      },
+      "caption": {
+        "ja": "乳幼児"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "people",
+      "frameEmbedded": true,
+      "sha256": "26b02a1b1e6584e7e48f80fe42b11bb869440bf7c21ec3aaaa8366be00fb63ed"
+    },
+    {
+      "id": "person_2",
+      "kind": "image",
+      "publicPath": "/img/v4/person_2.webp",
+      "alt": {
+        "ja": "小児"
+      },
+      "caption": {
+        "ja": "小児"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "people",
+      "frameEmbedded": true,
+      "sha256": "48ed430325ddb74f022178caf0f3133a028e9f3d59cc6e929a4d027929e27ce9"
     }
   ],
   "referenceIds": [],
@@ -290,6 +398,17 @@
         "thermometer",
         "pulse_ox",
         "stethoscope"
+      ],
+      "skinFilter": false,
+      "position": "after"
+    },
+    {
+      "title": {
+        "ja": "対象者"
+      },
+      "assetIds": [
+        "person_1",
+        "person_2"
       ],
       "skinFilter": false,
       "position": "after"

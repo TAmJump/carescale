@@ -129,6 +129,60 @@
       "group": "posture",
       "frameEmbedded": true,
       "sha256": "a7be1238cf510a1db9476c9c2e13094cab1ab2782708888e9dbcc4a7bb3d5094"
+    },
+    {
+      "id": "supine",
+      "kind": "image",
+      "publicPath": "/img/v4/supine.webp",
+      "alt": {
+        "ja": "仰臥位"
+      },
+      "caption": {
+        "ja": "仰臥位"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "posture",
+      "frameEmbedded": true,
+      "sha256": "062b515a4b197dae5834a7ea027ff7eb8f5a05db69127363b231237259e66a07"
+    },
+    {
+      "id": "lateral",
+      "kind": "image",
+      "publicPath": "/img/v4/lateral.webp",
+      "alt": {
+        "ja": "側臥位"
+      },
+      "caption": {
+        "ja": "側臥位"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "posture",
+      "frameEmbedded": true,
+      "sha256": "4d2e3d09d457e7fbe423b73786c6bac643e2b5648b477840acfcb8eff051353f"
+    },
+    {
+      "id": "edge_sit",
+      "kind": "image",
+      "publicPath": "/img/v4/edge_sit.webp",
+      "alt": {
+        "ja": "端座位"
+      },
+      "caption": {
+        "ja": "端座位"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "posture",
+      "frameEmbedded": true,
+      "sha256": "a7be1238cf510a1db9476c9c2e13094cab1ab2782708888e9dbcc4a7bb3d5094"
     }
   ],
   "referenceIds": [],

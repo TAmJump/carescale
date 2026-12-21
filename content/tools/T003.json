@@ -280,7 +280,26 @@
     ],
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "heel_protection",
+      "kind": "image",
+      "publicPath": "/img/v4/heel_protection.webp",
+      "alt": {
+        "ja": "踵保護具"
+      },
+      "caption": {
+        "ja": "踵保護具"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "a750414a7905c4cc7b0486f9018a482880c04b46bd6bb9abd930bebca6499748"
+    }
+  ],
   "referenceIds": [
     "REF-T003-1",
     "REF-T003-2"
@@ -400,7 +419,18 @@
     "templateVersion": "1",
     "approvedAssetIds": []
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "title": {
+        "ja": "予防に使う用具"
+      },
+      "assetIds": [
+        "heel_protection"
+      ],
+      "skinFilter": false,
+      "position": "after"
+    }
+  ],
   "ageRange": {
     "note": {
       "ja": "成人が対象です。小児はブレーデンQなど小児用の尺度を使います。"

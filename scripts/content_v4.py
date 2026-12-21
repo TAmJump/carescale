@@ -111,6 +111,21 @@ AGE = {
   "T099": (0, 4, "乳幼児が対象です。年長児・成人はGCSを使ってください。"),
 }
 
+EXTRA = {
+  "T003": [G("予防に使う用具", ["heel_protection"], pos="after")],
+  "T004": [G("予防に使う用具", ["heel_protection"], pos="after")],
+  "T023": [G("対象者", ["person_3", "person_4", "person_5", "person_6"], pos="after")],
+  "T024": [G("対象者", ["person_1", "person_2"], pos="after")],
+  "T080": [G("対象者", ["person_5", "person_6"], pos="after")],
+  "T093": [G("対象者", ["person_5", "person_6", "person_7", "person_8"], pos="after")],
+  "T063": [G("移動の状況", ["person_7", "person_8"], pos="after")],
+  "T082": [G("経管栄養", ["feeding_tube"], pos="after")],
+  "T083": [G("経管栄養", ["feeding_tube"], pos="after")],
+}
+for k, gs in EXTRA.items():
+    ASSIGN.setdefault(k, {}).setdefault("gallery", [])
+    ASSIGN[k]["gallery"] = ASSIGN[k]["gallery"] + gs
+
 n = 0
 for f in sorted(glob.glob(os.path.join(TOOLS, "T*.json"))):
     t = json.load(open(f, encoding="utf-8"))

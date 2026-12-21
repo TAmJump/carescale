@@ -151,6 +151,60 @@
       "group": "mobility",
       "frameEmbedded": true,
       "sha256": "fc65a81648998ae635ddcff019b5b44832045aa81f0af1d31129b71963209b5d"
+    },
+    {
+      "id": "sit",
+      "kind": "image",
+      "publicPath": "/img/v4/sit.webp",
+      "alt": {
+        "ja": "座位"
+      },
+      "caption": {
+        "ja": "座位"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "d4de64eefeb9e2d441114700c4e72b997164a0882e9da8182f33b81c94f068e3"
+    },
+    {
+      "id": "stand_up",
+      "kind": "image",
+      "publicPath": "/img/v4/stand_up.webp",
+      "alt": {
+        "ja": "立ち上がり"
+      },
+      "caption": {
+        "ja": "立ち上がり"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "4d7c110657cf5d4c6133974742bbab7d78899f005b8b4e3cf64e744409b42817"
+    },
+    {
+      "id": "cane_walk",
+      "kind": "image",
+      "publicPath": "/img/v4/cane_walk.webp",
+      "alt": {
+        "ja": "杖歩行"
+      },
+      "caption": {
+        "ja": "杖歩行"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "fc65a81648998ae635ddcff019b5b44832045aa81f0af1d31129b71963209b5d"
     }
   ],
   "referenceIds": [],

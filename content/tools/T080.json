@@ -313,7 +313,44 @@
     ],
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "person_5",
+      "kind": "image",
+      "publicPath": "/img/v4/person_5.webp",
+      "alt": {
+        "ja": "高齢男性"
+      },
+      "caption": {
+        "ja": "高齢男性"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "people",
+      "frameEmbedded": true,
+      "sha256": "81278cce8db75d243445349eac72700bab7875dc041eeef34ebf6e760c350ac8"
+    },
+    {
+      "id": "person_6",
+      "kind": "image",
+      "publicPath": "/img/v4/person_6.webp",
+      "alt": {
+        "ja": "高齢女性"
+      },
+      "caption": {
+        "ja": "高齢女性"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "people",
+      "frameEmbedded": true,
+      "sha256": "3fea3efe8396b297337e5d1f0b30c8f613fffd7b9847278589bade32ab8dfe3e"
+    }
+  ],
   "referenceIds": [
     "REF-T080-1",
     "REF-T080-2"
@@ -417,7 +454,19 @@
     "templateVersion": "1",
     "approvedAssetIds": []
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "title": {
+        "ja": "対象者"
+      },
+      "assetIds": [
+        "person_5",
+        "person_6"
+      ],
+      "skinFilter": false,
+      "position": "after"
+    }
+  ],
   "ageRange": {
     "note": {
       "ja": "65歳以上の高齢者が対象です。"

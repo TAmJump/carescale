@@ -165,6 +165,78 @@
       "group": "fluid",
       "frameEmbedded": true,
       "sha256": "8e590a30002e463fab91377fe77a71ff4a4f7c1046d515b988be5e5df4a042ed"
+    },
+    {
+      "id": "fluid_gold",
+      "kind": "image",
+      "publicPath": "/img/v4/fluid_gold.webp",
+      "alt": {
+        "ja": "黄色"
+      },
+      "caption": {
+        "ja": "黄色"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "969a70606d4b007d310ef28719029230dd7e8a672cd96c9c0e22913d352c4bd2"
+    },
+    {
+      "id": "fluid_green",
+      "kind": "image",
+      "publicPath": "/img/v4/fluid_green.webp",
+      "alt": {
+        "ja": "緑色調"
+      },
+      "caption": {
+        "ja": "緑色調"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "10c05a1deadee4a1e3237ccbc24a5793d6e32aec8fbe10ee2e3dc522a5bca707"
+    },
+    {
+      "id": "fluid_brown",
+      "kind": "image",
+      "publicPath": "/img/v4/fluid_brown.webp",
+      "alt": {
+        "ja": "茶色"
+      },
+      "caption": {
+        "ja": "茶色"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "adb4010ea38ee1792530760e2c5a66cda20d95361966d5ef6aaa3bfb2cbbe3b4"
+    },
+    {
+      "id": "fluid_pink",
+      "kind": "image",
+      "publicPath": "/img/v4/fluid_pink.webp",
+      "alt": {
+        "ja": "ピンク色"
+      },
+      "caption": {
+        "ja": "ピンク色"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "fluid",
+      "frameEmbedded": true,
+      "sha256": "8e590a30002e463fab91377fe77a71ff4a4f7c1046d515b988be5e5df4a042ed"
     }
   ],
   "referenceIds": [],

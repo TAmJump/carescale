@@ -273,6 +273,132 @@
       "group": "stool",
       "frameEmbedded": true,
       "sha256": "b0bfc34f7245a28e035912b9bbc6a8123534c2d1ba0fb5bbc8320f17d8a58045"
+    },
+    {
+      "id": "stool_1",
+      "kind": "image",
+      "publicPath": "/img/v4/stool_1.webp",
+      "alt": {
+        "ja": "粒状で硬い便"
+      },
+      "caption": {
+        "ja": "粒状で硬い便"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "54232076a1e37bd30748d61251f5eed1d652afa1c93d55a3a75baf3b6019d11f"
+    },
+    {
+      "id": "stool_2",
+      "kind": "image",
+      "publicPath": "/img/v4/stool_2.webp",
+      "alt": {
+        "ja": "塊が連なった便"
+      },
+      "caption": {
+        "ja": "塊が連なった便"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "97b28b9a7f0ab4bba4e1482c1a3a5b208dbebe98b4f7ed03d7b7553cd0bd447b"
+    },
+    {
+      "id": "stool_3",
+      "kind": "image",
+      "publicPath": "/img/v4/stool_3.webp",
+      "alt": {
+        "ja": "表面にひびのある便"
+      },
+      "caption": {
+        "ja": "表面にひびのある便"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "a84a2b9a17e0d1ff9ddeee4ec96ffe025946fc6735d37342ee2fbd6d73023811"
+    },
+    {
+      "id": "stool_4",
+      "kind": "image",
+      "publicPath": "/img/v4/stool_4.webp",
+      "alt": {
+        "ja": "滑らかな棒状便"
+      },
+      "caption": {
+        "ja": "滑らかな棒状便"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "b59806451ead020c2adce394263e14062dbdec8f5e857f5848d94dd67d1212b2"
+    },
+    {
+      "id": "stool_5",
+      "kind": "image",
+      "publicPath": "/img/v4/stool_5.webp",
+      "alt": {
+        "ja": "柔らかな個別の塊"
+      },
+      "caption": {
+        "ja": "柔らかな個別の塊"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "e7c824d6ad20a788db6d693f3563c8ca640f204832c1f09c39d2fba2a935ff66"
+    },
+    {
+      "id": "stool_6",
+      "kind": "image",
+      "publicPath": "/img/v4/stool_6.webp",
+      "alt": {
+        "ja": "形が崩れた泥状便"
+      },
+      "caption": {
+        "ja": "形が崩れた泥状便"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "91caae1056115541e0efbdff137bca1805dd85c4f7d46f4ec1f39d4234266b81"
+    },
+    {
+      "id": "stool_7",
+      "kind": "image",
+      "publicPath": "/img/v4/stool_7.webp",
+      "alt": {
+        "ja": "液状便"
+      },
+      "caption": {
+        "ja": "液状便"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "stool",
+      "frameEmbedded": true,
+      "sha256": "b0bfc34f7245a28e035912b9bbc6a8123534c2d1ba0fb5bbc8320f17d8a58045"
     }
   ],
   "referenceIds": [],

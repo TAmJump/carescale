@@ -281,6 +281,96 @@
       "group": "mobility",
       "frameEmbedded": true,
       "sha256": "e8069b1f261dc31b7731541182e1f03c7ec75f6b2042598bb96368ed435c34f6"
+    },
+    {
+      "id": "cane_walk",
+      "kind": "image",
+      "publicPath": "/img/v4/cane_walk.webp",
+      "alt": {
+        "ja": "杖歩行"
+      },
+      "caption": {
+        "ja": "杖歩行"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "fc65a81648998ae635ddcff019b5b44832045aa81f0af1d31129b71963209b5d"
+    },
+    {
+      "id": "walker",
+      "kind": "image",
+      "publicPath": "/img/v4/walker.webp",
+      "alt": {
+        "ja": "歩行器"
+      },
+      "caption": {
+        "ja": "歩行器"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "f6053aa7a8ce96c25d6cdf288e06f51bd4f505939ce53bfffb9bfff5e6792170"
+    },
+    {
+      "id": "wheelchair",
+      "kind": "image",
+      "publicPath": "/img/v4/wheelchair.webp",
+      "alt": {
+        "ja": "車いす"
+      },
+      "caption": {
+        "ja": "車いす"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "e8069b1f261dc31b7731541182e1f03c7ec75f6b2042598bb96368ed435c34f6"
+    },
+    {
+      "id": "person_7",
+      "kind": "image",
+      "publicPath": "/img/v4/person_7.webp",
+      "alt": {
+        "ja": "杖歩行"
+      },
+      "caption": {
+        "ja": "杖歩行"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "people",
+      "frameEmbedded": true,
+      "sha256": "79b8c16851102d29acf41f89b8588be736ef14f86a5fbbcb9a58ff80e3711d79"
+    },
+    {
+      "id": "person_8",
+      "kind": "image",
+      "publicPath": "/img/v4/person_8.webp",
+      "alt": {
+        "ja": "車いす"
+      },
+      "caption": {
+        "ja": "車いす"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "people",
+      "frameEmbedded": true,
+      "sha256": "808220a7f9a910284daa24848201a2aad9edc5116944a135a7f83ec9e528290b"
     }
   ],
   "referenceIds": [],
@@ -384,6 +474,17 @@
         "cane_walk",
         "walker",
         "wheelchair"
+      ],
+      "skinFilter": false,
+      "position": "after"
+    },
+    {
+      "title": {
+        "ja": "移動の状況"
+      },
+      "assetIds": [
+        "person_7",
+        "person_8"
       ],
       "skinFilter": false,
       "position": "after"
