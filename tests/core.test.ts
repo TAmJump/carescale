@@ -97,3 +97,55 @@ describe("v4.0 camera measurement", () => {
     expect(measureWound({ markerPx: [marker[0], marker[2], marker[1], marker[3]], markerMm: { w: 50, h: 50 }, outlinePx: outline, boundaryReviewed: true }).ok).toBe(false);
   });
 });
+
+import { measureWithDepth, regionGrow, quadFromMask, outlineFromMask, type DepthFrame } from "../packages/core/src/index";
+describe("v4.0 depth measurement (LiDAR)", () => {
+  // 0.3m 先の、カメラに正対した平面。fx=fy=1400, 画像 1920x1440, 深度 256x192
+  const mk = (tiltZ = (_x: number) => 0.3): DepthFrame => {
+    const depthW = 256, depthH = 192, depth = new Float32Array(depthW * depthH), confidence = new Uint8Array(depthW * depthH).fill(2);
+    for (let y = 0; y < depthH; y++) for (let x = 0; x < depthW; x++) depth[y * depthW + x] = tiltZ(x);
+    return { imageW: 1920, imageH: 1440, depthW, depthH, depth, confidence, fx: 1400, fy: 1400, cx: 960, cy: 720 };
+  };
+  const toPx = (Xmm: number, Ymm: number, z = 0.3) => ({ x: 960 + (Xmm / 1000) * 1400 / z, y: 720 + (Ymm / 1000) * 1400 / z });
+  it("measures a 40x20mm rectangle on a frontal plane", () => {
+    const sensorPts = [toPx(-20, -10), toPx(20, -10), toPx(20, 10), toPx(-20, 10)];
+    const r = measureWithDepth({ frame: mk(), outlinePx: sensorPts, displayRotation: 0, boundaryReviewed: true });
+    expect(r.ok).toBe(true);
+    expect(r.projectedAreaCm2).toBeCloseTo(8, 1);
+    expect(r.longAxisMm).toBeCloseTo(Math.hypot(40, 20), 0);
+    expect(r.distanceM).toBeCloseTo(0.3, 2);
+  });
+  it("maps portrait display coordinates (rotated 90°) back to the sensor", () => {
+    const s = [toPx(-20, -10), toPx(20, -10), toPx(20, 10), toPx(-20, 10)];
+    const disp = s.map((p) => ({ x: 1440 - 1 - p.y, y: p.x })); // センサー→時計回り90°
+    const r = measureWithDepth({ frame: mk(), outlinePx: disp, displayRotation: 90, boundaryReviewed: true });
+    expect(r.ok).toBe(true);
+    expect(r.projectedAreaCm2).toBeCloseTo(8, 1);
+  });
+  it("refuses when too far, unreviewed, or low confidence", () => {
+    const pts = [toPx(-20, -10, 1.5), toPx(20, -10, 1.5), toPx(0, 10, 1.5)];
+    expect(measureWithDepth({ frame: mk(() => 1.5), outlinePx: pts, displayRotation: 0, boundaryReviewed: true }).ok).toBe(false);
+    const p2 = [toPx(-20, -10), toPx(20, -10), toPx(0, 10)];
+    expect(measureWithDepth({ frame: mk(), outlinePx: p2, displayRotation: 0, boundaryReviewed: false }).ok).toBe(false);
+    const f = mk(); f.confidence!.fill(0);
+    expect(measureWithDepth({ frame: f, outlinePx: p2, displayRotation: 0, boundaryReviewed: true }).ok).toBe(false);
+  });
+});
+describe("v4.0 auto suggestion", () => {
+  const w = 200, h = 150;
+  const img = { width: w, height: h, data: new Uint8ClampedArray(w * h * 4).fill(230) };
+  for (let y = 20; y < 70; y++) for (let x = 20; x < 70; x++) { const k = (y * w + x) * 4; img.data[k] = 20; img.data[k + 1] = 20; img.data[k + 2] = 20; }
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if ((x - 140) ** 2 / 900 + (y - 100) ** 2 / 400 <= 1) { const k = (y * w + x) * 4; img.data[k] = 190; img.data[k + 1] = 60; img.data[k + 2] = 70; }
+  it("finds the marker corners", () => {
+    const m = regionGrow(img, { x: 45, y: 45 })!;
+    const q = quadFromMask(m, w, h)!;
+    expect(q[0].x).toBeCloseTo(20, -1); expect(q[0].y).toBeCloseTo(20, -1);
+    expect(q[2].x).toBeCloseTo(69, -1); expect(q[2].y).toBeCloseTo(69, -1);
+  });
+  it("suggests an outline around the wound region", () => {
+    const m = regionGrow(img, { x: 140, y: 100 })!;
+    const o = outlineFromMask(m, w, h, 24)!;
+    expect(o.length).toBe(24);
+    expect(Math.max(...o.map((p) => p.x)) - Math.min(...o.map((p) => p.x))).toBeGreaterThan(55);
+  });
+});

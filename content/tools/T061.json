@@ -530,6 +530,150 @@
       "group": "mobility",
       "frameEmbedded": true,
       "sha256": "120409f169e9741d1e1170daf9dbfad76676ee4d60313e52e52793e893214728"
+    },
+    {
+      "id": "sit",
+      "kind": "image",
+      "publicPath": "/img/v4/sit.webp",
+      "alt": {
+        "ja": "座位"
+      },
+      "caption": {
+        "ja": "座位"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "d4de64eefeb9e2d441114700c4e72b997164a0882e9da8182f33b81c94f068e3"
+    },
+    {
+      "id": "stand_up",
+      "kind": "image",
+      "publicPath": "/img/v4/stand_up.webp",
+      "alt": {
+        "ja": "立ち上がり"
+      },
+      "caption": {
+        "ja": "立ち上がり"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "4d7c110657cf5d4c6133974742bbab7d78899f005b8b4e3cf64e744409b42817"
+    },
+    {
+      "id": "transfer",
+      "kind": "image",
+      "publicPath": "/img/v4/transfer.webp",
+      "alt": {
+        "ja": "移乗"
+      },
+      "caption": {
+        "ja": "移乗"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "e2b12143577b8f205f9fc6c1c542501016df4a8aa297000b51084c391d8c62c1"
+    },
+    {
+      "id": "cane_walk",
+      "kind": "image",
+      "publicPath": "/img/v4/cane_walk.webp",
+      "alt": {
+        "ja": "杖歩行"
+      },
+      "caption": {
+        "ja": "杖歩行"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "fc65a81648998ae635ddcff019b5b44832045aa81f0af1d31129b71963209b5d"
+    },
+    {
+      "id": "walker",
+      "kind": "image",
+      "publicPath": "/img/v4/walker.webp",
+      "alt": {
+        "ja": "歩行器"
+      },
+      "caption": {
+        "ja": "歩行器"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "f6053aa7a8ce96c25d6cdf288e06f51bd4f505939ce53bfffb9bfff5e6792170"
+    },
+    {
+      "id": "wheelchair",
+      "kind": "image",
+      "publicPath": "/img/v4/wheelchair.webp",
+      "alt": {
+        "ja": "車いす"
+      },
+      "caption": {
+        "ja": "車いす"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "e8069b1f261dc31b7731541182e1f03c7ec75f6b2042598bb96368ed435c34f6"
+    },
+    {
+      "id": "eat",
+      "kind": "image",
+      "publicPath": "/img/v4/eat.webp",
+      "alt": {
+        "ja": "食事動作"
+      },
+      "caption": {
+        "ja": "食事動作"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "4431533c28686d15171d67d8fa4e293b728cfcdcebf3efc62ab61b5360d95f9f"
+    },
+    {
+      "id": "brush",
+      "kind": "image",
+      "publicPath": "/img/v4/brush.webp",
+      "alt": {
+        "ja": "歯磨き"
+      },
+      "caption": {
+        "ja": "歯磨き"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "120409f169e9741d1e1170daf9dbfad76676ee4d60313e52e52793e893214728"
     }
   ],
   "referenceIds": [],

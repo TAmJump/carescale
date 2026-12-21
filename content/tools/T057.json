@@ -40,6 +40,24 @@
       "group": "equipment2",
       "frameEmbedded": true,
       "sha256": "cfd130e2b439f8341e28478cb8a6d3553c326dbd73f4b1a6a0524c58648615fe"
+    },
+    {
+      "id": "gloves",
+      "kind": "image",
+      "publicPath": "/img/v4/gloves.webp",
+      "alt": {
+        "ja": "手袋"
+      },
+      "caption": {
+        "ja": "手袋"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment2",
+      "frameEmbedded": true,
+      "sha256": "cfd130e2b439f8341e28478cb8a6d3553c326dbd73f4b1a6a0524c58648615fe"
     }
   ],
   "referenceIds": [],

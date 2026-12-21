@@ -39,6 +39,24 @@
       "group": "observation",
       "frameEmbedded": true,
       "sha256": "903cb81c4a30ad3ce7462d657051d4b07322f699e41ec32ed922ec9f19215eae"
+    },
+    {
+      "id": "eye",
+      "kind": "image",
+      "publicPath": "/img/v4/eye.webp",
+      "alt": {
+        "ja": "眼・瞳孔"
+      },
+      "caption": {
+        "ja": "眼・瞳孔"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "903cb81c4a30ad3ce7462d657051d4b07322f699e41ec32ed922ec9f19215eae"
     }
   ],
   "referenceIds": [],

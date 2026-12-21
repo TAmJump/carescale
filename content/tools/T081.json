@@ -93,6 +93,78 @@
       "group": "food",
       "frameEmbedded": true,
       "sha256": "b8e42400c8bdb4d4773637e1bfd0fbacaf64d25f9b142e2308f38c7acd39254d"
+    },
+    {
+      "id": "regular",
+      "kind": "image",
+      "publicPath": "/img/v4/regular.webp",
+      "alt": {
+        "ja": "一般的な食事の例"
+      },
+      "caption": {
+        "ja": "一般的な食事の例"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "food",
+      "frameEmbedded": true,
+      "sha256": "8f0145fee8994fed672500a42343de624306c0b24c5306735b99bb78b2d35dba"
+    },
+    {
+      "id": "bite_size",
+      "kind": "image",
+      "publicPath": "/img/v4/bite_size.webp",
+      "alt": {
+        "ja": "一口大の食事の例"
+      },
+      "caption": {
+        "ja": "一口大の食事の例"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "food",
+      "frameEmbedded": true,
+      "sha256": "3735b2386fde73e7a4ff09612c6b39ebf58e0fc2c9c16ad1ad96af2b52794e89"
+    },
+    {
+      "id": "minced",
+      "kind": "image",
+      "publicPath": "/img/v4/minced.webp",
+      "alt": {
+        "ja": "細かく刻んだ食事の例"
+      },
+      "caption": {
+        "ja": "細かく刻んだ食事の例"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "food",
+      "frameEmbedded": true,
+      "sha256": "fdf8b1a1d5915f77e17c3a02c85c85a18388473a4b09ef5d120f7e22ba5e47da"
+    },
+    {
+      "id": "puree",
+      "kind": "image",
+      "publicPath": "/img/v4/puree.webp",
+      "alt": {
+        "ja": "ペースト状の食材（盛り付け例）"
+      },
+      "caption": {
+        "ja": "ペースト状の食材（盛り付け例）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "food",
+      "frameEmbedded": true,
+      "sha256": "b8e42400c8bdb4d4773637e1bfd0fbacaf64d25f9b142e2308f38c7acd39254d"
     }
   ],
   "referenceIds": [],

@@ -214,6 +214,42 @@
       "group": "mobility",
       "frameEmbedded": true,
       "sha256": "f6053aa7a8ce96c25d6cdf288e06f51bd4f505939ce53bfffb9bfff5e6792170"
+    },
+    {
+      "id": "cane_walk",
+      "kind": "image",
+      "publicPath": "/img/v4/cane_walk.webp",
+      "alt": {
+        "ja": "杖歩行"
+      },
+      "caption": {
+        "ja": "杖歩行"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "fc65a81648998ae635ddcff019b5b44832045aa81f0af1d31129b71963209b5d"
+    },
+    {
+      "id": "walker",
+      "kind": "image",
+      "publicPath": "/img/v4/walker.webp",
+      "alt": {
+        "ja": "歩行器"
+      },
+      "caption": {
+        "ja": "歩行器"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "f6053aa7a8ce96c25d6cdf288e06f51bd4f505939ce53bfffb9bfff5e6792170"
     }
   ],
   "referenceIds": [],

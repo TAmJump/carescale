@@ -325,3 +325,175 @@ export function measureWound(m: MeasureInput): MeasureResult {
   const r = (v: number, d: number) => Math.round(v * 10 ** d) / 10 ** d;
   return { ok: true, warnings, longAxisMm: r(L, 1), perpendicularAxisMm: r(W, 1), productCm2: r((L * W) / 100, 2), projectedAreaCm2: r(area / 100, 2) };
 }
+
+// ---- v4.0 奥行きセンサー（LiDAR / ARKit sceneDepth）による計測 ----
+// 画像上の輪郭点を深度マップとカメラの内部パラメータで3次元に戻し、最適な平面に投影して測る。
+export interface DepthFrame {
+  imageW: number; imageH: number;          // センサー向き（横長）の画像サイズ
+  depthW: number; depthH: number;          // 深度マップのサイズ（例 256x192）
+  depth: Float32Array;                     // メートル
+  confidence?: Uint8Array;                 // 0 低 / 1 中 / 2 高
+  fx: number; fy: number; cx: number; cy: number; // imageW x imageH 基準
+}
+export interface DepthMeasureInput {
+  frame: DepthFrame;
+  outlinePx: Pt[];          // 表示画像上の点
+  displayRotation: 0 | 90;  // 90: 表示画像はセンサー画像を時計回りに90°回したもの（縦持ち）
+  boundaryReviewed: boolean;
+}
+export interface DepthMeasureResult extends MeasureResult { distanceM?: number; planeRmsMm?: number; }
+
+/** 表示画像の座標 → センサー画像の座標 */
+export function displayToSensor(p: Pt, rot: 0 | 90, imageH: number): Pt {
+  return rot === 90 ? { x: p.y, y: imageH - 1 - p.x } : p;
+}
+
+function sampleDepth(f: DepthFrame, u: number, v: number): { z: number; conf: number } | null {
+  const dx = Math.round((u / f.imageW) * f.depthW - 0.5), dy = Math.round((v / f.imageH) * f.depthH - 0.5);
+  const zs: number[] = []; let conf = 2;
+  for (let j = -1; j <= 1; j++) for (let i = -1; i <= 1; i++) {
+    const x = dx + i, y = dy + j;
+    if (x < 0 || y < 0 || x >= f.depthW || y >= f.depthH) continue;
+    const z = f.depth[y * f.depthW + x];
+    if (Number.isFinite(z) && z > 0) { zs.push(z); if (f.confidence) conf = Math.min(conf, f.confidence[y * f.depthW + x]); }
+  }
+  if (!zs.length) return null;
+  zs.sort((a, b) => a - b);
+  return { z: zs[Math.floor(zs.length / 2)], conf };
+}
+
+function symEig3(m: number[][]): { values: number[]; vectors: number[][] } {
+  // ヤコビ法（3x3 対称行列）。vectors[k] は固有ベクトル（列ではなく行で返す）
+  const a = m.map((r) => r.slice()); const v = [[1, 0, 0], [0, 1, 0], [0, 0, 1]];
+  for (let it = 0; it < 50; it++) {
+    let p = 0, q = 1;
+    for (const [i, j] of [[0, 1], [0, 2], [1, 2]]) if (Math.abs(a[i][j]) > Math.abs(a[p][q])) { p = i; q = j; }
+    if (Math.abs(a[p][q]) < 1e-12) break;
+    const th = 0.5 * Math.atan2(2 * a[p][q], a[q][q] - a[p][p]);
+    const c = Math.cos(th), s = Math.sin(th);
+    for (let k = 0; k < 3; k++) { const akp = a[k][p], akq = a[k][q]; a[k][p] = c * akp - s * akq; a[k][q] = s * akp + c * akq; }
+    for (let k = 0; k < 3; k++) { const apk = a[p][k], aqk = a[q][k]; a[p][k] = c * apk - s * aqk; a[q][k] = s * apk + c * aqk; }
+    for (let k = 0; k < 3; k++) { const vkp = v[k][p], vkq = v[k][q]; v[k][p] = c * vkp - s * vkq; v[k][q] = s * vkp + c * vkq; }
+  }
+  return { values: [a[0][0], a[1][1], a[2][2]], vectors: [0, 1, 2].map((k) => [v[0][k], v[1][k], v[2][k]]) };
+}
+
+/** 平面上の2D点（mm）から長径・直交最大径・積・面積を出す */
+export function planarStats(pts: Pt[]): { longAxisMm: number; perpendicularAxisMm: number; productCm2: number; projectedAreaCm2: number } | null {
+  if (pts.length < 3) return null;
+  let L = 0, a = pts[0], b = pts[0];
+  for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) { const d = dist(pts[i], pts[j]); if (d > L) { L = d; a = pts[i]; b = pts[j]; } }
+  if (L <= 0) return null;
+  const nx = -(b.y - a.y) / L, ny = (b.x - a.x) / L;
+  const proj = pts.map((p) => p.x * nx + p.y * ny);
+  const W = Math.max(...proj) - Math.min(...proj);
+  let area = 0;
+  for (let i = 0; i < pts.length; i++) { const p = pts[i], q = pts[(i + 1) % pts.length]; area += p.x * q.y - q.x * p.y; }
+  const r = (v: number, d: number) => Math.round(v * 10 ** d) / 10 ** d;
+  return { longAxisMm: r(L, 1), perpendicularAxisMm: r(W, 1), productCm2: r((L * W) / 100, 2), projectedAreaCm2: r(Math.abs(area) / 200, 2) };
+}
+
+export function measureWithDepth(m: DepthMeasureInput): DepthMeasureResult {
+  const warnings: string[] = [];
+  const fail = (failureReason: string): DepthMeasureResult => ({ ok: false, failureReason, warnings });
+  const f = m.frame;
+  if (!f || f.depth.length !== f.depthW * f.depthH) return fail("深度データを取得できませんでした。もう一度撮影してください");
+  if (m.outlinePx.length < 3) return fail("輪郭を3点以上指定してください");
+  if (!m.boundaryReviewed) return fail("輪郭を目で確認してください");
+  const P: number[][] = []; let lowConf = 0;
+  for (const dp of m.outlinePx) {
+    const s = displayToSensor(dp, m.displayRotation, f.imageH);
+    const d = sampleDepth(f, s.x, s.y);
+    if (!d) return fail("一部の点で深度を取得できません。距離を変えて撮影してください");
+    if (d.conf < 1) lowConf++;
+    P.push([((s.x - f.cx) * d.z) / f.fx, ((s.y - f.cy) * d.z) / f.fy, d.z]);
+  }
+  if (lowConf / P.length > 0.2) return fail("深度の信頼度が低い点が多すぎます。明るさ・距離（20〜50cm程度）を調整してください");
+  const zMed = P.map((p) => p[2]).sort((a, b) => a - b)[Math.floor(P.length / 2)];
+  if (zMed < 0.1 || zMed > 1.0) return fail("距離が近すぎるか遠すぎます（10cm〜1m の範囲で撮影してください）");
+  if (zMed > 0.6) warnings.push("距離が離れています。近づくと誤差が減ります");
+  const c = [0, 1, 2].map((k) => P.reduce((s, p) => s + p[k], 0) / P.length);
+  const cov = [0, 1, 2].map((i) => [0, 1, 2].map((j) => P.reduce((s, p) => s + (p[i] - c[i]) * (p[j] - c[j]), 0) / P.length));
+  const { values, vectors } = symEig3(cov);
+  const order = [0, 1, 2].sort((i, j) => values[i] - values[j]);
+  const n = vectors[order[0]], e1 = vectors[order[2]], e2 = vectors[order[1]];
+  const dot = (a: number[], b: number[]) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+  const rms = Math.sqrt(P.reduce((s, p) => s + dot([p[0] - c[0], p[1] - c[1], p[2] - c[2]], n) ** 2, 0) / P.length) * 1000;
+  if (rms > 8) return fail("表面の凹凸・曲面が大きく、平面として測れません");
+  if (rms > 3) warnings.push("表面に曲面があります。誤差が大きくなります");
+  const pts2 = P.map((p) => { const d = [p[0] - c[0], p[1] - c[1], p[2] - c[2]]; return { x: dot(d, e1) * 1000, y: dot(d, e2) * 1000 }; });
+  const st = planarStats(pts2);
+  if (!st) return fail("輪郭が小さすぎます");
+  return { ok: true, warnings, ...st, distanceM: Math.round(zMed * 100) / 100, planeRmsMm: Math.round(rms * 10) / 10 };
+}
+
+// ---- v4.0 自動提案（タップした領域から、マーカーの四隅・輪郭の候補を出す。利用者が確認・修正する） ----
+export interface RGBAImage { width: number; height: number; data: Uint8ClampedArray | Uint8Array }
+
+/** シード点から色の近い連結領域を求める（Lab 近似ではなく RGB 距離）。戻り値は 0/1 のマスク */
+export function regionGrow(img: RGBAImage, seed: Pt, tol = 40, maxFrac = 0.6): Uint8Array | null {
+  const { width: w, height: h, data } = img;
+  const sx = Math.round(seed.x), sy = Math.round(seed.y);
+  if (sx < 0 || sy < 0 || sx >= w || sy >= h) return null;
+  // シード周辺 5x5 の平均色を基準にする
+  let r0 = 0, g0 = 0, b0 = 0, n0 = 0;
+  for (let j = -2; j <= 2; j++) for (let i = -2; i <= 2; i++) {
+    const x = Math.min(w - 1, Math.max(0, sx + i)), y = Math.min(h - 1, Math.max(0, sy + j)), k = (y * w + x) * 4;
+    r0 += data[k]; g0 += data[k + 1]; b0 += data[k + 2]; n0++;
+  }
+  r0 /= n0; g0 /= n0; b0 /= n0;
+  const mask = new Uint8Array(w * h); const st = [sy * w + sx]; mask[st[0]] = 1; let count = 1; const t2 = tol * tol;
+  while (st.length) {
+    const idx = st.pop()!; const x = idx % w, y = (idx - x) / w;
+    for (const [nx, ny] of [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]]) {
+      if (nx < 0 || ny < 0 || nx >= w || ny >= h) continue;
+      const ni = ny * w + nx; if (mask[ni]) continue;
+      const k = ni * 4, dr = data[k] - r0, dg = data[k + 1] - g0, db = data[k + 2] - b0;
+      if (dr * dr + dg * dg + db * db <= t2) { mask[ni] = 1; count++; st.push(ni); if (count > maxFrac * w * h) return null; }
+    }
+  }
+  return count >= 30 ? mask : null;
+}
+
+/** マスクから四角形の四隅（左上→右上→右下→左下）を推定。回転も 0〜90° で探索 */
+export function quadFromMask(mask: Uint8Array, w: number, h: number): Pt[] | null {
+  const pts: Pt[] = [];
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (mask[y * w + x] && (x === 0 || !mask[y * w + x - 1] || x === w - 1 || !mask[y * w + x + 1] || y === 0 || !mask[(y - 1) * w + x] || y === h - 1 || !mask[(y + 1) * w + x])) pts.push({ x, y });
+  if (pts.length < 8) return null;
+  let best: Pt[] | null = null, bestA = 0;
+  for (let deg = 0; deg < 90; deg += 3) {
+    const t = (deg * Math.PI) / 180, c = Math.cos(t), s = Math.sin(t);
+    const ext = [(p: Pt) => -(p.x * c + p.y * s) - (-p.x * s + p.y * c), (p: Pt) => (p.x * c + p.y * s) - (-p.x * s + p.y * c), (p: Pt) => (p.x * c + p.y * s) + (-p.x * s + p.y * c), (p: Pt) => -(p.x * c + p.y * s) + (-p.x * s + p.y * c)];
+    const q = ext.map((fn) => pts.reduce((m, p) => (fn(p) > fn(m) ? p : m), pts[0]));
+    let a = 0; for (let i = 0; i < 4; i++) { const p = q[i], r = q[(i + 1) % 4]; a += p.x * r.y - r.x * p.y; }
+    a = Math.abs(a) / 2;
+    if (a > bestA) { bestA = a; best = q; }
+  }
+  if (!best) return null;
+  // 画像上の向きで並べ直す：重心からの角度順、左上（x+y 最小）から時計回り
+  const cx = best.reduce((s, p) => s + p.x, 0) / 4, cy = best.reduce((s, p) => s + p.y, 0) / 4;
+  const sorted = best.slice().sort((p, q) => Math.atan2(p.y - cy, p.x - cx) - Math.atan2(q.y - cy, q.x - cx));
+  const start = sorted.reduce((bi, p, i) => (p.x + p.y < sorted[bi].x + sorted[bi].y ? i : bi), 0);
+  return [0, 1, 2, 3].map((i) => sorted[(start + i) % 4]);
+}
+
+/** マスクの輪郭を重心からの放射方向で n 点に間引いた多角形 */
+export function outlineFromMask(mask: Uint8Array, w: number, h: number, n = 24): Pt[] | null {
+  let cx = 0, cy = 0, cnt = 0;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (mask[y * w + x]) { cx += x; cy += y; cnt++; }
+  if (cnt < 30) return null;
+  cx /= cnt; cy /= cnt;
+  const out: Pt[] = [];
+  const maxR = Math.hypot(w, h);
+  for (let k = 0; k < n; k++) {
+    const t = (2 * Math.PI * k) / n, dx = Math.cos(t), dy = Math.sin(t);
+    let last: Pt | null = null;
+    for (let r = 0; r < maxR; r += 1) {
+      const x = Math.round(cx + dx * r), y = Math.round(cy + dy * r);
+      if (x < 0 || y < 0 || x >= w || y >= h) break;
+      if (mask[y * w + x]) last = { x, y };
+    }
+    if (last) out.push(last);
+  }
+  return out.length >= 3 ? out : null;
+}

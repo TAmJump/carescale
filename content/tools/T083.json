@@ -93,6 +93,78 @@
       "group": "mobility",
       "frameEmbedded": true,
       "sha256": "4431533c28686d15171d67d8fa4e293b728cfcdcebf3efc62ab61b5360d95f9f"
+    },
+    {
+      "id": "thin_spoon",
+      "kind": "image",
+      "publicPath": "/img/v4/thin_spoon.webp",
+      "alt": {
+        "ja": "流動性のある飲料"
+      },
+      "caption": {
+        "ja": "流動性のある飲料"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "food",
+      "frameEmbedded": true,
+      "sha256": "e31a24e1193689bfe835f15866bb5e8e31006706bec1825de596db65077a857e"
+    },
+    {
+      "id": "thick_spoon",
+      "kind": "image",
+      "publicPath": "/img/v4/thick_spoon.webp",
+      "alt": {
+        "ja": "とろみのある飲料"
+      },
+      "caption": {
+        "ja": "とろみのある飲料"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "food",
+      "frameEmbedded": true,
+      "sha256": "a1d285407ffc7a95a63702dcb264420e1187efd0df512db346b944227b189ac2"
+    },
+    {
+      "id": "drink",
+      "kind": "image",
+      "publicPath": "/img/v4/drink.webp",
+      "alt": {
+        "ja": "飲料"
+      },
+      "caption": {
+        "ja": "飲料"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "food",
+      "frameEmbedded": true,
+      "sha256": "a4d048676044616bbf9a56f485753005f835363e789112a6c56d0def5ac9ebc5"
+    },
+    {
+      "id": "eat",
+      "kind": "image",
+      "publicPath": "/img/v4/eat.webp",
+      "alt": {
+        "ja": "食事動作"
+      },
+      "caption": {
+        "ja": "食事動作"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "mobility",
+      "frameEmbedded": true,
+      "sha256": "4431533c28686d15171d67d8fa4e293b728cfcdcebf3efc62ab61b5360d95f9f"
     }
   ],
   "referenceIds": [],

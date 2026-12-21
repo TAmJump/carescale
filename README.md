@@ -96,3 +96,8 @@ AI系はサーバー側（`services/assist`）でも拒否する。
 - 画像直下に日本語ラベル（figcaption）。縦2列・横4列。PNG 内に枠があるので UI で枠を重ねない（`frameEmbedded=false` のみ CSS 枠）
 - 対象選択（年齢・性別・体格・肌色）はメモリのみ。肌色で参照画像を絞り込み、年齢は `ageRange` と照合して注意を出す
 - カメラ計測（試作）：`/tool/:id/measure`。校正マーカー四隅＋利用者が確認した輪郭から長径・直交最大径・積・投影面積を推定（`packages/core` の `measureWound`）。保存・送信なし、深さは扱わない
+
+## 奥行きセンサー（LiDAR）計測（iOS）
+- ローカル Expo モジュール `apps/mobile/modules/sy-depth`（Swift / ARKit `sceneDepth`）。画像・深度マップ・信頼度・内部パラメータを1フレーム取得し、`packages/core` の `measureWithDepth` で3次元に戻して平面に投影して測る
+- LiDAR 非搭載端末・Android・Expo Go では自動で校正マーカー方式になる
+- ネイティブモジュールを含むため Expo Go では LiDAR は動かない。EAS Build（`eas build -p ios --profile preview`）で作ったアプリで使う

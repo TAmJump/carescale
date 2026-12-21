@@ -54,7 +54,7 @@ export default function ToolScreen() {
         <T small muted>版 {tool.standardEdition ?? tool.contentVersion} ／ 出典 {refs.length ? refs.map((r) => r.title.split("｜")[0]).filter((x, i, a) => a.indexOf(x) === i).join("、") : tool.status === "demo" ? "なし（架空データ）" : "照合中"} ／ 監修 {tool.clinicalReview.status === "approved" ? tool.clinicalReview.reviewedAt : "未監修"}</T>
       </Card>
       <Gallery tool={tool} position="after" />
-      {tool.permissions.measureLocal && <Btn title="大きさを測る（試作・Web版で開く）" onPress={() => Linking.openURL(`https://care.115en.com/tool/${tool.id}/measure`)} />}
+      {tool.permissions.measureLocal && <Btn title="大きさを測る（試作）" onPress={() => router.push(`/tool/${tool.id}/measure`)} />}
       {tool.printCard?.enabled && <Btn title="カードを作る・印刷（Web版で開く）" onPress={() => Linking.openURL("https://care.115en.com/cards")} />}
       <T style={{ fontSize: 18, lineHeight: 28 }}>{tool.summary.ja}</T>
 

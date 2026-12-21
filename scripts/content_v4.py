@@ -36,7 +36,7 @@ FLUID = ["fluid_clear", "fluid_light", "fluid_pale", "fluid_gold", "fluid_amber"
 POSTURE = ["supine", "lateral", "prone", "raised", "edge_sit", "stand", "walker_pose", "wheelchair_pose"]
 MOBILITY = ["sit", "stand_up", "transfer", "cane_walk", "walker", "wheelchair", "eat", "brush"]
 FOOD = ["regular", "bite_size", "minced", "puree", "pudding", "thick_spoon", "thin_spoon", "drink"]
-NOT_SCALE = "関連する外観の例。正式な分類・点数との対応は医療監修後に設定します。図だけで判定しないでください。"
+NOT_SCALE = "外観の観察例。図だけで判定しないでください。"
 SKIN_NOTE = "肌の色によって発赤・暗色変化の見え方が変わる例。熱感・硬さ・痛み・指押しでの消退も確認してください。"
 
 ASSIGN = {
@@ -51,7 +51,7 @@ ASSIGN = {
   "T009": dict(gallery=[G("ガーゼの湿り具合（観察例）", GAUZE, "量はドレッシング交換の頻度と合わせて記録します。")]),
   "T010": dict(gallery=[G("創傷の外観（観察例）", WOUND, NOT_SCALE)], measure=True),
   "T011": dict(gallery=[G("局所の色の変化（観察例）", SKIN_CHANGE, SKIN_NOTE, skin=True)], measure=True),
-  "T013": dict(grid=("便の形状の比較", STOOL), note="形状7例を同じ条件で並べた独自イラスト。色・量は別に評価します。"),
+  "T013": dict(grid=("便の形状の比較", STOOL), numbered="タイプ", note="形状7例を同じ条件で並べた独自イラスト。色・量は別に評価します。"),
   "T014": dict(gallery=[G("形状の例（色・性状は別に観察）", STOOL, pos="after")]),
   "T016": dict(grid=("尿などの色の観察例", FLUID), note="照明・容器・画面で色は変わります。色だけで原因を判断しないでください。"),
   "T017": dict(gallery=[G("使う器具", ["specimen_cup"], pos="after")]),
@@ -88,7 +88,7 @@ ASSIGN = {
   "T078": dict(gallery=[G("使う器具", ["aed", "bvm"], pos="after")]),
   "T079": dict(gallery=[G("体格", ["body_female_slender", "body_female_average", "body_female_larger", "body_male_slender", "body_male_average", "body_male_larger"], "見た目で体格を判断せず、身長・体重を測って計算します。", pos="after")]),
   "T081": dict(gallery=[G("食事の例", ["regular", "bite_size", "minced", "puree"], pos="after")]),
-  "T082": dict(gallery=[G("食事形態・飲み物の例", FOOD, "外観だけで分類しないでください。コードとの対応は監修後に設定します。")]),
+  "T082": dict(gallery=[G("食事形態・飲み物の例", FOOD, "外観だけで分類しないでください。")]),
   "T083": dict(gallery=[G("飲み物・食事動作", ["thin_spoon", "thick_spoon", "drink", "eat"], pos="after")]),
   "T093": dict(gallery=[G("移動の方法", ["cane_walk", "walker"], pos="after")]),
   "T098": dict(gallery=[G("観察", ["eye"], pos="after")]),
@@ -129,7 +129,8 @@ for f in sorted(glob.glob(os.path.join(TOOLS, "T*.json"))):
     for g in spec.get("gallery", []): ids += g["assetIds"]
     if "grid" in spec:
         title, gids = spec["grid"]; ids += gids
-        qv.update({"enabled": True, "type": "visual-grid", "panels": [{"label": L(A[i]["jaLabel"]), "assetId": i} for i in gids]})
+        num = spec.get("numbered")
+        qv.update({"enabled": True, "type": "visual-grid", "panels": [{"label": L((f"{num}{k} " if num else "") + A[i]["jaLabel"]), "assetId": i} for k, i in enumerate(gids, 1)]})
         if spec.get("note"): t["observationPoints"] = [L(spec["note"])] + [p for p in t.get("observationPoints", []) if p.get("ja") != spec["note"]]
     t["gallery"] = spec.get("gallery", [])
     seen = set()
@@ -141,7 +142,10 @@ for f in sorted(glob.glob(os.path.join(TOOLS, "T*.json"))):
     t["quickView"] = qv
     # 便の型：画像は一般的な形状例。評価の選択肢（原典の型）とは分けて表示する
     if tid == "T013":
-        t["limits"] = [L("画像は独自制作の形状例で、原典の分類図ではありません。正式な分類図・番号との対応は権利確認・監修後に設定します"), L("形だけで病気や原因は判断できない")]
+        t["limits"] = [L("形だけで病気や原因は判断できない")]
+        for a in t["assets"]:
+            if a["id"].startswith("stool_"):
+                k = a["id"].split("_")[1]; a["caption"] = L(f"タイプ{k} " + A[a["id"]]["jaLabel"])
     json.dump(t, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     open(f, "a").write("\n")
     n += 1

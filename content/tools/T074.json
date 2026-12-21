@@ -93,6 +93,78 @@
       "group": "emergency",
       "frameEmbedded": true,
       "sha256": "fa5e0a04597aa235c05f83d80a58b5da76d506c742c2424672e177dd13cae144"
+    },
+    {
+      "id": "dressing",
+      "kind": "image",
+      "publicPath": "/img/v4/dressing.webp",
+      "alt": {
+        "ja": "被覆材"
+      },
+      "caption": {
+        "ja": "被覆材"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment2",
+      "frameEmbedded": true,
+      "sha256": "07d202f7aeead23f6f6927295f97c350c3a2d80d7f7b30daf2584cfa9e67c1be"
+    },
+    {
+      "id": "bandage",
+      "kind": "image",
+      "publicPath": "/img/v4/bandage.webp",
+      "alt": {
+        "ja": "包帯"
+      },
+      "caption": {
+        "ja": "包帯"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "928739f2ebf556e0ec9895dbbeb01a3395a43b7d4e88807878273c39e0afc648"
+    },
+    {
+      "id": "scissors",
+      "kind": "image",
+      "publicPath": "/img/v4/scissors.webp",
+      "alt": {
+        "ja": "医療用はさみ"
+      },
+      "caption": {
+        "ja": "医療用はさみ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "emergency",
+      "frameEmbedded": true,
+      "sha256": "5b49e0ae0bcc7941dee606cd4127e893963305da132d5afc9593a68fddf41d7f"
+    },
+    {
+      "id": "stretcher",
+      "kind": "image",
+      "publicPath": "/img/v4/stretcher.webp",
+      "alt": {
+        "ja": "ストレッチャー"
+      },
+      "caption": {
+        "ja": "ストレッチャー"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "emergency",
+      "frameEmbedded": true,
+      "sha256": "fa5e0a04597aa235c05f83d80a58b5da76d506c742c2424672e177dd13cae144"
     }
   ],
   "referenceIds": [],

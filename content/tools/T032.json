@@ -58,6 +58,42 @@
       "group": "observation",
       "frameEmbedded": true,
       "sha256": "f1229bf2b8c42c31f12a1cfb5d8a5bfdfdeab2668cd3a169b6073767c4c5c8de"
+    },
+    {
+      "id": "skin_press",
+      "kind": "image",
+      "publicPath": "/img/v4/skin_press.webp",
+      "alt": {
+        "ja": "皮膚への圧迫（概念）"
+      },
+      "caption": {
+        "ja": "皮膚への圧迫（概念）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "303e2ccec6a91c6eca171ed5b08d19aca4113021c6c2cfb0ad92aef85f10477b"
+    },
+    {
+      "id": "ankle",
+      "kind": "image",
+      "publicPath": "/img/v4/ankle.webp",
+      "alt": {
+        "ja": "足関節周辺"
+      },
+      "caption": {
+        "ja": "足関節周辺"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "f1229bf2b8c42c31f12a1cfb5d8a5bfdfdeab2668cd3a169b6073767c4c5c8de"
     }
   ],
   "referenceIds": [],

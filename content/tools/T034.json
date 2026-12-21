@@ -58,6 +58,42 @@
       "group": "observation",
       "frameEmbedded": true,
       "sha256": "94fb5c42f6140746c7abdc9a099ef7650088ebd493108cbd9a215b132ef5296d"
+    },
+    {
+      "id": "mouth",
+      "kind": "image",
+      "publicPath": "/img/v4/mouth.webp",
+      "alt": {
+        "ja": "口腔・舌"
+      },
+      "caption": {
+        "ja": "口腔・舌"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "c59f267034795aa11d6d762a9ffc248011c0ca4f87c0eedbb833ef481f29489f"
+    },
+    {
+      "id": "body_front",
+      "kind": "image",
+      "publicPath": "/img/v4/body_front.webp",
+      "alt": {
+        "ja": "身体前面"
+      },
+      "caption": {
+        "ja": "身体前面"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "observation",
+      "frameEmbedded": true,
+      "sha256": "94fb5c42f6140746c7abdc9a099ef7650088ebd493108cbd9a215b132ef5296d"
     }
   ],
   "referenceIds": [],

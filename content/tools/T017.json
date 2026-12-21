@@ -107,6 +107,24 @@
       "group": "equipment2",
       "frameEmbedded": true,
       "sha256": "96fe2c31377694bd51e867f3efc6f8f2f05007184667f3ff1a9d26862f33b492"
+    },
+    {
+      "id": "specimen_cup",
+      "kind": "image",
+      "publicPath": "/img/v4/specimen_cup.webp",
+      "alt": {
+        "ja": "検体容器"
+      },
+      "caption": {
+        "ja": "検体容器"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment2",
+      "frameEmbedded": true,
+      "sha256": "96fe2c31377694bd51e867f3efc6f8f2f05007184667f3ff1a9d26862f33b492"
     }
   ],
   "referenceIds": [],

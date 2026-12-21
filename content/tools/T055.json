@@ -74,6 +74,24 @@
       "group": "equipment",
       "frameEmbedded": true,
       "sha256": "1adf3bdf4b5f201837f98082bbbea0d33855cf58cee9755cd79bba014b42741d"
+    },
+    {
+      "id": "iv_bag",
+      "kind": "image",
+      "publicPath": "/img/v4/iv_bag.webp",
+      "alt": {
+        "ja": "輸液バッグ"
+      },
+      "caption": {
+        "ja": "輸液バッグ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "1adf3bdf4b5f201837f98082bbbea0d33855cf58cee9755cd79bba014b42741d"
     }
   ],
   "referenceIds": [],

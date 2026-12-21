@@ -56,6 +56,42 @@
       "group": "equipment",
       "frameEmbedded": true,
       "sha256": "f72bf86b5e02aa36253d80dd1f2dc23bb4c04c0d14f0d82393f6e02676c96d50"
+    },
+    {
+      "id": "iv_cannula",
+      "kind": "image",
+      "publicPath": "/img/v4/iv_cannula.webp",
+      "alt": {
+        "ja": "翼状針の概念図"
+      },
+      "caption": {
+        "ja": "翼状針の概念図"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "emergency",
+      "frameEmbedded": true,
+      "sha256": "7526b291c50cad8e683771724559322cec4fd89a666292e40fd2c540bea7bbcf"
+    },
+    {
+      "id": "syringe",
+      "kind": "image",
+      "publicPath": "/img/v4/syringe.webp",
+      "alt": {
+        "ja": "注射器"
+      },
+      "caption": {
+        "ja": "注射器"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "f72bf86b5e02aa36253d80dd1f2dc23bb4c04c0d14f0d82393f6e02676c96d50"
     }
   ],
   "referenceIds": [

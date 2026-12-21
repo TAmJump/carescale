@@ -58,6 +58,42 @@
       "group": "emergency",
       "frameEmbedded": true,
       "sha256": "234d9ce722614f3310fca635020b165e036904237343d5d76a4aaf1b649e2b62"
+    },
+    {
+      "id": "aed",
+      "kind": "image",
+      "publicPath": "/img/v4/aed.webp",
+      "alt": {
+        "ja": "AED"
+      },
+      "caption": {
+        "ja": "AED"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "emergency",
+      "frameEmbedded": true,
+      "sha256": "926f1c68c75a410f1b61b91dd48c755868d98e39f5784a66b7dcdceed8a50356"
+    },
+    {
+      "id": "bvm",
+      "kind": "image",
+      "publicPath": "/img/v4/bvm.webp",
+      "alt": {
+        "ja": "バッグバルブマスク"
+      },
+      "caption": {
+        "ja": "バッグバルブマスク"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "emergency",
+      "frameEmbedded": true,
+      "sha256": "234d9ce722614f3310fca635020b165e036904237343d5d76a4aaf1b649e2b62"
     }
   ],
   "referenceIds": [
