@@ -42,3 +42,24 @@ describe("v1.1 display / print gates", () => {
     expect(canDisplay(t)).toBe(false);
   });
 });
+
+import { PaperModel, paperPrintable } from "../packages/schema/src/index.ts";
+describe("v1.2 paper master", () => {
+  const papers = PaperModel.array().parse(JSON.parse(fs.readFileSync("content/papers/papers.json", "utf8")));
+  it("uncut layouts fit A4 as specified", () => {
+    for (const p of papers.filter((x) => x.cutType === "uncut")) {
+      const right = 210 - (p.marginLeftMm! + p.pitchXMm! + p.cardWidthMm);
+      const bottom = 297 - (p.marginTopMm! + 3 * p.pitchYMm! + p.cardHeightMm);
+      expect(Math.abs(right - p.marginLeftMm!)).toBeLessThan(0.01); // 左右対称
+      expect(Math.abs(bottom - p.marginTopMm!)).toBeLessThan(0.01); // 上下対称
+    }
+  });
+  it("precut without verified layout cannot print", () => {
+    for (const p of papers.filter((x) => x.cutType === "precut")) expect(paperPrintable(p, true).ok).toBe(false);
+  });
+  it("uncut needs a device test print first", () => {
+    const p = papers.find((x) => x.id === "folex-clp-20a4-91")!;
+    expect(paperPrintable(p, false).ok).toBe(false);
+    expect(paperPrintable(p, true).ok).toBe(true);
+  });
+});

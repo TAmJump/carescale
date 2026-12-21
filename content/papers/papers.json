@@ -1,0 +1,96 @@
+[
+  {
+    "id": "plain-a4-91", "manufacturer": "—", "model": "お手持ちのA4用紙（未カット）", "jan": null,
+    "sheetWidthMm": 210, "sheetHeightMm": 297, "cardWidthMm": 91, "cardHeightMm": 55, "rows": 4, "cols": 2,
+    "marginLeftMm": 12, "marginTopMm": 32.5, "pitchXMm": 95, "pitchYMm": 59,
+    "cutType": "uncut", "printerTypes": ["laser", "inkjet"], "duplex": false, "waterResistance": "none", "thicknessMm": null,
+    "printerSettings": "A4縦・倍率100%（実際のサイズ）・余白なし", "purchaseLinks": [], "sourceUrls": [],
+    "checkedAt": "2026-12-21", "layoutVerified": true, "templateVersion": "1", "QAStatus": "device",
+    "note": "普通紙は耐水ではありません。試し刷り・寸法確認用、またはラミネート前提で使います。"
+  },
+  {
+    "id": "plain-a4-86", "manufacturer": "—", "model": "お手持ちのA4用紙（未カット・85.6×54）", "jan": null,
+    "sheetWidthMm": 210, "sheetHeightMm": 297, "cardWidthMm": 85.6, "cardHeightMm": 54, "rows": 4, "cols": 2,
+    "marginLeftMm": 17.4, "marginTopMm": 34.5, "pitchXMm": 89.6, "pitchYMm": 58,
+    "cutType": "uncut", "printerTypes": ["laser", "inkjet"], "duplex": false, "waterResistance": "none", "thicknessMm": null,
+    "printerSettings": "A4縦・倍率100%（実際のサイズ）・余白なし", "purchaseLinks": [], "sourceUrls": [],
+    "checkedAt": "2026-12-21", "layoutVerified": true, "templateVersion": "1", "QAStatus": "device",
+    "note": "普通紙は耐水ではありません。カードホルダー向けの寸法です。"
+  },
+  {
+    "id": "folex-clp-20a4-91", "manufacturer": "フォーレックス", "model": "カレディア CLP-20A4（91×55で切り出し）", "jan": null,
+    "sheetWidthMm": 210, "sheetHeightMm": 297, "cardWidthMm": 91, "cardHeightMm": 55, "rows": 4, "cols": 2,
+    "marginLeftMm": 12, "marginTopMm": 32.5, "pitchXMm": 95, "pitchYMm": 59,
+    "cutType": "uncut", "printerTypes": ["laser"], "duplex": true, "waterResistance": "water-resistant", "thicknessMm": 0.225,
+    "printerSettings": "カラーレーザー・厚紙設定・A4縦・倍率100%", 
+    "purchaseLinks": [
+      { "label": "メーカー直販", "url": "https://www.folex-imaging.jp/shop/tkxcgi/shop/goods_detail.cgi?CategoryID=000038&GoodsID=00000115" },
+      { "label": "AXEL（アズワン）", "url": "https://axel.as-1.co.jp/asone/d/67-9116-15/" },
+      { "label": "Amazon 型番検索", "url": "https://www.amazon.co.jp/s?k=CLP-20A4" }
+    ],
+    "sourceUrls": ["https://www.folex-imaging.jp/shop/tkxcgi/shop/goods_detail.cgi?CategoryID=000038&GoodsID=00000115"],
+    "checkedAt": "2026-12-21", "layoutVerified": true, "templateVersion": "1", "QAStatus": "device",
+    "note": "未カットの耐水用紙。カッターで切り出します。"
+  },
+  {
+    "id": "folex-clp-20a4-86", "manufacturer": "フォーレックス", "model": "カレディア CLP-20A4（85.6×54で切り出し）", "jan": null,
+    "sheetWidthMm": 210, "sheetHeightMm": 297, "cardWidthMm": 85.6, "cardHeightMm": 54, "rows": 4, "cols": 2,
+    "marginLeftMm": 17.4, "marginTopMm": 34.5, "pitchXMm": 89.6, "pitchYMm": 58,
+    "cutType": "uncut", "printerTypes": ["laser"], "duplex": true, "waterResistance": "water-resistant", "thicknessMm": 0.225,
+    "printerSettings": "カラーレーザー・厚紙設定・A4縦・倍率100%",
+    "purchaseLinks": [
+      { "label": "メーカー直販", "url": "https://www.folex-imaging.jp/shop/tkxcgi/shop/goods_detail.cgi?CategoryID=000038&GoodsID=00000115" },
+      { "label": "AXEL（アズワン）", "url": "https://axel.as-1.co.jp/asone/d/67-9116-15/" },
+      { "label": "Amazon 型番検索", "url": "https://www.amazon.co.jp/s?k=CLP-20A4" }
+    ],
+    "sourceUrls": ["https://www.folex-imaging.jp/shop/tkxcgi/shop/goods_detail.cgi?CategoryID=000038&GoodsID=00000115"],
+    "checkedAt": "2026-12-21", "layoutVerified": true, "templateVersion": "1", "QAStatus": "device",
+    "note": "未カットの耐水用紙。カードホルダー向けの寸法で切り出します。"
+  },
+  {
+    "id": "asia-lbpw-nc10", "manufacturer": "アジア原紙", "model": "Nonラミ グロス LBPW-NC(10)", "jan": null,
+    "sheetWidthMm": 210, "sheetHeightMm": 297, "cardWidthMm": 91, "cardHeightMm": 55, "rows": 5, "cols": 2,
+    "marginLeftMm": null, "marginTopMm": null, "pitchXMm": null, "pitchYMm": null,
+    "cutType": "precut", "printerTypes": ["laser"], "duplex": null, "waterResistance": "water-resistant", "thicknessMm": 0.205,
+    "printerSettings": "レーザープリンター・用紙設定は機器の厚紙対応を確認",
+    "purchaseLinks": [
+      { "label": "ASKUL（3冊）", "url": "https://www.askul.co.jp/p/WW49442/" },
+      { "label": "メーカー仕様", "url": "https://www.asia-stencil.co.jp/product/p01/" },
+      { "label": "Amazon 型番検索", "url": "https://www.amazon.co.jp/s?k=LBPW-NC%2810%29" }
+    ],
+    "sourceUrls": ["https://www.asia-stencil.co.jp/product/p01/"],
+    "checkedAt": "2026-12-21", "layoutVerified": false, "templateVersion": "1", "QAStatus": "pending",
+    "note": "10面・ミシン目で分離。面付け（余白・間隔）が未確認のため、本印刷はまだできません。"
+  },
+  {
+    "id": "folex-clp-100m", "manufacturer": "フォーレックス", "model": "カレディア CLP-100M", "jan": "4513302424147",
+    "sheetWidthMm": 210, "sheetHeightMm": 297, "cardWidthMm": 91, "cardHeightMm": 55, "rows": 5, "cols": 2,
+    "marginLeftMm": null, "marginTopMm": null, "pitchXMm": null, "pitchYMm": null,
+    "cutType": "precut", "printerTypes": ["laser"], "duplex": true, "waterResistance": "water-resistant", "thicknessMm": 0.225,
+    "printerSettings": "カラーレーザー・240g/m²",
+    "purchaseLinks": [
+      { "label": "AXEL（アズワン）", "url": "https://axel.as-1.co.jp/asone/d/67-9122-41/" },
+      { "label": "楽天・コジマ", "url": "https://item.rakuten.co.jp/r-kojima/4513302424147/" },
+      { "label": "Amazon 型番検索", "url": "https://www.amazon.co.jp/s?k=CLP-100M" }
+    ],
+    "sourceUrls": [],
+    "checkedAt": "2026-12-21", "layoutVerified": false, "templateVersion": "1", "QAStatus": "pending",
+    "note": "10面。面付け（余白・間隔）が未確認のため、本印刷はまだできません。"
+  },
+  {
+    "id": "aone-51485-laminate", "manufacturer": "エーワン＋アイリスオーヤマ", "model": "名刺用紙 51485 ＋ ラミネートフィルム LFT-NC100（95×60）", "jan": null,
+    "sheetWidthMm": 210, "sheetHeightMm": 297, "cardWidthMm": 91, "cardHeightMm": 55, "rows": 5, "cols": 2,
+    "marginLeftMm": null, "marginTopMm": null, "pitchXMm": null, "pitchYMm": null,
+    "cutType": "precut", "printerTypes": ["laser", "inkjet"], "duplex": null, "waterResistance": "laminate", "thicknessMm": null,
+    "printerSettings": "名刺用紙はインクジェット・レーザー対応。別途ラミネーターが必要",
+    "purchaseLinks": [
+      { "label": "ASKUL 名刺用紙", "url": "https://www.askul.co.jp/p/1915080/" },
+      { "label": "メーカー仕様", "url": "https://www.a-one.co.jp/product/search/detail.php?id=51485" },
+      { "label": "ASKUL ラミネートフィルム", "url": "https://www.askul.co.jp/p/867111/" },
+      { "label": "Amazon 型番検索", "url": "https://www.amazon.co.jp/s?k=LFT-NC100" }
+    ],
+    "sourceUrls": ["https://www.a-one.co.jp/product/search/detail.php?id=51485"],
+    "checkedAt": "2026-12-21", "layoutVerified": false, "templateVersion": "1", "QAStatus": "pending",
+    "note": "名刺用紙だけでは耐水ではありません。95×60のフィルムに入れると余白は左右各2mm・上下各2.5mm（理論値）。シール幅は製品の指示に従ってください。"
+  }
+]

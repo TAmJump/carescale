@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
-import { Tool, Reference, canDisplay } from "../packages/schema/src/index.ts";
+import { Tool, Reference, PaperModel, canDisplay } from "../packages/schema/src/index.ts";
 import { runTestCases } from "../packages/core/src/index.ts";
 
 const mode = process.env.CONTENT_MODE === "production" ? "production" : "demo";
@@ -38,6 +38,14 @@ for (const { f, raw } of files) {
   included.push(t);
 }
 
+const papers = PaperModel.array().parse(JSON.parse(fs.readFileSync(path.join(root, "content/papers/papers.json"), "utf8")));
+for (const p of papers) {
+  if (p.cutType === "uncut" && p.marginLeftMm !== null && p.pitchXMm !== null) {
+    const right = p.sheetWidthMm - (p.marginLeftMm + (p.cols - 1) * p.pitchXMm + p.cardWidthMm);
+    const bottom = p.sheetHeightMm - (p.marginTopMm! + (p.rows - 1) * p.pitchYMm! + p.cardHeightMm);
+    if (right < 3 || bottom < 3) errors.push(`paper ${p.id}: カードが用紙からはみ出します`);
+  }
+}
 const references = Reference.array().parse(JSON.parse(fs.readFileSync(path.join(root, "content/references/references.json"), "utf8")));
 if (errors.length) { console.error("✗ content gate failed:\n  " + errors.join("\n  ")); process.exit(1); }
 
@@ -48,7 +56,7 @@ const now = new Date();
 const manifest = {
   mode, contentVersion: `${now.toISOString().slice(0, 10)}-${hash}`, builtAt: now.toISOString(),
   expiresAt: new Date(now.getTime() + 1000 * 60 * 60 * 24 * 180).toISOString(), // オフライン利用の期限（180日）
-  hash, tools: included, references,
+  hash, tools: included, references, papers,
 };
 const out = path.join(root, "apps/web/public/content");
 fs.mkdirSync(out, { recursive: true });

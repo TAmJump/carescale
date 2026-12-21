@@ -216,6 +216,7 @@ export const Manifest = z.object({
   hash: z.string(),
   tools: z.array(Tool),
   references: z.array(Reference),
+  papers: z.array(z.lazy(() => PaperModel)).default([]),
 });
 export type Manifest = z.infer<typeof Manifest>;
 
@@ -262,3 +263,37 @@ export const SHORTCUTS: { key: string; label: string; glyph: string; ids: string
   { key: "pain", label: "疼痛", glyph: "◇", ids: ["T084", "DEMO-008"] },
   { key: "labs", label: "血液検査", glyph: "≡", ids: ["T045", "DEMO-009"] },
 ];
+
+// ---- v1.2 印刷用紙マスター ----
+const Mm = z.number().nullable();
+export const PaperModel = z.object({
+  id: z.string(), manufacturer: z.string(), model: z.string(), jan: z.string().nullable(),
+  sheetWidthMm: z.number(), sheetHeightMm: z.number(), cardWidthMm: z.number(), cardHeightMm: z.number(),
+  rows: z.number().int(), cols: z.number().int(),
+  marginLeftMm: Mm, marginTopMm: Mm, pitchXMm: Mm, pitchYMm: Mm,
+  cutType: z.enum(["uncut", "precut"]),
+  printerTypes: z.array(z.enum(["laser", "inkjet"])),
+  duplex: z.boolean().nullable(),
+  waterResistance: z.enum(["none", "water-resistant", "laminate"]),
+  thicknessMm: Mm,
+  printerSettings: z.string(),
+  purchaseLinks: z.array(z.object({ label: z.string(), url: z.string().url() })),
+  sourceUrls: z.array(z.string().url()),
+  checkedAt: z.string(),
+  layoutVerified: z.boolean(),
+  templateVersion: z.string(),
+  // passed：出荷前に実機試験済み／device：各端末で試し刷り・寸法確認をすれば本印刷可／pending：本印刷不可
+  QAStatus: z.enum(["passed", "device", "pending"]),
+  note: z.string().optional(),
+});
+export type PaperModel = z.infer<typeof PaperModel>;
+
+/** 本印刷（製品専用PDF）を許可してよいか。deviceOk はその端末で試し刷り確認済みか。 */
+export function paperPrintable(p: PaperModel, deviceOk: boolean): { ok: boolean; reason?: string } {
+  const layout = [p.marginLeftMm, p.marginTopMm, p.pitchXMm, p.pitchYMm];
+  if (p.cutType === "precut" && (!p.layoutVerified || layout.some((v) => v === null)))
+    return { ok: false, reason: "面付け（余白・間隔）が未確認のため、本印刷はまだできません。" };
+  if (p.QAStatus === "pending") return { ok: false, reason: "実機試験が済んでいないため、本印刷はまだできません。" };
+  if (p.QAStatus === "device" && !deviceOk) return { ok: false, reason: "先に普通紙で試し刷りし、寸法を確認してください。" };
+  return { ok: true };
+}
