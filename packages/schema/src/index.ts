@@ -195,7 +195,7 @@ export const CATEGORY_LABEL: Record<z.infer<typeof Category>, { ja: string; glyp
   excretion: { ja: "排泄", glyph: "◉" },
   circulation: { ja: "呼吸・循環", glyph: "⌁" },
   neuro: { ja: "意識・神経", glyph: "◔" },
-  emergency: { ja: "救急", glyph: "＋" },
+  emergency: { ja: "救急", glyph: "！" },
   lab: { ja: "検査・処置", glyph: "≡" },
   rehab: { ja: "ADL・運動", glyph: "↔" },
   nutrition: { ja: "栄養・嚥下・疼痛", glyph: "◇" },
