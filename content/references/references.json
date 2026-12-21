@@ -110,5 +110,37 @@
     "accessedAt": "2026-12-20",
     "permissionStatus": "pending",
     "notes": "競合参考。画面や資産を複製しない。"
+  },
+  {
+    "id": "REF-NPIAP-STAGES",
+    "title": "NPIAP Pressure Injury Stages",
+    "url": "https://npiap.com/resource/resmgr/online_store/npiap_pressure_injury_stages.pdf",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "褥瘡の概念図（生成画像ドラフト）の照合先"
+  },
+  {
+    "id": "REF-NHS-BRISTOL",
+    "title": "NHS Bristol stool chart (print version)",
+    "url": "https://www.england.nhs.uk/wp-content/uploads/2023/07/Bristol-stool-chart-for-people-with-a-learning-disability-print-version.pdf",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "便形状（生成画像ドラフト）の照合先"
+  },
+  {
+    "id": "REF-SERVIER",
+    "title": "Servier Medical Art（CC BY 4.0）",
+    "url": "https://smart.servier.com/how-to-cite-servier-medical-art/",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "商用利用可能な解剖・器具素材の調達先。画像ごとに帰属・変更表示"
+  },
+  {
+    "id": "REF-4AT",
+    "title": "4AT 日本語版・帰属条件",
+    "url": "https://www.the4at.com/attribution",
+    "accessedAt": "2026-12-21",
+    "permissionStatus": "pending",
+    "notes": "CC BY 4.0。帰属・変更・ライセンス表示"
   }
 ]

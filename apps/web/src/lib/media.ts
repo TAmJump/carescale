@@ -92,3 +92,12 @@ export const QUALITY_TEXT: Record<QualityFlag, string> = {
   blur: "ぼやけている可能性があります。ピントを合わせて撮り直してください。",
   color_cast: "色が偏っています。照明の色で見え方が変わります。",
 };
+
+/** 指定範囲を切り抜いた新しい画像を作る（元画像は呼び出し側で破棄する）。 */
+export async function cropCanvas(src: HTMLCanvasElement, r: { x: number; y: number; w: number; h: number }): Promise<{ blob: Blob; canvas: HTMLCanvasElement }> {
+  const c = document.createElement("canvas");
+  c.width = Math.round(r.w);
+  c.height = Math.round(r.h);
+  c.getContext("2d")!.drawImage(src, r.x, r.y, r.w, r.h, 0, 0, c.width, c.height);
+  return { blob: await toBlob(c), canvas: c };
+}

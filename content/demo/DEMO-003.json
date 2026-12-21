@@ -200,5 +200,6 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "icon": "brain"
 }

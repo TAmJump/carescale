@@ -128,6 +128,7 @@ export const Tool = z.object({
   category: Category,
   type: ToolType,
   status: ToolStatus,
+  icon: z.enum(["skin","excretion","respiratory","circulation","brain","pupil","lab","infusion","adl","rom","nutrition","pain","emergency","infection","pediatric","communication"]).optional(),
   title: Localized,
   summary: Localized,
   roles: z.array(Role).min(1),
@@ -181,6 +182,8 @@ export const Tool = z.object({
     templateVersion: z.string().default("1"),
     approvedAssetIds: z.array(z.string()).default([]),
   }).optional(),
+  sourceVerified: z.boolean().default(false), // 原典・版の照合済み
+  regulatoryReview: z.object({ status: z.enum(["pending", "completed", "not_required"]), note: z.string().optional() }).default({ status: "pending" }), // 医療機器該当性の確認
   clinicalReview: z.object({
     status: z.enum(["pending", "approved", "rejected"]),
     reviewedAt: z.string().nullable(),
@@ -239,6 +242,8 @@ export const ROLE_LABEL = { care: "介護", nurse: "看護", ems: "救急" } as 
 export function canDisplay(t: Tool): boolean {
   if (t.status === "demo") return true;
   if (t.status !== "published" || t.clinicalReview.status !== "approved" || !ok(t.rights.display)) return false;
+  // 利用許諾台帳 v1.0：release = source_verified && rights_verified && clinical_review_signed && software_tested && regulatory_review_completed
+  if (!t.sourceVerified || t.regulatoryReview.status === "pending") return false;
   if (t.quickView?.enabled && t.quickView.reviewedVersion !== (t.standardEdition ?? null)) return false;
   return true;
 }

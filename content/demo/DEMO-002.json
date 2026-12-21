@@ -107,7 +107,9 @@
       "clinicalReviewed": false
     }
   ],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-NHS-BRISTOL"
+  ],
   "rights": {
     "status": "not_required",
     "approvalId": null,
@@ -373,7 +375,10 @@
         "assetId": "stool-7"
       }
     ],
-    "reviewedVersion": null
+    "reviewedVersion": null,
+    "referenceIds": [
+      "REF-NHS-BRISTOL"
+    ]
   },
   "printCard": {
     "enabled": true,
@@ -386,5 +391,6 @@
     "colorRequired": false,
     "templateVersion": "1",
     "approvedAssetIds": []
-  }
+  },
+  "icon": "excretion"
 }

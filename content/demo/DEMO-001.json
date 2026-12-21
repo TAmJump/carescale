@@ -92,7 +92,10 @@
       "clinicalReviewed": false
     }
   ],
-  "referenceIds": [],
+  "referenceIds": [
+    "REF-NPIAP-STAGES",
+    "REF-JSPU"
+  ],
   "rights": {
     "status": "not_required",
     "approvalId": null,
@@ -389,7 +392,11 @@
         "assetId": "pi-6"
       }
     ],
-    "reviewedVersion": null
+    "reviewedVersion": null,
+    "referenceIds": [
+      "REF-NPIAP-STAGES",
+      "REF-JSPU"
+    ]
   },
   "printCard": {
     "enabled": true,
@@ -410,5 +417,6 @@
     {
       "ja": "深さ・感染・壊死の範囲は画像だけで判断できない"
     }
-  ]
+  ],
+  "icon": "skin"
 }

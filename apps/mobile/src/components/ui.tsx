@@ -85,7 +85,7 @@ export function ToolRow({ tool, last }: { tool: Tool; last?: boolean }) {
   return (
     <Link href={`/tool/${tool.id}`} asChild>
       <Pressable style={StyleSheet.flatten([s.row, last && { borderBottomWidth: 0 }])} accessibilityRole="link">
-        <View style={s.glyph}><Image source={CAT[CATEGORY_LABEL[tool.category].icon]} style={{ width: 28, height: 28 }} contentFit="contain" /></View>
+        <View style={s.glyph}><Image source={CAT[tool.icon ?? CATEGORY_LABEL[tool.category].icon]} style={{ width: 28, height: 28 }} contentFit="contain" /></View>
         <View style={{ flex: 1, gap: 2 }}>
           <T b>{tool.title.ja}</T>
           <T small muted>{tool.summary.ja}</T>

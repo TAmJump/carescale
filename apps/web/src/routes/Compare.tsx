@@ -2,7 +2,7 @@ import { Link, useNavigate, useParams } from "react-router";
 import { useCallback, useEffect, useRef, useState, type PointerEvent as RPE } from "react";
 import { useTool } from "../lib/content";
 import { FLAGS } from "../lib/flags";
-import { captureFrame, checkQuality, loadFile, QUALITY_TEXT, startCamera, stopStream, wipeCanvas, type QualityFlag } from "../lib/media";
+import { captureFrame, checkQuality, cropCanvas, loadFile, QUALITY_TEXT, startCamera, stopStream, wipeCanvas, type QualityFlag } from "../lib/media";
 import { Level, Loading, PageHead } from "../components/ui";
 import NotFound from "./NotFound";
 
@@ -10,14 +10,17 @@ const IDLE_MS = 10 * 60 * 1000; // 無操作10分で破棄
 
 type Step = "notice" | "camera" | "review" | "compare";
 
-function Pannable({ src, alt, zoom }: { src: string; alt: string; zoom: number }) {
-  const [pos, setPos] = useState({ x: 0, y: 0 });
+type Pos = { x: number; y: number };
+function Pannable({ src, alt, zoom, pos: cpos, setPos: csetPos, boxRef }: { src: string; alt: string; zoom: number; pos?: Pos; setPos?: (p: Pos) => void; boxRef?: React.RefObject<HTMLDivElement | null> }) {
+  const [lpos, lsetPos] = useState<Pos>({ x: 0, y: 0 });
+  const pos = cpos ?? lpos;
+  const setPos = csetPos ?? lsetPos;
   const drag = useRef<{ x: number; y: number; px: number; py: number } | null>(null);
   useEffect(() => { if (zoom === 1) setPos({ x: 0, y: 0 }); }, [zoom]);
   const down = (e: RPE) => { (e.target as Element).setPointerCapture(e.pointerId); drag.current = { x: e.clientX, y: e.clientY, px: pos.x, py: pos.y }; };
   const move = (e: RPE) => { const d = drag.current; if (d) setPos({ x: d.px + (e.clientX - d.x) / zoom, y: d.py + (e.clientY - d.y) / zoom }); };
   return (
-    <div className="pan" onPointerDown={down} onPointerMove={move} onPointerUp={() => (drag.current = null)} onPointerCancel={() => (drag.current = null)}>
+    <div className="pan" ref={boxRef} onPointerDown={down} onPointerMove={move} onPointerUp={() => (drag.current = null)} onPointerCancel={() => (drag.current = null)}>
       <img src={src} alt={alt} draggable={false} style={{ transform: `scale(${zoom}) translate(${pos.x}px, ${pos.y}px)` }} />
     </div>
   );
@@ -34,6 +37,9 @@ export default function Compare() {
   const [refIdx, setRefIdx] = useState(0);
   const [zoom, setZoom] = useState(1);
   const [hidden, setHidden] = useState(false);
+  const [cz, setCz] = useState(1);
+  const [cpos, setCpos] = useState<Pos>({ x: 0, y: 0 });
+  const cropBox = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const streamRef = useRef<MediaStream | null>(null);
   const urlRef = useRef<string | null>(null);
@@ -114,6 +120,20 @@ export default function Compare() {
     finally { if (fileRef.current) fileRef.current.value = ""; }
   };
   const finish = () => { discard(); nav(`/tool/${tool.id}`, { replace: true }); };
+  // 表示中の範囲で切り抜く（元画像は破棄し、切り抜いた画像だけを残す）
+  const doCrop = async () => {
+    const src = canvasRef.current, box = cropBox.current;
+    if (!src || !box) return;
+    const cw = box.clientWidth, ch = box.clientHeight, w = src.width, h = src.height;
+    const s0 = Math.min(cw / w, ch / h), dw = w * s0, dh = h * s0;
+    const x0 = (-cw / (2 * cz) - cpos.x + dw / 2) / s0, x1 = (cw / (2 * cz) - cpos.x + dw / 2) / s0;
+    const y0 = (-ch / (2 * cz) - cpos.y + dh / 2) / s0, y1 = (ch / (2 * cz) - cpos.y + dh / 2) / s0;
+    const r = { x: Math.max(0, x0), y: Math.max(0, y0), w: Math.min(w, x1) - Math.max(0, x0), h: Math.min(h, y1) - Math.max(0, y0) };
+    if (r.w < 20 || r.h < 20) return;
+    const { blob, canvas } = await cropCanvas(src, r);
+    accept(blob, canvas);
+    setCz(1); setCpos({ x: 0, y: 0 });
+  };
 
   return (
     <div className="stack compare">
@@ -152,7 +172,10 @@ export default function Compare() {
 
       {step === "review" && url && !hidden && (
         <div className="stack">
-          <div className="viewfinder"><img src={url} alt="撮影した画像（確認用）" /></div>
+          <div className="viewfinder"><Pannable src={url} alt="撮影した画像（確認用）" zoom={cz} pos={cpos} setPos={setCpos} boxRef={cropBox} /></div>
+          <label className="zoom">拡大 <input type="range" min={1} max={4} step={0.25} value={cz} onChange={(e) => setCz(Number(e.target.value))} aria-label="切り抜きの拡大率" /> <span>{cz.toFixed(2)}×</span></label>
+          <button className="btn" onClick={doCrop} disabled={cz === 1 && cpos.x === 0 && cpos.y === 0}>表示中の範囲で切り抜く</button>
+          <p className="small muted">見たい部分を拡大・移動してから切り抜くと、比較画面で大きく表示できます。</p>
           {flags.length > 0
             ? <Level level="caution"><b>撮り直しの目安</b><ul>{flags.map((f) => <li key={f}>{QUALITY_TEXT[f]}</li>)}</ul><small>画像の補正はしていません。</small></Level>
             : <p className="small muted">明るさ・ピントの簡易チェックで問題は見つかりませんでした（判定ではありません）。</p>}

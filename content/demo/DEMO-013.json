@@ -1,0 +1,210 @@
+{
+  "id": "DEMO-013",
+  "slug": "demo-pupil-edema",
+  "category": "neuro",
+  "type": "VISUAL",
+  "status": "demo",
+  "icon": "pupil",
+  "title": {
+    "ja": "デモ｜瞳孔・浮腫の観察（生成画像ドラフト）"
+  },
+  "summary": {
+    "ja": "瞳孔と下肢の浮腫を観察するときのイメージ"
+  },
+  "roles": [
+    "nurse",
+    "ems"
+  ],
+  "aliases": [
+    "瞳孔",
+    "どうこう",
+    "対光反射",
+    "浮腫",
+    "むくみ",
+    "圧痕"
+  ],
+  "contentVersion": "0.1-demo",
+  "observationPoints": [
+    {
+      "ja": "瞳孔の大きさ・左右差・光への反応"
+    },
+    {
+      "ja": "むくみの範囲・押したあとのへこみ"
+    }
+  ],
+  "limits": [
+    {
+      "ja": "画像だけで病気や重症度は判断できない"
+    },
+    {
+      "ja": "瞳孔径は測定、浮腫は触診・観察で確認する"
+    }
+  ],
+  "assets": [
+    {
+      "id": "pe-1",
+      "kind": "image",
+      "publicPath": "/img/draft/pe1.jpg",
+      "alt": {
+        "ja": "瞳孔の外観（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "瞳孔の外観"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pe-2",
+      "kind": "image",
+      "publicPath": "/img/draft/pe2.jpg",
+      "alt": {
+        "ja": "瞳孔の左右差（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "瞳孔の左右差"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pe-3",
+      "kind": "image",
+      "publicPath": "/img/draft/pe3.jpg",
+      "alt": {
+        "ja": "対光反射の観察（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "対光反射の観察"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pe-4",
+      "kind": "image",
+      "publicPath": "/img/draft/pe4.jpg",
+      "alt": {
+        "ja": "足の外観（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "足の外観"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pe-5",
+      "kind": "image",
+      "publicPath": "/img/draft/pe5.jpg",
+      "alt": {
+        "ja": "足の腫脹（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "足の腫脹"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "pe-6",
+      "kind": "image",
+      "publicPath": "/img/draft/pe6.jpg",
+      "alt": {
+        "ja": "圧痕の観察（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "圧痕の観察"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    }
+  ],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null,
+    "display": "not_required",
+    "print": "not_required",
+    "pdfDistribution": "not_required"
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "quickView": {
+    "enabled": true,
+    "type": "visual-grid",
+    "panels": [
+      {
+        "label": {
+          "ja": "瞳孔の外観"
+        },
+        "assetId": "pe-1"
+      },
+      {
+        "label": {
+          "ja": "瞳孔の左右差"
+        },
+        "assetId": "pe-2"
+      },
+      {
+        "label": {
+          "ja": "対光反射の観察"
+        },
+        "assetId": "pe-3"
+      },
+      {
+        "label": {
+          "ja": "足の外観"
+        },
+        "assetId": "pe-4"
+      },
+      {
+        "label": {
+          "ja": "足の腫脹"
+        },
+        "assetId": "pe-5"
+      },
+      {
+        "label": {
+          "ja": "圧痕の観察"
+        },
+        "assetId": "pe-6"
+      }
+    ],
+    "reviewedVersion": null
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  },
+  "testCases": []
+}

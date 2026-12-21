@@ -1,0 +1,333 @@
+{
+  "id": "DEMO-011",
+  "slug": "demo-devices",
+  "category": "lab",
+  "type": "VISUAL",
+  "status": "demo",
+  "icon": "lab",
+  "title": {
+    "ja": "デモ｜医療機器の名称（生成画像ドラフト）"
+  },
+  "summary": {
+    "ja": "よく使う医療機器・物品の名称を絵で確認する。機能・機種・規格・採血順を示すものではありません"
+  },
+  "roles": [
+    "care",
+    "nurse",
+    "ems"
+  ],
+  "aliases": [
+    "医療機器",
+    "機器",
+    "物品",
+    "聴診器",
+    "SpO2",
+    "パルスオキシメーター",
+    "血圧計",
+    "採血管",
+    "酸素マスク"
+  ],
+  "contentVersion": "0.1-demo",
+  "observationPoints": [],
+  "limits": [
+    {
+      "ja": "名称を確認するための絵で、機種・規格・使い方を示すものではありません"
+    },
+    {
+      "ja": "採血管のキャップの色や並びは採血順を示しません（施設・メーカーの資料で確認）"
+    }
+  ],
+  "assets": [
+    {
+      "id": "dev-1",
+      "kind": "image",
+      "publicPath": "/img/draft/dev1.jpg",
+      "alt": {
+        "ja": "聴診器（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "聴診器"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "dev-2",
+      "kind": "image",
+      "publicPath": "/img/draft/dev2.jpg",
+      "alt": {
+        "ja": "SpO2計（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "SpO2計"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "dev-3",
+      "kind": "image",
+      "publicPath": "/img/draft/dev3.jpg",
+      "alt": {
+        "ja": "血圧計（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "血圧計"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "dev-4",
+      "kind": "image",
+      "publicPath": "/img/draft/dev4.jpg",
+      "alt": {
+        "ja": "体温計（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "体温計"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "dev-5",
+      "kind": "image",
+      "publicPath": "/img/draft/dev5.jpg",
+      "alt": {
+        "ja": "心電図の電極（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "心電図の電極"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "dev-6",
+      "kind": "image",
+      "publicPath": "/img/draft/dev6.jpg",
+      "alt": {
+        "ja": "採血管（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "採血管"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "dev-7",
+      "kind": "image",
+      "publicPath": "/img/draft/dev7.jpg",
+      "alt": {
+        "ja": "輸液セット（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "輸液セット"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "dev-8",
+      "kind": "image",
+      "publicPath": "/img/draft/dev8.jpg",
+      "alt": {
+        "ja": "シリンジ（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "シリンジ"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "dev-9",
+      "kind": "image",
+      "publicPath": "/img/draft/dev9.jpg",
+      "alt": {
+        "ja": "酸素マスク（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "酸素マスク"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "dev-10",
+      "kind": "image",
+      "publicPath": "/img/draft/dev10.jpg",
+      "alt": {
+        "ja": "鼻カニューレ（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "鼻カニューレ"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "dev-11",
+      "kind": "image",
+      "publicPath": "/img/draft/dev11.jpg",
+      "alt": {
+        "ja": "手袋（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "手袋"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "dev-12",
+      "kind": "image",
+      "publicPath": "/img/draft/dev12.jpg",
+      "alt": {
+        "ja": "テープ（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "テープ"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    }
+  ],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null,
+    "display": "not_required",
+    "print": "not_required",
+    "pdfDistribution": "not_required"
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "quickView": {
+    "enabled": true,
+    "type": "visual-grid",
+    "panels": [
+      {
+        "label": {
+          "ja": "聴診器"
+        },
+        "assetId": "dev-1"
+      },
+      {
+        "label": {
+          "ja": "SpO2計"
+        },
+        "assetId": "dev-2"
+      },
+      {
+        "label": {
+          "ja": "血圧計"
+        },
+        "assetId": "dev-3"
+      },
+      {
+        "label": {
+          "ja": "体温計"
+        },
+        "assetId": "dev-4"
+      },
+      {
+        "label": {
+          "ja": "心電図の電極"
+        },
+        "assetId": "dev-5"
+      },
+      {
+        "label": {
+          "ja": "採血管"
+        },
+        "assetId": "dev-6"
+      },
+      {
+        "label": {
+          "ja": "輸液セット"
+        },
+        "assetId": "dev-7"
+      },
+      {
+        "label": {
+          "ja": "シリンジ"
+        },
+        "assetId": "dev-8"
+      },
+      {
+        "label": {
+          "ja": "酸素マスク"
+        },
+        "assetId": "dev-9"
+      },
+      {
+        "label": {
+          "ja": "鼻カニューレ"
+        },
+        "assetId": "dev-10"
+      },
+      {
+        "label": {
+          "ja": "手袋"
+        },
+        "assetId": "dev-11"
+      },
+      {
+        "label": {
+          "ja": "テープ"
+        },
+        "assetId": "dev-12"
+      }
+    ],
+    "reviewedVersion": null
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  },
+  "testCases": []
+}

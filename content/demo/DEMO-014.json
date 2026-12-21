@@ -1,0 +1,333 @@
+{
+  "id": "DEMO-014",
+  "slug": "demo-expression-adl",
+  "category": "rehab",
+  "type": "VISUAL",
+  "status": "demo",
+  "icon": "adl",
+  "title": {
+    "ja": "デモ｜表情・姿勢・ADL（生成画像ドラフト）"
+  },
+  "summary": {
+    "ja": "表情、体位、移動・動作の名称を絵で確認する"
+  },
+  "roles": [
+    "care",
+    "nurse"
+  ],
+  "aliases": [
+    "表情",
+    "体位",
+    "姿勢",
+    "ADL",
+    "立位",
+    "座位",
+    "仰臥位",
+    "側臥位",
+    "車椅子",
+    "歩行器"
+  ],
+  "contentVersion": "0.1-demo",
+  "observationPoints": [],
+  "limits": [
+    {
+      "ja": "表情の絵は正式な疼痛スケールではありません。痛みは本人の申告と承認済みの尺度で評価する"
+    },
+    {
+      "ja": "姿勢・動作の名称確認用です"
+    }
+  ],
+  "assets": [
+    {
+      "id": "adl-1",
+      "kind": "image",
+      "publicPath": "/img/draft/adl1.jpg",
+      "alt": {
+        "ja": "表情1（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "表情1"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-2",
+      "kind": "image",
+      "publicPath": "/img/draft/adl2.jpg",
+      "alt": {
+        "ja": "表情2（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "表情2"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-3",
+      "kind": "image",
+      "publicPath": "/img/draft/adl3.jpg",
+      "alt": {
+        "ja": "表情3（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "表情3"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-4",
+      "kind": "image",
+      "publicPath": "/img/draft/adl4.jpg",
+      "alt": {
+        "ja": "表情4（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "表情4"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-5",
+      "kind": "image",
+      "publicPath": "/img/draft/adl5.jpg",
+      "alt": {
+        "ja": "立位（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "立位"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-6",
+      "kind": "image",
+      "publicPath": "/img/draft/adl6.jpg",
+      "alt": {
+        "ja": "歩行（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "歩行"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-7",
+      "kind": "image",
+      "publicPath": "/img/draft/adl7.jpg",
+      "alt": {
+        "ja": "座位（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "座位"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-8",
+      "kind": "image",
+      "publicPath": "/img/draft/adl8.jpg",
+      "alt": {
+        "ja": "仰臥位（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "仰臥位"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-9",
+      "kind": "image",
+      "publicPath": "/img/draft/adl9.jpg",
+      "alt": {
+        "ja": "側臥位（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "側臥位"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-10",
+      "kind": "image",
+      "publicPath": "/img/draft/adl10.jpg",
+      "alt": {
+        "ja": "車椅子（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "車椅子"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-11",
+      "kind": "image",
+      "publicPath": "/img/draft/adl11.jpg",
+      "alt": {
+        "ja": "歩行器（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "歩行器"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "adl-12",
+      "kind": "image",
+      "publicPath": "/img/draft/adl12.jpg",
+      "alt": {
+        "ja": "飲水動作（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "飲水動作"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    }
+  ],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null,
+    "display": "not_required",
+    "print": "not_required",
+    "pdfDistribution": "not_required"
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "quickView": {
+    "enabled": true,
+    "type": "visual-grid",
+    "panels": [
+      {
+        "label": {
+          "ja": "表情1"
+        },
+        "assetId": "adl-1"
+      },
+      {
+        "label": {
+          "ja": "表情2"
+        },
+        "assetId": "adl-2"
+      },
+      {
+        "label": {
+          "ja": "表情3"
+        },
+        "assetId": "adl-3"
+      },
+      {
+        "label": {
+          "ja": "表情4"
+        },
+        "assetId": "adl-4"
+      },
+      {
+        "label": {
+          "ja": "立位"
+        },
+        "assetId": "adl-5"
+      },
+      {
+        "label": {
+          "ja": "歩行"
+        },
+        "assetId": "adl-6"
+      },
+      {
+        "label": {
+          "ja": "座位"
+        },
+        "assetId": "adl-7"
+      },
+      {
+        "label": {
+          "ja": "仰臥位"
+        },
+        "assetId": "adl-8"
+      },
+      {
+        "label": {
+          "ja": "側臥位"
+        },
+        "assetId": "adl-9"
+      },
+      {
+        "label": {
+          "ja": "車椅子"
+        },
+        "assetId": "adl-10"
+      },
+      {
+        "label": {
+          "ja": "歩行器"
+        },
+        "assetId": "adl-11"
+      },
+      {
+        "label": {
+          "ja": "飲水動作"
+        },
+        "assetId": "adl-12"
+      }
+    ],
+    "reviewedVersion": null
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  },
+  "testCases": []
+}

@@ -1,0 +1,330 @@
+{
+  "id": "DEMO-012",
+  "slug": "demo-anatomy",
+  "category": "circulation",
+  "type": "VISUAL",
+  "status": "demo",
+  "icon": "respiratory",
+  "title": {
+    "ja": "デモ｜観察部位・臓器（生成画像ドラフト）"
+  },
+  "summary": {
+    "ja": "観察する部位と主な臓器の名称を絵で確認する"
+  },
+  "roles": [
+    "care",
+    "nurse",
+    "ems"
+  ],
+  "aliases": [
+    "部位",
+    "臓器",
+    "解剖",
+    "肺",
+    "心臓",
+    "消化器",
+    "脳",
+    "口腔",
+    "舌"
+  ],
+  "contentVersion": "0.1-demo",
+  "observationPoints": [],
+  "limits": [
+    {
+      "ja": "名称の確認用の絵です。解剖の正確な図ではありません"
+    }
+  ],
+  "assets": [
+    {
+      "id": "anat-1",
+      "kind": "image",
+      "publicPath": "/img/draft/anat1.jpg",
+      "alt": {
+        "ja": "手・腕（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "手・腕"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "anat-2",
+      "kind": "image",
+      "publicPath": "/img/draft/anat2.jpg",
+      "alt": {
+        "ja": "足（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "足"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "anat-3",
+      "kind": "image",
+      "publicPath": "/img/draft/anat3.jpg",
+      "alt": {
+        "ja": "眼（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "眼"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "anat-4",
+      "kind": "image",
+      "publicPath": "/img/draft/anat4.jpg",
+      "alt": {
+        "ja": "口腔・舌（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "口腔・舌"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "anat-5",
+      "kind": "image",
+      "publicPath": "/img/draft/anat5.jpg",
+      "alt": {
+        "ja": "肺（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "肺"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "anat-6",
+      "kind": "image",
+      "publicPath": "/img/draft/anat6.jpg",
+      "alt": {
+        "ja": "心臓（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "心臓"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "anat-7",
+      "kind": "image",
+      "publicPath": "/img/draft/anat7.jpg",
+      "alt": {
+        "ja": "消化器（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "消化器"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "anat-8",
+      "kind": "image",
+      "publicPath": "/img/draft/anat8.jpg",
+      "alt": {
+        "ja": "脳（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "脳"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "anat-9",
+      "kind": "image",
+      "publicPath": "/img/draft/anat9.jpg",
+      "alt": {
+        "ja": "尿検体（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "尿検体"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "anat-10",
+      "kind": "image",
+      "publicPath": "/img/draft/anat10.jpg",
+      "alt": {
+        "ja": "液体のしずく（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "液体のしずく"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "anat-11",
+      "kind": "image",
+      "publicPath": "/img/draft/anat11.jpg",
+      "alt": {
+        "ja": "座位・立位（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "座位・立位"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    },
+    {
+      "id": "anat-12",
+      "kind": "image",
+      "publicPath": "/img/draft/anat12.jpg",
+      "alt": {
+        "ja": "体温計（生成画像のドラフト・未監修）"
+      },
+      "caption": {
+        "ja": "体温計"
+      },
+      "isPhoto": false,
+      "copyright": "AI生成（CARE SCALE 初期画像素材 v1.0）",
+      "approvalId": "DEMO",
+      "clinicalReviewed": false
+    }
+  ],
+  "referenceIds": [],
+  "rights": {
+    "status": "not_required",
+    "approvalId": null,
+    "display": "not_required",
+    "print": "not_required",
+    "pdfDistribution": "not_required"
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false
+  },
+  "quickView": {
+    "enabled": true,
+    "type": "visual-grid",
+    "panels": [
+      {
+        "label": {
+          "ja": "手・腕"
+        },
+        "assetId": "anat-1"
+      },
+      {
+        "label": {
+          "ja": "足"
+        },
+        "assetId": "anat-2"
+      },
+      {
+        "label": {
+          "ja": "眼"
+        },
+        "assetId": "anat-3"
+      },
+      {
+        "label": {
+          "ja": "口腔・舌"
+        },
+        "assetId": "anat-4"
+      },
+      {
+        "label": {
+          "ja": "肺"
+        },
+        "assetId": "anat-5"
+      },
+      {
+        "label": {
+          "ja": "心臓"
+        },
+        "assetId": "anat-6"
+      },
+      {
+        "label": {
+          "ja": "消化器"
+        },
+        "assetId": "anat-7"
+      },
+      {
+        "label": {
+          "ja": "脳"
+        },
+        "assetId": "anat-8"
+      },
+      {
+        "label": {
+          "ja": "尿検体"
+        },
+        "assetId": "anat-9"
+      },
+      {
+        "label": {
+          "ja": "液体のしずく"
+        },
+        "assetId": "anat-10"
+      },
+      {
+        "label": {
+          "ja": "座位・立位"
+        },
+        "assetId": "anat-11"
+      },
+      {
+        "label": {
+          "ja": "体温計"
+        },
+        "assetId": "anat-12"
+      }
+    ],
+    "reviewedVersion": null
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  },
+  "testCases": []
+}

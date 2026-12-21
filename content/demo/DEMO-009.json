@@ -95,5 +95,6 @@
     "templateVersion": "1",
     "approvedAssetIds": []
   },
-  "testCases": []
+  "testCases": [],
+  "icon": "lab"
 }

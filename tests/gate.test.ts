@@ -16,7 +16,7 @@ describe("release gate", () => {
   it("a published tool that fails its golden case breaks the build", () => {
     const f = "content/tools/T999_tmp.json";
     const t = JSON.parse(fs.readFileSync("content/demo/DEMO-001.json", "utf8"));
-    Object.assign(t, { id: "T999", status: "published", rights: { status: "approved", approvalId: "X", display: "approved", print: "pending", pdfDistribution: "pending" }, clinicalReview: { status: "approved", reviewedAt: "2026-12-21", reviewerId: "R" } });
+    Object.assign(t, { id: "T999", status: "published", sourceVerified: true, regulatoryReview: { status: "completed" }, rights: { status: "approved", approvalId: "X", display: "approved", print: "pending", pdfDistribution: "pending" }, clinicalReview: { status: "approved", reviewedAt: "2026-12-21", reviewerId: "R" } });
     t.testCases[0].expect.score = 99;
     t.assets = []; delete t.quickView;
     fs.writeFileSync(f, JSON.stringify(t));
@@ -27,7 +27,7 @@ describe("release gate", () => {
 import { Tool, canDisplay, canPrint, canPdf } from "../packages/schema/src/index.ts";
 describe("v1.1 display / print gates", () => {
   const base = JSON.parse(fs.readFileSync("content/demo/DEMO-001.json", "utf8"));
-  const pub = (over: object) => Tool.parse({ ...base, id: "T998", status: "published", clinicalReview: { status: "approved", reviewedAt: "x", reviewerId: "r" }, ...over });
+  const pub = (over: object) => Tool.parse({ ...base, id: "T998", status: "published", sourceVerified: true, regulatoryReview: { status: "completed" }, clinicalReview: { status: "approved", reviewedAt: "x", reviewerId: "r" }, ...over });
   it("display needs rights.display", () => {
     expect(canDisplay(pub({ rights: { status: "approved", approvalId: "A", display: "pending" } }))).toBe(false);
     expect(canDisplay(pub({ rights: { status: "approved", approvalId: "A", display: "approved" } }))).toBe(true);
@@ -62,5 +62,15 @@ describe("v1.2 paper master", () => {
     const p = papers.find((x) => x.id === "folex-clp-20a4-91")!;
     expect(paperPrintable(p, false).ok).toBe(false);
     expect(paperPrintable(p, true).ok).toBe(true);
+  });
+});
+
+describe("ledger release flag", () => {
+  const base = JSON.parse(fs.readFileSync("content/demo/DEMO-001.json", "utf8"));
+  const mk = (o: object) => Tool.parse({ ...base, id: "T997", status: "published", clinicalReview: { status: "approved", reviewedAt: "x", reviewerId: "r" }, rights: { status: "approved", approvalId: "A", display: "approved" }, sourceVerified: true, regulatoryReview: { status: "completed" }, ...o });
+  it("needs source verification and regulatory review", () => {
+    expect(canDisplay(mk({}))).toBe(true);
+    expect(canDisplay(mk({ sourceVerified: false }))).toBe(false);
+    expect(canDisplay(mk({ regulatoryReview: { status: "pending" } }))).toBe(false);
   });
 });
