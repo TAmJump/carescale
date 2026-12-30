@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "af4c48b2d11f2b5529da2761906533f0f0abeb28e9577d1eb1544a200cf48c78"
+      "frameEmbedded": false,
+      "sha256": "8c5582bf63d542b41c6d987eab0ea0f118d7d6ce447a90c139539aa68f5f76cf"
     },
     {
       "id": "bp_cuff",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "fd695583cb7bab2c739687112b3ede59de6fc48cd4de60d16df3a9a2ac6427a6"
+      "frameEmbedded": false,
+      "sha256": "e8ca795a0a792873a7255b75dfa25dd6e2167ec45efb3ed2dc9643cda79d2ecf"
     },
     {
       "id": "oxygen_mask",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "139b778ca3ec35fe2b568df9b5c324f45ce5fd394044118be898870ac5e94b0c"
+      "frameEmbedded": false,
+      "sha256": "a437ef5f8f93a3829c62e1f425598bfd077dd0d45f44670f33c55b38ddf22957"
     },
     {
       "id": "penlight",
@@ -91,8 +91,104 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "emergency",
-      "frameEmbedded": true,
-      "sha256": "ec328c989a2a0f6084534feb6e71d14c7e01e634896e87a6095c033b7905fd23"
+      "frameEmbedded": false,
+      "sha256": "f659f9ed1188c9a394a2b1b85b7b18d7106288765c1652bf136677f8b14f0bc4"
+    },
+    {
+      "id": "item-T072-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T072-S1-1.webp",
+      "alt": {
+        "ja": "ABCDE（Airway・Breathing・Circulation・Dysfunction of CNS・Exposure：気道・呼吸・循環・中枢神経・全身）観察 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "ABCDE（Airway・Breathing・Circulation・Dysfunction of CNS・Exposure：気道・呼吸・循環・中枢神経・全身）観察 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T072-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T072-S1-2.webp",
+      "alt": {
+        "ja": "A（気道）：話せる・空気の通り道は保たれている？（いびき・ゴロゴロ音・異物）"
+      },
+      "caption": {
+        "ja": "A（気道）：話せる・空気の通り道は保たれている？（いびき・ゴロゴロ音・異物）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T072-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T072-S1-3.webp",
+      "alt": {
+        "ja": "B（呼吸）：呼吸数・SpO2（経皮的動脈血酸素飽和度）・呼吸の仕方に異常は？"
+      },
+      "caption": {
+        "ja": "B（呼吸）：呼吸数・SpO2（経皮的動脈血酸素飽和度）・呼吸の仕方に異常は？"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T072-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T072-S1-4.webp",
+      "alt": {
+        "ja": "C（循環）：脈拍・血圧・皮膚の冷感・CRT（Capillary Refill Time：毛細血管再充満時間）・出血に異常は？"
+      },
+      "caption": {
+        "ja": "C（循環）：脈拍・血圧・皮膚の冷感・CRT（Capillary Refill Time：毛細血管再充満時間）・出血に異常は？"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T072-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T072-S1-5.webp",
+      "alt": {
+        "ja": "D（意識・神経）：意識レベル・瞳孔・血糖・麻痺に異常は？"
+      },
+      "caption": {
+        "ja": "D（意識・神経）：意識レベル・瞳孔・血糖・麻痺に異常は？"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T072-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T072-S1-6.webp",
+      "alt": {
+        "ja": "E（全身）：体温・皮膚・外傷・発疹に異常は？"
+      },
+      "caption": {
+        "ja": "E（全身）：体温・皮膚・外傷・発疹に異常は？"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],
@@ -299,5 +395,12 @@
       "position": "after"
     }
   ],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T072-S1-1",
+    "a": "item-T072-S1-2",
+    "b": "item-T072-S1-3",
+    "c": "item-T072-S1-4",
+    "d": "item-T072-S1-5",
+    "e": "item-T072-S1-6"
+  }
 }

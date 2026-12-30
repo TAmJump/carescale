@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "food",
-      "frameEmbedded": true,
-      "sha256": "8f0145fee8994fed672500a42343de624306c0b24c5306735b99bb78b2d35dba"
+      "frameEmbedded": false,
+      "sha256": "d5d0c5c7c8e77cf62868af09998e33e0bc18449dccddf222015d948efb77ea71"
     },
     {
       "id": "bite_size",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "food",
-      "frameEmbedded": true,
-      "sha256": "3735b2386fde73e7a4ff09612c6b39ebf58e0fc2c9c16ad1ad96af2b52794e89"
+      "frameEmbedded": false,
+      "sha256": "1a598860828c5ad56a73a5ed66b6c3df8c278ce5cefa5c51e5cca9ac0c04d3e1"
     },
     {
       "id": "minced",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "food",
-      "frameEmbedded": true,
-      "sha256": "fdf8b1a1d5915f77e17c3a02c85c85a18388473a4b09ef5d120f7e22ba5e47da"
+      "frameEmbedded": false,
+      "sha256": "167f3fc60ef4e946f0cda1e17845f7c487553ddf16ecbf73dfb6e21fa2ca25c3"
     },
     {
       "id": "puree",
@@ -91,8 +91,104 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "food",
-      "frameEmbedded": true,
-      "sha256": "b8e42400c8bdb4d4773637e1bfd0fbacaf64d25f9b142e2308f38c7acd39254d"
+      "frameEmbedded": false,
+      "sha256": "76b8afd3f27cbcb97f5eb46270b9129571f692deb26460df8ce0defc0d4f7acf"
+    },
+    {
+      "id": "item-T081-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T081-S1-1.webp",
+      "alt": {
+        "ja": "食事摂取量観察 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "食事摂取量観察 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T081-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T081-S1-2.webp",
+      "alt": {
+        "ja": "10割"
+      },
+      "caption": {
+        "ja": "10割"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T081-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T081-S1-3.webp",
+      "alt": {
+        "ja": "8割"
+      },
+      "caption": {
+        "ja": "8割"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T081-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T081-S1-4.webp",
+      "alt": {
+        "ja": "5割"
+      },
+      "caption": {
+        "ja": "5割"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T081-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T081-S1-5.webp",
+      "alt": {
+        "ja": "3割"
+      },
+      "caption": {
+        "ja": "3割"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T081-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T081-S1-6.webp",
+      "alt": {
+        "ja": "0割"
+      },
+      "caption": {
+        "ja": "0割"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],
@@ -198,5 +294,12 @@
       "position": "after"
     }
   ],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T081-S1-1",
+    "row0": "item-T081-S1-2",
+    "row1": "item-T081-S1-3",
+    "row2": "item-T081-S1-4",
+    "row3": "item-T081-S1-5",
+    "row4": "item-T081-S1-6"
+  }
 }

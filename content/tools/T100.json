@@ -320,8 +320,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "observation",
-      "frameEmbedded": true,
-      "sha256": "c59f267034795aa11d6d762a9ffc248011c0ca4f87c0eedbb833ef481f29489f"
+      "frameEmbedded": false,
+      "sha256": "87c5c3d8decc8523224898cf7c30e9e213de3b080484d7cd35160b24219b8d9a"
     },
     {
       "id": "brush",
@@ -338,8 +338,136 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "120409f169e9741d1e1170daf9dbfad76676ee4d60313e52e52793e893214728"
+      "frameEmbedded": false,
+      "sha256": "d52d31b94c470c2a61ec740617413a47b905fcac9e0d22ec44ae43f8ecfb6937"
+    },
+    {
+      "id": "item-T100-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T100-S1-1.webp",
+      "alt": {
+        "ja": "高齢者口腔観察 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "高齢者口腔観察 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T100-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T100-S1-2.webp",
+      "alt": {
+        "ja": "口唇：0 健全"
+      },
+      "caption": {
+        "ja": "口唇：0 健全"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T100-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T100-S1-3.webp",
+      "alt": {
+        "ja": "口唇：1 やや不良"
+      },
+      "caption": {
+        "ja": "口唇：1 やや不良"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T100-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T100-S1-4.webp",
+      "alt": {
+        "ja": "口唇：2 病的"
+      },
+      "caption": {
+        "ja": "口唇：2 病的"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T100-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T100-S1-5.webp",
+      "alt": {
+        "ja": "舌：0 健全"
+      },
+      "caption": {
+        "ja": "舌：0 健全"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T100-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T100-S1-6.webp",
+      "alt": {
+        "ja": "舌：1 やや不良"
+      },
+      "caption": {
+        "ja": "舌：1 やや不良"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T100-S1-7",
+      "kind": "image",
+      "publicPath": "/img/items/T100-S1-7.webp",
+      "alt": {
+        "ja": "舌：2 病的"
+      },
+      "caption": {
+        "ja": "舌：2 病的"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T100-S1-8",
+      "kind": "image",
+      "publicPath": "/img/items/T100-S1-8.webp",
+      "alt": {
+        "ja": "歯肉・粘膜：0 健全"
+      },
+      "caption": {
+        "ja": "歯肉・粘膜：0 健全"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],
@@ -447,5 +575,14 @@
       "position": "after"
     }
   ],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T100-S1-1",
+    "lip=0": "item-T100-S1-2",
+    "lip=1": "item-T100-S1-3",
+    "lip=2": "item-T100-S1-4",
+    "tongue=0": "item-T100-S1-5",
+    "tongue=1": "item-T100-S1-6",
+    "tongue=2": "item-T100-S1-7",
+    "gum=0": "item-T100-S1-8"
+  }
 }

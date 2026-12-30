@@ -59,8 +59,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "d4de64eefeb9e2d441114700c4e72b997164a0882e9da8182f33b81c94f068e3"
+      "frameEmbedded": false,
+      "sha256": "757056e518001d03b847aa48ae4a5cfbdf5d2913ac5822cdc182c03a890992db"
     },
     {
       "id": "stand_up",
@@ -77,8 +77,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "4d7c110657cf5d4c6133974742bbab7d78899f005b8b4e3cf64e744409b42817"
+      "frameEmbedded": false,
+      "sha256": "33bdcd4ea50911374c4b000c68f57edde528095fe64b46862a0e7038a32324f2"
     },
     {
       "id": "cane_walk",
@@ -95,8 +95,88 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "fc65a81648998ae635ddcff019b5b44832045aa81f0af1d31129b71963209b5d"
+      "frameEmbedded": false,
+      "sha256": "54b1a01c332ded6c02f66513591af9cf44b81d5de1bee7d7fe41715ec487807c"
+    },
+    {
+      "id": "item-T064-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T064-S1-1.webp",
+      "alt": {
+        "ja": "Timed Up and Go を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "Timed Up and Go を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T064-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T064-S1-2.webp",
+      "alt": {
+        "ja": "所要時間"
+      },
+      "caption": {
+        "ja": "所要時間"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T064-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T064-S1-3.webp",
+      "alt": {
+        "ja": "10秒未満"
+      },
+      "caption": {
+        "ja": "10秒未満"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T064-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T064-S1-4.webp",
+      "alt": {
+        "ja": "13.5秒以上"
+      },
+      "caption": {
+        "ja": "13.5秒以上"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T064-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T064-S1-5.webp",
+      "alt": {
+        "ja": "20秒以上"
+      },
+      "caption": {
+        "ja": "20秒以上"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],
@@ -195,5 +275,11 @@
       "position": "after"
     }
   ],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T064-S1-1",
+    "sec": "item-T064-S1-2",
+    "row0": "item-T064-S1-3",
+    "row1": "item-T064-S1-4",
+    "row2": "item-T064-S1-5"
+  }
 }

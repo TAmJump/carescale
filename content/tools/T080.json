@@ -329,8 +329,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "81278cce8db75d243445349eac72700bab7875dc041eeef34ebf6e760c350ac8"
+      "frameEmbedded": false,
+      "sha256": "0e53bb14cbd3cb6ba90f067fc145f0e854c54a069162d3be11247bec121b8924"
     },
     {
       "id": "person_6",
@@ -347,8 +347,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "3fea3efe8396b297337e5d1f0b30c8f613fffd7b9847278589bade32ab8dfe3e"
+      "frameEmbedded": false,
+      "sha256": "17158cdc9e396f27c4e7fafcc63c83e649c29b6b06dbb6a4867f81856a19ec6f"
     }
   ],
   "referenceIds": [

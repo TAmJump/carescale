@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "fd695583cb7bab2c739687112b3ede59de6fc48cd4de60d16df3a9a2ac6427a6"
+      "frameEmbedded": false,
+      "sha256": "e8ca795a0a792873a7255b75dfa25dd6e2167ec45efb3ed2dc9643cda79d2ecf"
     },
     {
       "id": "thermometer",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "dbd152b4d7ea52e3ae1a709b1f9e4c308a586024011ee7b9b9d61f8f61964f6f"
+      "frameEmbedded": false,
+      "sha256": "d14bb80c3fbb390c64c7e154f6a78c5cdc8c070b3c169c7190c92f1e6c87f0bb"
     },
     {
       "id": "pulse_ox",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "af4c48b2d11f2b5529da2761906533f0f0abeb28e9577d1eb1544a200cf48c78"
+      "frameEmbedded": false,
+      "sha256": "8c5582bf63d542b41c6d987eab0ea0f118d7d6ce447a90c139539aa68f5f76cf"
     },
     {
       "id": "stethoscope",
@@ -91,8 +91,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "77f4e6d138444ccce706bb9d7dc355702177daa61a8935762ed899a0aa8a3343"
+      "frameEmbedded": false,
+      "sha256": "5a8d695d4479a259badaccb71759a51acc2384d424ff2da9cccff7b92bd4f25d"
     },
     {
       "id": "person_1",
@@ -109,8 +109,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "26b02a1b1e6584e7e48f80fe42b11bb869440bf7c21ec3aaaa8366be00fb63ed"
+      "frameEmbedded": false,
+      "sha256": "8493d025cd744470e2e91e71a61eaff518141a61fd953163daa89a9f194c358a"
     },
     {
       "id": "person_2",
@@ -127,8 +127,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "48ed430325ddb74f022178caf0f3133a028e9f3d59cc6e929a4d027929e27ce9"
+      "frameEmbedded": false,
+      "sha256": "e214c2c083af244b929c7e5350aa3e888069d07015276e311ba8fb7cae6c91bd"
     },
     {
       "id": "item-T024-S1-1",
@@ -141,10 +141,10 @@
         "ja": "小児バイタル早見 を使う場面（代表イメージ）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T024-S1-2",
@@ -157,10 +157,10 @@
         "ja": "新生児（〜28日）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T024-S1-3",
@@ -173,10 +173,10 @@
         "ja": "乳児（〜1歳）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T024-S1-4",
@@ -189,10 +189,10 @@
         "ja": "幼児（1〜2歳）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T024-S1-5",
@@ -205,10 +205,10 @@
         "ja": "就学前（3〜5歳）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T024-S1-6",
@@ -221,10 +221,10 @@
         "ja": "学童（6〜11歳）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T024-S1-7",
@@ -237,10 +237,10 @@
         "ja": "思春期（12〜15歳）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],

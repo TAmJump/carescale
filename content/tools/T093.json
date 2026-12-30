@@ -194,8 +194,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "fc65a81648998ae635ddcff019b5b44832045aa81f0af1d31129b71963209b5d"
+      "frameEmbedded": false,
+      "sha256": "54b1a01c332ded6c02f66513591af9cf44b81d5de1bee7d7fe41715ec487807c"
     },
     {
       "id": "walker",
@@ -212,8 +212,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "f6053aa7a8ce96c25d6cdf288e06f51bd4f505939ce53bfffb9bfff5e6792170"
+      "frameEmbedded": false,
+      "sha256": "ebbf217064e5140802c745d9c199c88ab79fb55e06a8e6702ebf9b6442bd2ba7"
     },
     {
       "id": "person_5",
@@ -230,8 +230,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "81278cce8db75d243445349eac72700bab7875dc041eeef34ebf6e760c350ac8"
+      "frameEmbedded": false,
+      "sha256": "0e53bb14cbd3cb6ba90f067fc145f0e854c54a069162d3be11247bec121b8924"
     },
     {
       "id": "person_6",
@@ -248,8 +248,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "3fea3efe8396b297337e5d1f0b30c8f613fffd7b9847278589bade32ab8dfe3e"
+      "frameEmbedded": false,
+      "sha256": "17158cdc9e396f27c4e7fafcc63c83e649c29b6b06dbb6a4867f81856a19ec6f"
     },
     {
       "id": "person_7",
@@ -266,8 +266,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "79b8c16851102d29acf41f89b8588be736ef14f86a5fbbcb9a58ff80e3711d79"
+      "frameEmbedded": false,
+      "sha256": "a393cccb7b27825f6dc51296e258d65efaff2d852860e252dc07b083ae000958"
     },
     {
       "id": "person_8",
@@ -284,8 +284,136 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "808220a7f9a910284daa24848201a2aad9edc5116944a135a7f83ec9e528290b"
+      "frameEmbedded": false,
+      "sha256": "9692c987ee34aa242a77cd1914e0b8dc95ecad2c4e64d9110248e38528849f8d"
+    },
+    {
+      "id": "item-T093-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T093-S1-1.webp",
+      "alt": {
+        "ja": "高齢者フレイル観察 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "高齢者フレイル観察 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T093-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T093-S1-2.webp",
+      "alt": {
+        "ja": "体重減少：6か月で2kg以上の（意図しない）体重減少：該当"
+      },
+      "caption": {
+        "ja": "体重減少：6か月で2kg以上の（意図しない）体重減少：該当"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T093-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T093-S1-3.webp",
+      "alt": {
+        "ja": "体重減少：6か月で2kg以上の（意図しない）体重減少：該当しない"
+      },
+      "caption": {
+        "ja": "体重減少：6か月で2kg以上の（意図しない）体重減少：該当しない"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T093-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T093-S1-4.webp",
+      "alt": {
+        "ja": "筋力低下：握力 男性28kg未満、女性18kg未満：該当"
+      },
+      "caption": {
+        "ja": "筋力低下：握力 男性28kg未満、女性18kg未満：該当"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T093-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T093-S1-5.webp",
+      "alt": {
+        "ja": "筋力低下：握力 男性28kg未満、女性18kg未満：該当しない"
+      },
+      "caption": {
+        "ja": "筋力低下：握力 男性28kg未満、女性18kg未満：該当しない"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T093-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T093-S1-6.webp",
+      "alt": {
+        "ja": "疲労感：（ここ2週間）わけもなく疲れたような感じがする：該当"
+      },
+      "caption": {
+        "ja": "疲労感：（ここ2週間）わけもなく疲れたような感じがする：該当"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T093-S1-7",
+      "kind": "image",
+      "publicPath": "/img/items/T093-S1-7.webp",
+      "alt": {
+        "ja": "疲労感：（ここ2週間）わけもなく疲れたような感じがする：該当しない"
+      },
+      "caption": {
+        "ja": "疲労感：（ここ2週間）わけもなく疲れたような感じがする：該当しない"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T093-S1-8",
+      "kind": "image",
+      "publicPath": "/img/items/T093-S1-8.webp",
+      "alt": {
+        "ja": "歩行速度：通常歩行速度 1.0m/秒 未満：該当"
+      },
+      "caption": {
+        "ja": "歩行速度：通常歩行速度 1.0m/秒 未満：該当"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],
@@ -392,7 +520,16 @@
       "position": "after"
     }
   ],
-  "itemImages": {},
+  "itemImages": {
+    "hero": "item-T093-S1-1",
+    "wt=yes": "item-T093-S1-2",
+    "wt=no": "item-T093-S1-3",
+    "grip=yes": "item-T093-S1-4",
+    "grip=no": "item-T093-S1-5",
+    "fatigue=yes": "item-T093-S1-6",
+    "fatigue=no": "item-T093-S1-7",
+    "gait=yes": "item-T093-S1-8"
+  },
   "ageRange": {
     "note": {
       "ja": "65歳以上の高齢者が対象です。"

@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "e2b12143577b8f205f9fc6c1c542501016df4a8aa297000b51084c391d8c62c1"
+      "frameEmbedded": false,
+      "sha256": "ba7940729f300debd1cca483717f2a1c54790a6d3a6e18297f82d8762960c83a"
     },
     {
       "id": "wheelchair",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "e8069b1f261dc31b7731541182e1f03c7ec75f6b2042598bb96368ed435c34f6"
+      "frameEmbedded": false,
+      "sha256": "374b6e17c6c6cd1c20e9447ba98c5f607891cecdb72592cba5e25ffa2bec4744"
     },
     {
       "id": "stand_up",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "4d7c110657cf5d4c6133974742bbab7d78899f005b8b4e3cf64e744409b42817"
+      "frameEmbedded": false,
+      "sha256": "33bdcd4ea50911374c4b000c68f57edde528095fe64b46862a0e7038a32324f2"
     },
     {
       "id": "edge_sit",
@@ -91,8 +91,72 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "a7be1238cf510a1db9476c9c2e13094cab1ab2782708888e9dbcc4a7bb3d5094"
+      "frameEmbedded": false,
+      "sha256": "71ae57fc1987a13a709210440720eae49024928ed641be133b47abcd3c1b582b"
+    },
+    {
+      "id": "item-T065-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T065-S1-1.webp",
+      "alt": {
+        "ja": "移乗動作観察 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "移乗動作観察 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T065-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T065-S1-2.webp",
+      "alt": {
+        "ja": "ブレーキ・フットレスト・ベッドの高さ・靴を確認しましたか？"
+      },
+      "caption": {
+        "ja": "ブレーキ・フットレスト・ベッドの高さ・靴を確認しましたか？"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T065-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T065-S1-3.webp",
+      "alt": {
+        "ja": "本人が座位を保て、足を床につけて立ち上がれますか？"
+      },
+      "caption": {
+        "ja": "本人が座位を保て、足を床につけて立ち上がれますか？"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T065-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T065-S1-4.webp",
+      "alt": {
+        "ja": "ふらつき・めまい・痛みはありますか？"
+      },
+      "caption": {
+        "ja": "ふらつき・めまい・痛みはありますか？"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],
@@ -271,5 +335,10 @@
       "position": "first"
     }
   ],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T065-S1-1",
+    "q1": "item-T065-S1-2",
+    "q2": "item-T065-S1-3",
+    "q3": "item-T065-S1-4"
+  }
 }

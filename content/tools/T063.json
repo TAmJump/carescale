@@ -189,8 +189,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "fc65a81648998ae635ddcff019b5b44832045aa81f0af1d31129b71963209b5d"
+      "frameEmbedded": false,
+      "sha256": "54b1a01c332ded6c02f66513591af9cf44b81d5de1bee7d7fe41715ec487807c"
     },
     {
       "id": "walker",
@@ -207,8 +207,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "f6053aa7a8ce96c25d6cdf288e06f51bd4f505939ce53bfffb9bfff5e6792170"
+      "frameEmbedded": false,
+      "sha256": "ebbf217064e5140802c745d9c199c88ab79fb55e06a8e6702ebf9b6442bd2ba7"
     },
     {
       "id": "wheelchair",
@@ -225,8 +225,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "e8069b1f261dc31b7731541182e1f03c7ec75f6b2042598bb96368ed435c34f6"
+      "frameEmbedded": false,
+      "sha256": "374b6e17c6c6cd1c20e9447ba98c5f607891cecdb72592cba5e25ffa2bec4744"
     },
     {
       "id": "person_7",
@@ -243,8 +243,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "79b8c16851102d29acf41f89b8588be736ef14f86a5fbbcb9a58ff80e3711d79"
+      "frameEmbedded": false,
+      "sha256": "a393cccb7b27825f6dc51296e258d65efaff2d852860e252dc07b083ae000958"
     },
     {
       "id": "person_8",
@@ -261,8 +261,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "808220a7f9a910284daa24848201a2aad9edc5116944a135a7f83ec9e528290b"
+      "frameEmbedded": false,
+      "sha256": "9692c987ee34aa242a77cd1914e0b8dc95ecad2c4e64d9110248e38528849f8d"
     }
   ],
   "referenceIds": [],

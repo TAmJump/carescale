@@ -72,8 +72,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "1adf3bdf4b5f201837f98082bbbea0d33855cf58cee9755cd79bba014b42741d"
+      "frameEmbedded": false,
+      "sha256": "d096357f00a8d8a4ffd7705656eac0b6a562f3fe147dda97fff545fba688bf6f"
     }
   ],
   "referenceIds": [],

@@ -33,10 +33,10 @@
         "ja": "便の量・排便評価 を使う場面（代表イメージ）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T015-S1-2",
@@ -49,10 +49,10 @@
         "ja": "回数"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T015-S1-3",
@@ -65,10 +65,10 @@
         "ja": "量"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T015-S1-4",
@@ -81,10 +81,10 @@
         "ja": "形状"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T015-S1-5",
@@ -97,10 +97,10 @@
         "ja": "色・混入物"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T015-S1-6",
@@ -113,10 +113,10 @@
         "ja": "随伴症状"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T015-S1-7",
@@ -129,10 +129,10 @@
         "ja": "方法"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],

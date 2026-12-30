@@ -81,7 +81,7 @@ export default function QuickView({ tool }: { tool: Tool }) {
           const src = a?.publicPath ? ASSETS[a.publicPath] : undefined;
           return (
             <View key={i} style={{ width: w, gap: 4 }}>
-              {src ? <Image source={src} style={{ width: w, height: w, borderRadius: 6, backgroundColor: C.white, borderWidth: a!.frameEmbedded === false ? 2 : 0, borderColor: C.brand }} contentFit="contain" accessibilityLabel={a!.alt.ja} />
+              {src ? <Image source={src} style={{ width: w, height: w, borderRadius: 6, backgroundColor: C.white, borderWidth: a!.frameEmbedded === false ? 1 : 0, borderColor: C.line }} contentFit="contain" accessibilityLabel={a!.alt.ja} />
                 : <View style={{ width: w, height: w * 0.67, borderRadius: 8, backgroundColor: C.surface, borderWidth: 1, borderColor: C.line, alignItems: "center", justifyContent: "center" }}><T small muted>図版欄</T></View>}
               <Text style={{ textAlign: "center", fontSize: 15, lineHeight: 21, fontWeight: "600", color: C.ink }}>{p.label.ja}</Text>
             </View>

@@ -1,4 +1,4 @@
-import { Link, useParams } from "react-router";
+import { Link, useParams, Navigate } from "react-router";
 import { useMemo, useState } from "react";
 import { evaluate, isActive, NA, UNKNOWN, type Value, type Values } from "@carescale/core";
 import type { Tool } from "@carescale/schema";
@@ -122,6 +122,8 @@ export default function Assess() {
   const result = useMemo(() => (tool ? evaluate(tool, values) : null), [tool, values]);
   if (state.status !== "ready") return <Loading state={state} />;
   if (!tool) return <NotFound />;
+  // 入力項目のない早見表・図のツールは評価画面を持たない（直接URLで来たら基準画面へ）
+  if (tool.fields.length === 0 && tool.type !== "FLOW") return <Navigate to={`/tool/${tool.id}`} replace />;
 
   if (tool.type === "FLOW" && tool.flow) {
     return (

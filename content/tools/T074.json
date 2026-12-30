@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment2",
-      "frameEmbedded": true,
-      "sha256": "07d202f7aeead23f6f6927295f97c350c3a2d80d7f7b30daf2584cfa9e67c1be"
+      "frameEmbedded": false,
+      "sha256": "040279afcf1843072f2263a0e28dda99269e98a634958deb0e4c47fe0b18847b"
     },
     {
       "id": "bandage",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "woundcare",
-      "frameEmbedded": true,
-      "sha256": "928739f2ebf556e0ec9895dbbeb01a3395a43b7d4e88807878273c39e0afc648"
+      "frameEmbedded": false,
+      "sha256": "3a81fbab30ae79c28255149d6e6ca561acaac178a6b3ae683b25e4e2dc7d787e"
     },
     {
       "id": "scissors",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "emergency",
-      "frameEmbedded": true,
-      "sha256": "5b49e0ae0bcc7941dee606cd4127e893963305da132d5afc9593a68fddf41d7f"
+      "frameEmbedded": false,
+      "sha256": "b49312ae1c86246957db46eb2d397e4ca3331c25c364ec8b5112a582a8d3a3f8"
     },
     {
       "id": "stretcher",
@@ -91,8 +91,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "emergency",
-      "frameEmbedded": true,
-      "sha256": "fa5e0a04597aa235c05f83d80a58b5da76d506c742c2424672e177dd13cae144"
+      "frameEmbedded": false,
+      "sha256": "c0ca0f704d59938f618fc7c744df6e22261b89cb1976c9bde0ae900e794f3f25"
     }
   ],
   "referenceIds": [],

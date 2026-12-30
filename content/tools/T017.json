@@ -105,8 +105,72 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment2",
-      "frameEmbedded": true,
-      "sha256": "96fe2c31377694bd51e867f3efc6f8f2f05007184667f3ff1a9d26862f33b492"
+      "frameEmbedded": false,
+      "sha256": "b979974a197a86ea43d21f85e4837029a7f9ee530c5b770ade9a478aa9e25cd5"
+    },
+    {
+      "id": "item-T017-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T017-S1-1.webp",
+      "alt": {
+        "ja": "尿量の確認 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "尿量の確認 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T017-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T017-S1-2.webp",
+      "alt": {
+        "ja": "尿量"
+      },
+      "caption": {
+        "ja": "尿量"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T017-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T017-S1-3.webp",
+      "alt": {
+        "ja": "体重"
+      },
+      "caption": {
+        "ja": "体重"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T017-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T017-S1-4.webp",
+      "alt": {
+        "ja": "測定時間"
+      },
+      "caption": {
+        "ja": "測定時間"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],
@@ -219,5 +283,10 @@
       "position": "after"
     }
   ],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T017-S1-1",
+    "vol": "item-T017-S1-2",
+    "wt": "item-T017-S1-3",
+    "hrs": "item-T017-S1-4"
+  }
 }

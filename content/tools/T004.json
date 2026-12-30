@@ -189,8 +189,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "woundcare",
-      "frameEmbedded": true,
-      "sha256": "a750414a7905c4cc7b0486f9018a482880c04b46bd6bb9abd930bebca6499748"
+      "frameEmbedded": false,
+      "sha256": "75f6c20139c633b7c42d7900537ea6e59c7eb82b461a08f49c83c01a251fce83"
     },
     {
       "id": "item-T004-S1-1",
@@ -203,10 +203,10 @@
         "ja": "OHスケール（大浦・堀田スケール） を使う場面（代表イメージ）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T004-S1-2",
@@ -219,10 +219,10 @@
         "ja": "自力体位変換：できる"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T004-S1-3",
@@ -235,10 +235,10 @@
         "ja": "自力体位変換：どちらでもない"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T004-S1-4",
@@ -251,10 +251,10 @@
         "ja": "自力体位変換：できない"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T004-S1-5",
@@ -267,10 +267,10 @@
         "ja": "病的骨突出（仙骨部）：なし"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T004-S1-6",
@@ -283,10 +283,10 @@
         "ja": "病的骨突出（仙骨部）：軽度・中等度"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T004-S1-7",
@@ -299,10 +299,10 @@
         "ja": "病的骨突出（仙骨部）：高度"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T004-S1-8",
@@ -315,10 +315,10 @@
         "ja": "浮腫：なし"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T004-S2-1",
@@ -331,10 +331,10 @@
         "ja": "浮腫：あり"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T004-S2-2",
@@ -347,10 +347,10 @@
         "ja": "関節拘縮：なし"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T004-S2-3",
@@ -363,10 +363,10 @@
         "ja": "関節拘縮：あり"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],

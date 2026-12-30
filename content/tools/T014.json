@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "stool",
-      "frameEmbedded": true,
-      "sha256": "54232076a1e37bd30748d61251f5eed1d652afa1c93d55a3a75baf3b6019d11f"
+      "frameEmbedded": false,
+      "sha256": "ac06f61bdaf721fad6cc5cabc545e4c0f0c248d8d8c10b84e7e8592aaecd308d"
     },
     {
       "id": "stool_2",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "stool",
-      "frameEmbedded": true,
-      "sha256": "97b28b9a7f0ab4bba4e1482c1a3a5b208dbebe98b4f7ed03d7b7553cd0bd447b"
+      "frameEmbedded": false,
+      "sha256": "4d3e9589632f0fa677096b93f2a674f3383ef648bfb1094224bf43c09380eb97"
     },
     {
       "id": "stool_3",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "stool",
-      "frameEmbedded": true,
-      "sha256": "a84a2b9a17e0d1ff9ddeee4ec96ffe025946fc6735d37342ee2fbd6d73023811"
+      "frameEmbedded": false,
+      "sha256": "5a18e7d9f5b329948515101aa7bed5c3d365e591422c802d3bdaf58caa8d3fd3"
     },
     {
       "id": "stool_4",
@@ -91,8 +91,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "stool",
-      "frameEmbedded": true,
-      "sha256": "b59806451ead020c2adce394263e14062dbdec8f5e857f5848d94dd67d1212b2"
+      "frameEmbedded": false,
+      "sha256": "4026cfe8da6d5d007578ee31b32ce73b626d182d79e20db027ca8b853e11c6a8"
     },
     {
       "id": "stool_5",
@@ -109,8 +109,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "stool",
-      "frameEmbedded": true,
-      "sha256": "e7c824d6ad20a788db6d693f3563c8ca640f204832c1f09c39d2fba2a935ff66"
+      "frameEmbedded": false,
+      "sha256": "6ab1472730a744063be1cd73b77ebc4ecc5ac628733acfc2ae314e0c8fc8e4e8"
     },
     {
       "id": "stool_6",
@@ -127,8 +127,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "stool",
-      "frameEmbedded": true,
-      "sha256": "91caae1056115541e0efbdff137bca1805dd85c4f7d46f4ec1f39d4234266b81"
+      "frameEmbedded": false,
+      "sha256": "21d821585e9760e29f4ead131aa6c3b30ef6c8149c0e3a15cc0c89f81174e1a8"
     },
     {
       "id": "stool_7",
@@ -145,8 +145,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "stool",
-      "frameEmbedded": true,
-      "sha256": "b0bfc34f7245a28e035912b9bbc6a8123534c2d1ba0fb5bbc8320f17d8a58045"
+      "frameEmbedded": false,
+      "sha256": "7ee7fd5b53fe9174afe779c360738dd8ecb93431096cb14dd9bb266d0b3472a5"
     },
     {
       "id": "item-T014-S1-1",
@@ -159,10 +159,10 @@
         "ja": "便の色・性状 を使う場面（代表イメージ）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T014-S1-2",
@@ -175,10 +175,10 @@
         "ja": "黄土色〜茶色"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T014-S1-3",
@@ -191,10 +191,10 @@
         "ja": "黒色・タール状"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T014-S1-4",
@@ -207,10 +207,10 @@
         "ja": "赤色・血液の付着"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T014-S1-5",
@@ -223,10 +223,10 @@
         "ja": "白色〜灰白色"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T014-S1-6",
@@ -239,10 +239,10 @@
         "ja": "緑色"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T014-S1-7",
@@ -255,10 +255,10 @@
         "ja": "粘液・膿の混入"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],

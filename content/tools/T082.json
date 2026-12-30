@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "food",
-      "frameEmbedded": true,
-      "sha256": "8f0145fee8994fed672500a42343de624306c0b24c5306735b99bb78b2d35dba"
+      "frameEmbedded": false,
+      "sha256": "d5d0c5c7c8e77cf62868af09998e33e0bc18449dccddf222015d948efb77ea71"
     },
     {
       "id": "bite_size",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "food",
-      "frameEmbedded": true,
-      "sha256": "3735b2386fde73e7a4ff09612c6b39ebf58e0fc2c9c16ad1ad96af2b52794e89"
+      "frameEmbedded": false,
+      "sha256": "1a598860828c5ad56a73a5ed66b6c3df8c278ce5cefa5c51e5cca9ac0c04d3e1"
     },
     {
       "id": "minced",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "food",
-      "frameEmbedded": true,
-      "sha256": "fdf8b1a1d5915f77e17c3a02c85c85a18388473a4b09ef5d120f7e22ba5e47da"
+      "frameEmbedded": false,
+      "sha256": "167f3fc60ef4e946f0cda1e17845f7c487553ddf16ecbf73dfb6e21fa2ca25c3"
     },
     {
       "id": "puree",
@@ -91,8 +91,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "food",
-      "frameEmbedded": true,
-      "sha256": "b8e42400c8bdb4d4773637e1bfd0fbacaf64d25f9b142e2308f38c7acd39254d"
+      "frameEmbedded": false,
+      "sha256": "76b8afd3f27cbcb97f5eb46270b9129571f692deb26460df8ce0defc0d4f7acf"
     },
     {
       "id": "pudding",
@@ -109,8 +109,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "food",
-      "frameEmbedded": true,
-      "sha256": "7961e6e886720d559a240c9004e9e8c5553d9e0addfe879765be369201a14d23"
+      "frameEmbedded": false,
+      "sha256": "c13aa3a11c10e1f2de572319b306a08e55e9250e8313d27920e4a48ba5c38d8c"
     },
     {
       "id": "thick_spoon",
@@ -127,8 +127,26 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "food",
-      "frameEmbedded": true,
-      "sha256": "a1d285407ffc7a95a63702dcb264420e1187efd0df512db346b944227b189ac2"
+      "frameEmbedded": false,
+      "sha256": "746ecacf235ee655b178c47f54603c0b03d5f30a13bad9a2abc6842095a0da51"
+    },
+    {
+      "id": "thin_spoon",
+      "kind": "image",
+      "publicPath": "/img/v4/thin_spoon.webp",
+      "alt": {
+        "ja": "流動性のある飲料"
+      },
+      "caption": {
+        "ja": "流動性のある飲料"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "food",
+      "frameEmbedded": false,
+      "sha256": "01c5a6083c97a3340ec24f07046dc0d3c3529ba5716f9deb9599857f8066ef81"
     },
     {
       "id": "drink",
@@ -145,8 +163,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "food",
-      "frameEmbedded": true,
-      "sha256": "a4d048676044616bbf9a56f485753005f835363e789112a6c56d0def5ac9ebc5"
+      "frameEmbedded": false,
+      "sha256": "0bea9d48e8565263775c0f5ab3bf74d5206df928a10444c6e75164e0f9c3cd16"
     },
     {
       "id": "feeding_tube",
@@ -163,8 +181,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment2",
-      "frameEmbedded": true,
-      "sha256": "6eab35d522e3675620caf9868a9b1fe67cdc7e4b127097cc14776f5bb5178f2e"
+      "frameEmbedded": false,
+      "sha256": "705fe362d1465a695b9ac16bd7de6586405ff662df8dc2669187e02c8884ade8"
     }
   ],
   "referenceIds": [
@@ -284,6 +302,7 @@
         "puree",
         "pudding",
         "thick_spoon",
+        "thin_spoon",
         "drink"
       ],
       "skinFilter": false,

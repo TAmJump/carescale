@@ -88,7 +88,7 @@ export function AgeNotice({ tool }: { tool: Tool }) {
 
 // 画像直下に日本語ラベル。PNG 内に四角枠があるので枠を重ねない（frameEmbedded=false のみ枠を付ける）
 export function FigCell({ a, w, on, onPress }: { a: Asset; w: number; on?: boolean; onPress?: () => void }) {
-  const img = <Image source={src(a.publicPath!)} style={{ width: w, height: w, borderRadius: 6, borderWidth: a.frameEmbedded === false ? 2 : 0, borderColor: C.brand, backgroundColor: C.white }} contentFit="contain" accessibilityLabel={a.alt.ja} />;
+  const img = <Image source={src(a.publicPath!)} style={{ width: w, height: w, borderRadius: 6, borderWidth: a.frameEmbedded === false ? 1 : 0, borderColor: C.line, backgroundColor: C.white }} contentFit="contain" accessibilityLabel={a.alt.ja} />;
   return (
     <View style={{ width: w, gap: 4 }}>
       {onPress ? (
@@ -137,7 +137,7 @@ export default function Gallery({ tool, position }: { tool: Tool; position: "fir
           <ScrollView maximumZoomScale={4} minimumZoomScale={1} contentContainerStyle={{ gap: 16, flexDirection: width > height ? "row" : "column" }}>
             {sel.map((id) => byId[id]).filter(Boolean).map((a) => (
               <View key={a!.id} style={{ flex: 1, alignItems: "center", gap: 6 }}>
-                <Image source={src(a!.publicPath!)} style={{ width: "100%", aspectRatio: 1, borderWidth: a!.frameEmbedded === false ? 2 : 0, borderColor: C.brand }} contentFit="contain" accessibilityLabel={a!.alt.ja} />
+                <Image source={src(a!.publicPath!)} style={{ width: "100%", aspectRatio: 1, borderWidth: a!.frameEmbedded === false ? 1 : 0, borderColor: C.line }} contentFit="contain" accessibilityLabel={a!.alt.ja} />
                 <Text style={{ fontSize: 17, fontWeight: "700", color: C.ink }}>{a!.caption?.ja}</Text>
               </View>
             ))}

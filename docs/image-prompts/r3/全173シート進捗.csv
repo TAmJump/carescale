@@ -1,0 +1,174 @@
+﻿シート,名称,コマ数,状態,原本ファイル
+SITE-age-male,age,6,生成済・監修前,sheets/SITE-age-male.png
+SITE-age-female,age,6,生成済・監修前,sheets/SITE-age-female.png
+SITE-body,body,6,生成済・監修前,sheets/SITE-body.png
+SITE-people,people,8,生成済・監修前,sheets/SITE-people.png
+SITE-wound2,wound2,8,生成済・監修前,sheets/SITE-wound2.png
+SITE-woundcare,woundcare,8,生成済・監修前,sheets/SITE-woundcare.png
+SITE-equipment,equipment,8,生成済・監修前,sheets/SITE-equipment.png
+SITE-equipment2,equipment2,8,生成済・監修前,sheets/SITE-equipment2.png
+SITE-stool,stool,7,生成済・監修前,sheets/SITE-stool.png
+SITE-fluid,fluid,8,生成済・監修前,sheets/SITE-fluid.png
+SITE-observation,observation,8,生成済・監修前,sheets/SITE-observation.png
+SITE-mobility,mobility,8,生成済・監修前,sheets/SITE-mobility.png
+SITE-food,food,8,生成済・監修前,sheets/SITE-food.png
+SITE-emergency,emergency,8,生成済・監修前,sheets/SITE-emergency.png
+SITE-posture,posture,8,生成済・監修前,sheets/SITE-posture.png
+SITE-wound,wound,4,生成拒否・未完成,
+SITE-nav-1,nav,8,既存ラインアイコン復元,
+SITE-nav-2,nav,8,既存ラインアイコン復元,
+T001-S1,DESIGN-R 2020（Depth・Exudate・Size・Inflammation/Infection・Granulation・Necrotic tissue＋Rating：褥瘡状態評価スケール）,8,生成拒否・未完成,
+T001-S2,DESIGN-R 2020（Depth・Exudate・Size・Inflammation/Infection・Granulation・Necrotic tissue＋Rating：褥瘡状態評価スケール）,8,生成拒否・未完成,
+T001-S3,DESIGN-R 2020（Depth・Exudate・Size・Inflammation/Infection・Granulation・Necrotic tissue＋Rating：褥瘡状態評価スケール）,8,生成拒否・未完成,
+T001-S4,DESIGN-R 2020（Depth・Exudate・Size・Inflammation/Infection・Granulation・Necrotic tissue＋Rating：褥瘡状態評価スケール）,8,生成拒否・未完成,
+T001-S5,DESIGN-R 2020（Depth・Exudate・Size・Inflammation/Infection・Granulation・Necrotic tissue＋Rating：褥瘡状態評価スケール）,7,生成拒否・未完成,
+T002-S1,褥瘡ステージ分類,7,生成拒否・未完成,
+T003-S1,ブレーデンスケール,8,生成済・監修前,sheets/T003-S1.png
+T003-S2,ブレーデンスケール,8,生成済・監修前,sheets/T003-S2.png
+T003-S3,ブレーデンスケール,8,生成済・監修前,sheets/T003-S3.png
+T004-S1,OHスケール（大浦・堀田スケール）,8,生成済・監修前,sheets/T004-S1.png
+T004-S2,OHスケール（大浦・堀田スケール）,3,生成済・監修前,sheets/T004-S2.png
+T005-S1,スキンテア分類,4,生成拒否・未完成,
+T006-S1,IAD（Incontinence-Associated Dermatitis：失禁関連皮膚炎）評価,5,生成済・監修前,sheets/T006-S1.png
+T007-S1,発赤・皮膚色,2,生成済・監修前,sheets/T007-S1.png
+T008-S1,浮腫・圧痕,5,生成済・監修前,sheets/T008-S1.png
+T009-S1,創傷滲出液,5,生成拒否・未完成,
+T010-S1,肉芽・壊死組織,6,生成拒否・未完成,
+T011-S1,皮下出血・紫斑,4,生成済・監修前,sheets/T011-S1.png
+T012-S1,熱傷深達度,5,生成拒否・未完成,
+T013-S1,ブリストル便形状スケール,1,生成済・監修前,sheets/T013-S1.png
+T014-S1,便の色・性状,7,生成済・監修前,sheets/T014-S1.png
+T015-S1,便の量・排便評価,7,生成済・監修前,sheets/T015-S1.png
+T016-S1,尿色・混濁,1,生成済・監修前,sheets/T016-S1.png
+T017-S1,尿量の確認,4,生成済・監修前,sheets/T017-S1.png
+T018-S1,嘔吐物の外観,6,生成拒否・未完成,
+T019-S1,ストーマの観察,6,生成拒否・未完成,
+T020-S1,腹部の観察,5,未生成,
+T021-S1,腸蠕動音,6,未生成,
+T022-S1,脱水の観察,5,未生成,
+T023-S1,成人バイタル早見,6,生成済・監修前,sheets/T023-S1.png
+T024-S1,小児バイタル早見,7,生成済・監修前,sheets/T024-S1.png
+T025-S1,年齢別呼吸数,7,生成済・監修前,sheets/T025-S1.png
+T026-S1,呼吸パターン,8,生成済・監修前,sheets/T026-S1.png
+T026-S2,呼吸パターン,1,生成済・監修前,sheets/T026-S2.png
+T027-S1,呼吸副雑音,7,未生成,
+T028-S1,肺聴診部位,4,未生成,
+T029-S1,心音,6,未生成,
+T030-S1,心電図12誘導装着位置,8,未生成,
+T030-S2,心電図12誘導装着位置,3,未生成,
+T031-S1,心電図基礎波形,7,未生成,
+T032-S1,末梢循環の観察,3,未生成,
+T033-S1,酸素デバイス比較,6,生成済・監修前,sheets/T033-S1.png
+T034-S1,チアノーゼ・皮膚色,3,生成済・監修前,sheets/T034-S1.png
+T035-S1,JCS（Japan Coma Scale：ジャパン・コーマ・スケール）,8,生成済・監修前,sheets/T035-S1.png
+T035-S2,JCS（Japan Coma Scale：ジャパン・コーマ・スケール）,3,生成済・監修前,sheets/T035-S2.png
+T036-S1,GCS（Glasgow Coma Scale：グラスゴー・コーマ・スケール）,8,生成済・監修前,sheets/T036-S1.png
+T036-S2,GCS（Glasgow Coma Scale：グラスゴー・コーマ・スケール）,8,生成済・監修前,sheets/T036-S2.png
+T037-S1,AVPU（Alert・Voice・Pain・Unresponsive）,5,未生成,
+T038-S1,ACVPU（Alert・Confusion・Voice・Pain・Unresponsive）,6,未生成,
+T039-S1,瞳孔径・対光反射,4,生成済・監修前,sheets/T039-S1.png
+T040-S1,FAST（Face・Arm・Speech・Time）,4,生成済・監修前,sheets/T040-S1.png
+T041-S1,BE-FAST（Balance・Eyes・Face・Arm・Speech・Time）,6,未生成,
+T042-S1,NIHSS（National Institutes of Health Stroke Scale：米国国立衛生研究所 脳卒中スケール）,8,未生成,
+T042-S2,NIHSS（National Institutes of Health Stroke Scale：米国国立衛生研究所 脳卒中スケール）,8,未生成,
+T042-S3,NIHSS（National Institutes of Health Stroke Scale：米国国立衛生研究所 脳卒中スケール）,8,未生成,
+T042-S4,NIHSS（National Institutes of Health Stroke Scale：米国国立衛生研究所 脳卒中スケール）,8,未生成,
+T042-S5,NIHSS（National Institutes of Health Stroke Scale：米国国立衛生研究所 脳卒中スケール）,8,未生成,
+T042-S6,NIHSS（National Institutes of Health Stroke Scale：米国国立衛生研究所 脳卒中スケール）,8,未生成,
+T042-S7,NIHSS（National Institutes of Health Stroke Scale：米国国立衛生研究所 脳卒中スケール）,8,未生成,
+T042-S8,NIHSS（National Institutes of Health Stroke Scale：米国国立衛生研究所 脳卒中スケール）,2,未生成,
+T043-S1,けいれん観察,4,未生成,
+T044-S1,神経学的左右差,3,未生成,
+T045-S1,血算参考値,8,未生成,
+T045-S2,血算参考値,7,未生成,
+T046-S1,炎症関連検査値,5,未生成,
+T047-S1,電解質参考値,7,未生成,
+T048-S1,腎機能関連検査値,5,未生成,
+T049-S1,肝機能関連検査値,8,未生成,
+T049-S2,肝機能関連検査値,1,未生成,
+T050-S1,血糖関連参考値,7,未生成,
+T051-S1,凝固検査参考値,6,未生成,
+T052-S1,採血管種類,7,生成済・監修前,sheets/T052-S1.png
+T053-S1,採血順序,8,未生成,
+T054-S1,点滴滴下数計算,5,生成済・監修前,sheets/T054-S1.png
+T055-S1,輸液速度換算,3,未生成,
+T056-S1,針・カテーテル規格,8,未生成,
+T056-S2,針・カテーテル規格,4,未生成,
+T057-S1,手指衛生,6,生成済・監修前,sheets/T057-S1.png
+T058-S1,個人防護具,6,生成済・監修前,sheets/T058-S1.png
+T059-S1,MMT（Manual Muscle Testing：徒手筋力テスト）,7,生成済・監修前,sheets/T059-S1.png
+T060-S1,ROM（Range of Motion：関節可動域）,8,生成済・監修前,sheets/T060-S1.png
+T060-S2,ROM（Range of Motion：関節可動域）,3,未生成,
+T061-S1,Barthel Index,8,生成済・監修前,sheets/T061-S1.png
+T061-S2,Barthel Index,8,未生成,
+T061-S3,Barthel Index,8,未生成,
+T061-S4,Barthel Index,7,未生成,
+T062-S1,IADL（Instrumental Activities of Daily Living：手段的日常生活動作）,8,未生成,
+T062-S2,IADL（Instrumental Activities of Daily Living：手段的日常生活動作）,8,未生成,
+T062-S3,IADL（Instrumental Activities of Daily Living：手段的日常生活動作）,1,未生成,
+T063-S1,転倒リスク評価,8,未生成,
+T063-S2,転倒リスク評価,3,未生成,
+T064-S1,Timed Up and Go,5,生成済・監修前,sheets/T064-S1.png
+T065-S1,移乗動作観察,4,生成済・監修前,sheets/T065-S1.png
+T066-S1,歩行・姿勢観察,6,生成済・監修前,sheets/T066-S1.png
+T067-S1,関節拘縮の観察,6,未生成,
+T068-S1,体位・肢位名称,1,未生成,
+T069-S1,NEWS2（National Early Warning Score 2：早期警告スコア第2版）,8,未生成,
+T069-S2,NEWS2（National Early Warning Score 2：早期警告スコア第2版）,8,未生成,
+T069-S3,NEWS2（National Early Warning Score 2：早期警告スコア第2版）,8,未生成,
+T069-S4,NEWS2（National Early Warning Score 2：早期警告スコア第2版）,8,未生成,
+T069-S5,NEWS2（National Early Warning Score 2：早期警告スコア第2版）,7,未生成,
+T070-S1,MEWS（Modified Early Warning Score：修正早期警告スコア）,8,未生成,
+T070-S2,MEWS（Modified Early Warning Score：修正早期警告スコア）,8,未生成,
+T070-S3,MEWS（Modified Early Warning Score：修正早期警告スコア）,8,未生成,
+T071-S1,ショックインデックス,3,未生成,
+T072-S1,ABCDE（Airway・Breathing・Circulation・Dysfunction of CNS・Exposure：気道・呼吸・循環・中枢神経・全身）観察,6,生成済・監修前,sheets/T072-S1.png
+T073-S1,急変時の観察項目,4,未生成,
+T074-S1,外傷の観察,5,未生成,
+T075-S1,出血所見の参照,5,未生成,
+T076-S1,熱傷面積評価,8,未生成,
+T076-S2,熱傷面積評価,2,未生成,
+T077-S1,JTAS（Japan Triage and Acuity Scale：緊急度判定支援システム）参照,6,未生成,
+T078-S1,成人BLS（Basic Life Support：一次救命処置）参照,4,未生成,
+T079-S1,BMI（Body Mass Index：体格指数）,3,生成済・監修前,sheets/T079-S1.png
+T080-S1,MNA-SF（Mini Nutritional Assessment-Short Form：簡易栄養状態評価表）,8,未生成,
+T080-S2,MNA-SF（Mini Nutritional Assessment-Short Form：簡易栄養状態評価表）,8,未生成,
+T080-S3,MNA-SF（Mini Nutritional Assessment-Short Form：簡易栄養状態評価表）,8,未生成,
+T081-S1,食事摂取量観察,6,生成済・監修前,sheets/T081-S1.png
+T082-S1,食形態分類,8,生成済・監修前,sheets/T082-S1.png
+T083-S1,嚥下観察,4,生成済・監修前,sheets/T083-S1.png
+T084-S1,NRS（Numerical Rating Scale：数値評価スケール）疼痛,2,未生成,
+T085-S1,VAS（Visual Analogue Scale：視覚的評価スケール）疼痛,2,未生成,
+T086-S1,フェイススケール,7,生成済・監修前,sheets/T086-S1.png
+T087-S1,HDS-R（Hasegawa's Dementia Scale-Revised：改訂長谷川式簡易知能評価スケール）,8,未生成,
+T087-S2,HDS-R（Hasegawa's Dementia Scale-Revised：改訂長谷川式簡易知能評価スケール）,2,未生成,
+T088-S1,MMSE（Mini-Mental State Examination：ミニメンタルステート検査）,8,未生成,
+T088-S2,MMSE（Mini-Mental State Examination：ミニメンタルステート検査）,4,未生成,
+T089-S1,CAM（Confusion Assessment Method：せん妄評価法）,8,未生成,
+T089-S2,CAM（Confusion Assessment Method：せん妄評価法）,1,未生成,
+T090-S1,4AT（4 'A's Test：Alertness・AMT4・Attention・Acute change）,8,未生成,
+T090-S2,4AT（4 'A's Test：Alertness・AMT4・Attention・Acute change）,3,未生成,
+T091-S1,RASS（Richmond Agitation-Sedation Scale：リッチモンド興奮・鎮静スケール）,8,未生成,
+T091-S2,RASS（Richmond Agitation-Sedation Scale：リッチモンド興奮・鎮静スケール）,3,未生成,
+T092-S1,小児疼痛観察,8,未生成,
+T092-S2,小児疼痛観察,8,未生成,
+T093-S1,高齢者フレイル観察,8,生成済・監修前,sheets/T093-S1.png
+T093-S2,高齢者フレイル観察,3,未生成,
+T094-S1,終末期の観察,6,未生成,
+T095-S1,せん妄観察項目,7,未生成,
+T096-S1,睡眠の観察,7,生成済・監修前,sheets/T096-S1.png
+T097-S1,聴力の観察,3,未生成,
+T098-S1,視覚の観察,3,未生成,
+T099-S1,小児意識評価参照,8,未生成,
+T099-S2,小児意識評価参照,8,未生成,
+T100-S1,高齢者口腔観察,8,生成済・監修前,sheets/T100-S1.png
+T100-S2,高齢者口腔観察,8,未生成,
+T100-S3,高齢者口腔観察,8,未生成,
+T100-S4,高齢者口腔観察,1,未生成,
+T101-S1,生化学の追加項目,8,未生成,
+T101-S2,生化学の追加項目,6,未生成,
+T102-S1,血液型の分類（ABO式・Rh式）,8,未生成,
+T102-S2,血液型の分類（ABO式・Rh式）,4,未生成,
+T103-S1,赤血球輸血の適合（ABO式・RhD）,8,未生成,
+T103-S2,赤血球輸血の適合（ABO式・RhD）,1,未生成,
+T104-S1,血漿・血小板輸血の適合（ABO式）,5,未生成,

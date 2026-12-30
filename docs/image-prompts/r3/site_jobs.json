@@ -1,0 +1,775 @@
+[
+  {
+    "id": "SITE-age-male",
+    "group": "age",
+    "cells": [
+      {
+        "id": "age_male_infant",
+        "label": "0〜5歳（男性）",
+        "kind": "ui"
+      },
+      {
+        "id": "age_male_child",
+        "label": "6〜12歳（男性）",
+        "kind": "ui"
+      },
+      {
+        "id": "age_male_teen",
+        "label": "13〜19歳（男性）",
+        "kind": "ui"
+      },
+      {
+        "id": "age_male_young_adult",
+        "label": "20〜39歳（男性）",
+        "kind": "ui"
+      },
+      {
+        "id": "age_male_middle_age",
+        "label": "40〜64歳（男性）",
+        "kind": "ui"
+      },
+      {
+        "id": "age_male_senior",
+        "label": "65歳以上（男性）",
+        "kind": "ui"
+      }
+    ]
+  },
+  {
+    "id": "SITE-age-female",
+    "group": "age",
+    "cells": [
+      {
+        "id": "age_female_infant",
+        "label": "0〜5歳（女性）",
+        "kind": "ui"
+      },
+      {
+        "id": "age_female_child",
+        "label": "6〜12歳（女性）",
+        "kind": "ui"
+      },
+      {
+        "id": "age_female_teen",
+        "label": "13〜19歳（女性）",
+        "kind": "ui"
+      },
+      {
+        "id": "age_female_young_adult",
+        "label": "20〜39歳（女性）",
+        "kind": "ui"
+      },
+      {
+        "id": "age_female_middle_age",
+        "label": "40〜64歳（女性）",
+        "kind": "ui"
+      },
+      {
+        "id": "age_female_senior",
+        "label": "65歳以上（女性）",
+        "kind": "ui"
+      }
+    ]
+  },
+  {
+    "id": "SITE-body",
+    "group": "body",
+    "cells": [
+      {
+        "id": "body_male_slender",
+        "label": "やせ型（男性）",
+        "kind": "ui"
+      },
+      {
+        "id": "body_male_average",
+        "label": "標準体型（男性）",
+        "kind": "ui"
+      },
+      {
+        "id": "body_male_larger",
+        "label": "大きめの体型（男性）",
+        "kind": "ui"
+      },
+      {
+        "id": "body_female_slender",
+        "label": "やせ型（女性）",
+        "kind": "ui"
+      },
+      {
+        "id": "body_female_average",
+        "label": "標準体型（女性）",
+        "kind": "ui"
+      },
+      {
+        "id": "body_female_larger",
+        "label": "大きめの体型（女性）",
+        "kind": "ui"
+      }
+    ]
+  },
+  {
+    "id": "SITE-people",
+    "group": "people",
+    "cells": [
+      {
+        "id": "person_1",
+        "label": "乳幼児",
+        "kind": "ui"
+      },
+      {
+        "id": "person_2",
+        "label": "小児",
+        "kind": "ui"
+      },
+      {
+        "id": "person_3",
+        "label": "成人男性",
+        "kind": "ui"
+      },
+      {
+        "id": "person_4",
+        "label": "成人女性",
+        "kind": "ui"
+      },
+      {
+        "id": "person_5",
+        "label": "高齢男性",
+        "kind": "ui"
+      },
+      {
+        "id": "person_6",
+        "label": "高齢女性",
+        "kind": "ui"
+      },
+      {
+        "id": "person_7",
+        "label": "杖歩行",
+        "kind": "ui"
+      },
+      {
+        "id": "person_8",
+        "label": "車いす",
+        "kind": "ui"
+      }
+    ]
+  },
+  {
+    "id": "SITE-wound2",
+    "group": "wound2",
+    "cells": [
+      {
+        "id": "skin_tone_1",
+        "label": "明るい肌色・変化のない外観（例）",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "skin_tone_2",
+        "label": "やや明るい肌色・変化のない外観（例）",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "skin_tone_3",
+        "label": "やや濃い肌色・変化のない外観（例）",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "skin_tone_4",
+        "label": "濃い肌色・変化のない外観（例）",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "skin_tone_5",
+        "label": "明るい肌色・局所の色の変化（例）",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "skin_tone_6",
+        "label": "やや明るい肌色・局所の色の変化（例）",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "skin_tone_7",
+        "label": "やや濃い肌色・局所の色の変化（例）",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "skin_tone_8",
+        "label": "濃い肌色・局所の色の変化（例）",
+        "kind": "observation_reference"
+      }
+    ]
+  },
+  {
+    "id": "SITE-woundcare",
+    "group": "woundcare",
+    "cells": [
+      {
+        "id": "gauze_dry",
+        "label": "乾いたガーゼ",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "gauze_spot",
+        "label": "一部に湿りのあるガーゼ",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "gauze_large",
+        "label": "広範囲に湿りのあるガーゼ",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "gauze_wet",
+        "label": "全体に湿りのあるガーゼ",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "marker_demo",
+        "label": "校正マーカーの概念図",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "axes_demo",
+        "label": "長径・直交短径の概念図",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "bandage",
+        "label": "包帯",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "heel_protection",
+        "label": "踵保護具",
+        "kind": "observation_reference"
+      }
+    ]
+  },
+  {
+    "id": "SITE-equipment",
+    "group": "equipment",
+    "cells": [
+      {
+        "id": "bp_cuff",
+        "label": "血圧計",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "thermometer",
+        "label": "体温計",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "pulse_ox",
+        "label": "パルスオキシメータ",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "stethoscope",
+        "label": "聴診器",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "syringe",
+        "label": "注射器",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "iv_bag",
+        "label": "輸液バッグ",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "nasal_cannula",
+        "label": "鼻カニューレ",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "oxygen_mask",
+        "label": "酸素マスク",
+        "kind": "navigation_illustration"
+      }
+    ]
+  },
+  {
+    "id": "SITE-equipment2",
+    "group": "equipment2",
+    "cells": [
+      {
+        "id": "gloves",
+        "label": "手袋",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "gown",
+        "label": "ガウン",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "shield",
+        "label": "フェイスシールド",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "mask",
+        "label": "サージカルマスク",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "specimen_cup",
+        "label": "検体容器",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "blood_tubes",
+        "label": "採血管",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "dressing",
+        "label": "被覆材",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "feeding_tube",
+        "label": "経腸栄養チューブ",
+        "kind": "navigation_illustration"
+      }
+    ]
+  },
+  {
+    "id": "SITE-stool",
+    "group": "stool",
+    "cells": [
+      {
+        "id": "stool_1",
+        "label": "粒状で硬い便",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "stool_2",
+        "label": "塊が連なった便",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "stool_3",
+        "label": "表面にひびのある便",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "stool_4",
+        "label": "滑らかな棒状便",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "stool_5",
+        "label": "柔らかな個別の塊",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "stool_6",
+        "label": "形が崩れた泥状便",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "stool_7",
+        "label": "液状便",
+        "kind": "observation_reference"
+      }
+    ]
+  },
+  {
+    "id": "SITE-fluid",
+    "group": "fluid",
+    "cells": [
+      {
+        "id": "fluid_pale",
+        "label": "淡黄色",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "fluid_gold",
+        "label": "黄色",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "fluid_amber",
+        "label": "琥珀色",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "fluid_light",
+        "label": "薄い黄白色",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "fluid_pink",
+        "label": "ピンク色",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "fluid_brown",
+        "label": "茶色",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "fluid_clear",
+        "label": "無色に近い色",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "fluid_green",
+        "label": "緑色調",
+        "kind": "observation_reference"
+      }
+    ]
+  },
+  {
+    "id": "SITE-observation",
+    "group": "observation",
+    "cells": [
+      {
+        "id": "eye",
+        "label": "眼・瞳孔",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "closed_eye",
+        "label": "閉眼",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "mouth",
+        "label": "口腔・舌",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "ankle",
+        "label": "足関節周辺",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "skin_press",
+        "label": "皮膚への圧迫（概念）",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "ruler",
+        "label": "創傷の測定（概念）",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "body_front",
+        "label": "身体前面",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "body_back",
+        "label": "身体背面",
+        "kind": "navigation_illustration"
+      }
+    ]
+  },
+  {
+    "id": "SITE-mobility",
+    "group": "mobility",
+    "cells": [
+      {
+        "id": "sit",
+        "label": "座位",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "stand_up",
+        "label": "立ち上がり",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "transfer",
+        "label": "移乗",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "cane_walk",
+        "label": "杖歩行",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "walker",
+        "label": "歩行器",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "wheelchair",
+        "label": "車いす",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "eat",
+        "label": "食事動作",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "brush",
+        "label": "歯磨き",
+        "kind": "navigation_illustration"
+      }
+    ]
+  },
+  {
+    "id": "SITE-food",
+    "group": "food",
+    "cells": [
+      {
+        "id": "puree",
+        "label": "ペースト状の食材（盛り付け例）",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "minced",
+        "label": "細かく刻んだ食事の例",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "bite_size",
+        "label": "一口大の食事の例",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "regular",
+        "label": "一般的な食事の例",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "drink",
+        "label": "飲料",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "thin_spoon",
+        "label": "流動性のある飲料",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "thick_spoon",
+        "label": "とろみのある飲料",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "pudding",
+        "label": "プリン状の例",
+        "kind": "observation_reference"
+      }
+    ]
+  },
+  {
+    "id": "SITE-emergency",
+    "group": "emergency",
+    "cells": [
+      {
+        "id": "aed",
+        "label": "AED",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "bvm",
+        "label": "バッグバルブマスク",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "oxygen_cylinder",
+        "label": "酸素ボンベ",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "suction",
+        "label": "吸引器",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "stretcher",
+        "label": "ストレッチャー",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "iv_cannula",
+        "label": "翼状針の概念図",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "scissors",
+        "label": "医療用はさみ",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "penlight",
+        "label": "ペンライト",
+        "kind": "navigation_illustration"
+      }
+    ]
+  },
+  {
+    "id": "SITE-posture",
+    "group": "posture",
+    "cells": [
+      {
+        "id": "supine",
+        "label": "仰臥位",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "lateral",
+        "label": "側臥位",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "prone",
+        "label": "腹臥位",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "raised",
+        "label": "上体挙上",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "edge_sit",
+        "label": "端座位",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "stand",
+        "label": "立位",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "walker_pose",
+        "label": "歩行器使用",
+        "kind": "navigation_illustration"
+      },
+      {
+        "id": "wheelchair_pose",
+        "label": "車いす座位",
+        "kind": "navigation_illustration"
+      }
+    ]
+  },
+  {
+    "id": "SITE-wound",
+    "group": "wound",
+    "cells": [
+      {
+        "id": "wound_detail_granulation",
+        "label": "赤い肉芽様の外観",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "wound_detail_slough",
+        "label": "黄色の付着物の外観",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "wound_detail_eschar",
+        "label": "暗褐色の乾燥した付着物",
+        "kind": "observation_reference"
+      },
+      {
+        "id": "wound_detail_red_surround",
+        "label": "赤みを伴う表面欠損様の外観",
+        "kind": "observation_reference"
+      }
+    ]
+  },
+  {
+    "id": "SITE-nav-1",
+    "group": "nav",
+    "cells": [
+      {
+        "id": "home_skin",
+        "label": "褥瘡・皮膚：ガーゼ付き絆創膏",
+        "kind": "ui"
+      },
+      {
+        "id": "home_excretion",
+        "label": "排泄：洋式トイレ",
+        "kind": "ui"
+      },
+      {
+        "id": "home_circulation",
+        "label": "呼吸・循環：心臓と心電図波形",
+        "kind": "ui"
+      },
+      {
+        "id": "home_neuro",
+        "label": "意識・神経：脳の外観",
+        "kind": "ui"
+      },
+      {
+        "id": "home_emergency",
+        "label": "救急：救急車",
+        "kind": "ui"
+      },
+      {
+        "id": "home_lab",
+        "label": "検査・処置：採血管ラック",
+        "kind": "ui"
+      },
+      {
+        "id": "home_rehab",
+        "label": "ADL・運動：車いす",
+        "kind": "ui"
+      },
+      {
+        "id": "home_nutrition",
+        "label": "栄養・嚥下・疼痛：皿とスプーン",
+        "kind": "ui"
+      }
+    ]
+  },
+  {
+    "id": "SITE-nav-2",
+    "group": "nav",
+    "cells": [
+      {
+        "id": "home_special",
+        "label": "認知症・小児等：乳児",
+        "kind": "ui"
+      },
+      {
+        "id": "quick_pupil",
+        "label": "意識・瞳孔：眼の外観",
+        "kind": "ui"
+      },
+      {
+        "id": "quick_pain",
+        "label": "疼痛：痛みのある表情",
+        "kind": "ui"
+      },
+      {
+        "id": "nav_home",
+        "label": "ホーム：家",
+        "kind": "ui"
+      },
+      {
+        "id": "nav_search",
+        "label": "検索：虫眼鏡",
+        "kind": "ui"
+      },
+      {
+        "id": "nav_cards",
+        "label": "カード：重なった名刺サイズのカード",
+        "kind": "ui"
+      },
+      {
+        "id": "nav_favorites",
+        "label": "お気に入り：星",
+        "kind": "ui"
+      },
+      {
+        "id": "nav_settings",
+        "label": "設定：歯車",
+        "kind": "ui"
+      }
+    ]
+  }
+]

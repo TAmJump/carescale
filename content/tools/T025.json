@@ -34,10 +34,10 @@
         "ja": "年齢別呼吸数 を使う場面（代表イメージ）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T025-S1-2",
@@ -50,10 +50,10 @@
         "ja": "乳児"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T025-S1-3",
@@ -66,10 +66,10 @@
         "ja": "幼児（1〜2歳）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T025-S1-4",
@@ -82,10 +82,10 @@
         "ja": "就学前"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T025-S1-5",
@@ -98,10 +98,10 @@
         "ja": "学童"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T025-S1-6",
@@ -114,10 +114,10 @@
         "ja": "思春期・成人"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T025-S1-7",
@@ -130,10 +130,10 @@
         "ja": "高齢者"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],

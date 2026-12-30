@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "fluid",
-      "frameEmbedded": true,
-      "sha256": "13e6f8d391103b6ebc9654caada73da212d7c198993afa5b47c0b709aea3c74e"
+      "frameEmbedded": false,
+      "sha256": "76cd9616b91b32276fef565c1a896c696eef85d4744cc9222b65033a5f8669cf"
     },
     {
       "id": "fluid_light",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "fluid",
-      "frameEmbedded": true,
-      "sha256": "926f1e17b0a9e352de43a89d34efbc56e21cae769520d0bfd190fbf30fe0c8bc"
+      "frameEmbedded": false,
+      "sha256": "a470a9b13f39e8a0eec7ef52abfaf79846c00f3505e3a94ef5d0bec0adaf3278"
     },
     {
       "id": "fluid_pale",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "fluid",
-      "frameEmbedded": true,
-      "sha256": "e565627d35cf12ade6d2dccb13ea107632f9f6c173b62903a18aa4533a81856a"
+      "frameEmbedded": false,
+      "sha256": "002e03d4fab10e15a7a84a09d9583f5e64345b6cd6fae2aa0c3d1cc20364bcbc"
     },
     {
       "id": "fluid_gold",
@@ -91,8 +91,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "fluid",
-      "frameEmbedded": true,
-      "sha256": "969a70606d4b007d310ef28719029230dd7e8a672cd96c9c0e22913d352c4bd2"
+      "frameEmbedded": false,
+      "sha256": "22ec3cd4dc707713fc3fd5ee3a294c592582809bea52a6623a6b66ada21f8a89"
     },
     {
       "id": "fluid_amber",
@@ -109,8 +109,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "fluid",
-      "frameEmbedded": true,
-      "sha256": "f912ae3587b698d8300c0c142ad9f15ef393672c9b311bf81d4cd03f8271e24e"
+      "frameEmbedded": false,
+      "sha256": "dc53a593c2497998630491464e9c26df58f1ebded87cf9f9442c79a8899983e9"
     },
     {
       "id": "fluid_pink",
@@ -127,8 +127,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "fluid",
-      "frameEmbedded": true,
-      "sha256": "8e590a30002e463fab91377fe77a71ff4a4f7c1046d515b988be5e5df4a042ed"
+      "frameEmbedded": false,
+      "sha256": "bd5e16012f430f6966c8b5bb951e10d5b7a3f58c46112e3e014ea5035a35588f"
     },
     {
       "id": "fluid_brown",
@@ -145,8 +145,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "fluid",
-      "frameEmbedded": true,
-      "sha256": "adb4010ea38ee1792530760e2c5a66cda20d95361966d5ef6aaa3bfb2cbbe3b4"
+      "frameEmbedded": false,
+      "sha256": "86689db9bfa424f3060d90d7b760378541189a1265c161617c996ce21364ec94"
     },
     {
       "id": "fluid_green",
@@ -163,8 +163,24 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "fluid",
-      "frameEmbedded": true,
-      "sha256": "10c05a1deadee4a1e3237ccbc24a5793d6e32aec8fbe10ee2e3dc522a5bca707"
+      "frameEmbedded": false,
+      "sha256": "afce72b234cb22fe01a602470de5ae05582d5f0a2e7b191496bb5a35c0cb903a"
+    },
+    {
+      "id": "item-T016-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T016-S1-1.webp",
+      "alt": {
+        "ja": "尿色・混濁 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "尿色・混濁 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],
@@ -322,5 +338,7 @@
     "approvedAssetIds": []
   },
   "gallery": [],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T016-S1-1"
+  }
 }

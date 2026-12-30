@@ -1,6 +1,6 @@
 import { Link, useNavigate } from "react-router";
 import { useState } from "react";
-import { CATEGORY_LABEL, SHORTCUTS, HOME_ICON } from "@carescale/schema";
+import { CATEGORY_LABEL, SHORTCUTS } from "@carescale/schema";
 import { useContent } from "../lib/content";
 import { settings, useSettings, type RoleSetting } from "../lib/store";
 import { Loading, ToolRow } from "../components/ui";
@@ -48,9 +48,9 @@ export default function Home() {
               {SHORTCUTS.map((sc, i) => {
                 const t = sc.ids.map((id) => tools.find((x) => x.id === id)).find(Boolean);
                 return t ? (
-                  <Link key={sc.key} to={`/tool/${t.id}`} className={"quick-item q" + i}><span>{sc.label}</span><i aria-hidden>›</i></Link>
+                  <Link key={sc.key} to={`/tool/${t.id}`} className={"quick-item q" + i}><img className="line-ico" src={`/img/cat/${sc.icon}.png`} alt="" /><span>{sc.label}</span><i aria-hidden>›</i></Link>
                 ) : (
-                  <div key={sc.key} className={"quick-item q" + i + " is-empty"} aria-disabled><span>{sc.label}</span><small>準備中</small></div>
+                  <div key={sc.key} className={"quick-item q" + i + " is-empty"} aria-disabled><img className="line-ico" src={`/img/cat/${sc.icon}.png`} alt="" /><span>{sc.label}</span><small>準備中</small></div>
                 );
               })}
             </div>
@@ -62,7 +62,7 @@ export default function Home() {
               {Object.entries(CATEGORY_LABEL).map(([id, c]) => (
                 <Link key={id} to={`/category/${id}`} className={"cat-card cat-" + id + (counts[id] ? "" : " is-empty")}>
                   <span className="cat-text"><b>{c.ja}</b><small>{counts[id] ? `${counts[id]}件` : "準備中"}</small></span>
-                  <span className="cat-img"><img src={HOME_ICON[id] ?? `/img/cat/${c.icon}.png`} alt="" /></span>
+                  <span className="cat-img"><img src={`/img/cat/${c.icon}.png`} alt="" /></span>
                 </Link>
               ))}
             </div>

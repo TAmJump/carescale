@@ -38,8 +38,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "emergency",
-      "frameEmbedded": true,
-      "sha256": "926f1c68c75a410f1b61b91dd48c755868d98e39f5784a66b7dcdceed8a50356"
+      "frameEmbedded": false,
+      "sha256": "794c43a3bffe64bb877eeabad34b185f4d8f78606fab20528da93a04b1b054d4"
     },
     {
       "id": "bvm",
@@ -56,8 +56,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "emergency",
-      "frameEmbedded": true,
-      "sha256": "234d9ce722614f3310fca635020b165e036904237343d5d76a4aaf1b649e2b62"
+      "frameEmbedded": false,
+      "sha256": "c245bfcf6c323be73da08b0d3a49e4071c1ec8e99412672ae597bc11eef25fcc"
     },
     {
       "id": "suction",
@@ -74,8 +74,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "emergency",
-      "frameEmbedded": true,
-      "sha256": "9c0bc26f6633c9a3f5d4370583c956cec917a32281f980892f7cc98236f937fb"
+      "frameEmbedded": false,
+      "sha256": "b6794a3ca336df79f9a12f943a07f74c9e5e3051f693b54d82f8e5d98771936c"
     },
     {
       "id": "oxygen_cylinder",
@@ -92,8 +92,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "emergency",
-      "frameEmbedded": true,
-      "sha256": "d73ad837d98f0261085f9e594a7924a5dbe234043f908c22f82f58c8c8d1b925"
+      "frameEmbedded": false,
+      "sha256": "b68da0c7596547bb5a5a16e12c68f6797d644784397cfe2929f443a34ab7a0e8"
     }
   ],
   "referenceIds": [],

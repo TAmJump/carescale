@@ -402,8 +402,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "d4de64eefeb9e2d441114700c4e72b997164a0882e9da8182f33b81c94f068e3"
+      "frameEmbedded": false,
+      "sha256": "757056e518001d03b847aa48ae4a5cfbdf5d2913ac5822cdc182c03a890992db"
     },
     {
       "id": "stand_up",
@@ -420,8 +420,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "4d7c110657cf5d4c6133974742bbab7d78899f005b8b4e3cf64e744409b42817"
+      "frameEmbedded": false,
+      "sha256": "33bdcd4ea50911374c4b000c68f57edde528095fe64b46862a0e7038a32324f2"
     },
     {
       "id": "transfer",
@@ -438,8 +438,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "e2b12143577b8f205f9fc6c1c542501016df4a8aa297000b51084c391d8c62c1"
+      "frameEmbedded": false,
+      "sha256": "ba7940729f300debd1cca483717f2a1c54790a6d3a6e18297f82d8762960c83a"
     },
     {
       "id": "cane_walk",
@@ -456,8 +456,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "fc65a81648998ae635ddcff019b5b44832045aa81f0af1d31129b71963209b5d"
+      "frameEmbedded": false,
+      "sha256": "54b1a01c332ded6c02f66513591af9cf44b81d5de1bee7d7fe41715ec487807c"
     },
     {
       "id": "walker",
@@ -474,8 +474,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "f6053aa7a8ce96c25d6cdf288e06f51bd4f505939ce53bfffb9bfff5e6792170"
+      "frameEmbedded": false,
+      "sha256": "ebbf217064e5140802c745d9c199c88ab79fb55e06a8e6702ebf9b6442bd2ba7"
     },
     {
       "id": "wheelchair",
@@ -492,8 +492,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "e8069b1f261dc31b7731541182e1f03c7ec75f6b2042598bb96368ed435c34f6"
+      "frameEmbedded": false,
+      "sha256": "374b6e17c6c6cd1c20e9447ba98c5f607891cecdb72592cba5e25ffa2bec4744"
     },
     {
       "id": "eat",
@@ -510,8 +510,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "4431533c28686d15171d67d8fa4e293b728cfcdcebf3efc62ab61b5360d95f9f"
+      "frameEmbedded": false,
+      "sha256": "c00998ab940871babfdd3c1c9278c626b8a3df47e2516c7e57732f3c8b9fa035"
     },
     {
       "id": "brush",
@@ -528,8 +528,136 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "120409f169e9741d1e1170daf9dbfad76676ee4d60313e52e52793e893214728"
+      "frameEmbedded": false,
+      "sha256": "d52d31b94c470c2a61ec740617413a47b905fcac9e0d22ec44ae43f8ecfb6937"
+    },
+    {
+      "id": "item-T061-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T061-S1-1.webp",
+      "alt": {
+        "ja": "Barthel Index を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "Barthel Index を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T061-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T061-S1-2.webp",
+      "alt": {
+        "ja": "食事：自立"
+      },
+      "caption": {
+        "ja": "食事：自立"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T061-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T061-S1-3.webp",
+      "alt": {
+        "ja": "食事：部分介助"
+      },
+      "caption": {
+        "ja": "食事：部分介助"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T061-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T061-S1-4.webp",
+      "alt": {
+        "ja": "食事：全介助"
+      },
+      "caption": {
+        "ja": "食事：全介助"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T061-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T061-S1-5.webp",
+      "alt": {
+        "ja": "車椅子からベッドへの移乗：自立"
+      },
+      "caption": {
+        "ja": "車椅子からベッドへの移乗：自立"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T061-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T061-S1-6.webp",
+      "alt": {
+        "ja": "車椅子からベッドへの移乗：軽度の介助・見守り"
+      },
+      "caption": {
+        "ja": "車椅子からベッドへの移乗：軽度の介助・見守り"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T061-S1-7",
+      "kind": "image",
+      "publicPath": "/img/items/T061-S1-7.webp",
+      "alt": {
+        "ja": "車椅子からベッドへの移乗：座ることはできるが移乗は介助"
+      },
+      "caption": {
+        "ja": "車椅子からベッドへの移乗：座ることはできるが移乗は介助"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T061-S1-8",
+      "kind": "image",
+      "publicPath": "/img/items/T061-S1-8.webp",
+      "alt": {
+        "ja": "車椅子からベッドへの移乗：全介助・不可能"
+      },
+      "caption": {
+        "ja": "車椅子からベッドへの移乗：全介助・不可能"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],
@@ -644,5 +772,14 @@
       "position": "after"
     }
   ],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T061-S1-1",
+    "feed=10": "item-T061-S1-2",
+    "feed=5": "item-T061-S1-3",
+    "feed=0": "item-T061-S1-4",
+    "transfer=15": "item-T061-S1-5",
+    "transfer=10": "item-T061-S1-6",
+    "transfer=5": "item-T061-S1-7",
+    "transfer=0": "item-T061-S1-8"
+  }
 }

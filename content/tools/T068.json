@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "062b515a4b197dae5834a7ea027ff7eb8f5a05db69127363b231237259e66a07"
+      "frameEmbedded": false,
+      "sha256": "3835d59dd75cc8c68f80a30cbe1732b534c51d985f5a4181f5021ac5dd972105"
     },
     {
       "id": "lateral",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "4d2e3d09d457e7fbe423b73786c6bac643e2b5648b477840acfcb8eff051353f"
+      "frameEmbedded": false,
+      "sha256": "667b2a3de574ce97ef95c310545fe6185d7c0bac8ad31a668d20b6d43870dd72"
     },
     {
       "id": "prone",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "448f55af46dc8e18c5c28bd96856b92db299cc8f71f934822f8f46304c4737fa"
+      "frameEmbedded": false,
+      "sha256": "4897b7f218c20e9087ff8affd8157fdd1f5df6e3779da345b8d366d5087c789e"
     },
     {
       "id": "raised",
@@ -91,8 +91,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "4429bdbc16ed53f8d8a1921970c941b0f65885e107ed6701965ff0cf1cc05c1b"
+      "frameEmbedded": false,
+      "sha256": "005423358e1fff2739ba9f90a57ddf66697c4b2c3ab26adced04c6db8fcf1aa0"
     },
     {
       "id": "edge_sit",
@@ -109,8 +109,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "a7be1238cf510a1db9476c9c2e13094cab1ab2782708888e9dbcc4a7bb3d5094"
+      "frameEmbedded": false,
+      "sha256": "71ae57fc1987a13a709210440720eae49024928ed641be133b47abcd3c1b582b"
     },
     {
       "id": "stand",
@@ -127,8 +127,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "ae3254a359cb2ec0ef71f157306e89fb56d24fbac1f9e5342204a4030f752d0b"
+      "frameEmbedded": false,
+      "sha256": "19e71e9558e9e22468c37852bd185970c000ee51af12cf5a3df7b3a5f2ea7b2b"
     },
     {
       "id": "walker_pose",
@@ -145,8 +145,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "04d26ceb614f10db7d65855215181619d7315aba4f7bc9bc96e8c0f6e2736938"
+      "frameEmbedded": false,
+      "sha256": "ad43f8b057c1b7a18617025f84ed0a6e896cb826f9bde561c3751447a63abe1b"
     },
     {
       "id": "wheelchair_pose",
@@ -163,8 +163,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "69810bb7e511f6a29e6bf37224500f5adbb788e6306be68871452370feba69d9"
+      "frameEmbedded": false,
+      "sha256": "d645a5bb099ac7725d37bf84a07f2e86608786d8b6b064fb53585ac1ec475af8"
     }
   ],
   "referenceIds": [],

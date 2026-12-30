@@ -38,8 +38,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment2",
-      "frameEmbedded": true,
-      "sha256": "278044493d599ec1a32a920a2ee909b19ab057f8d519cd58bb0b467053f320ce"
+      "frameEmbedded": false,
+      "sha256": "c5ff4b583963c276a4f898452069a4ff027d88f5611aaacc44d2bf054c0f0622"
     },
     {
       "id": "mask",
@@ -56,8 +56,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment2",
-      "frameEmbedded": true,
-      "sha256": "7ad62737fdeb158c107602e87a4582b3ae76793f0671a0c09f970f0f03afbf21"
+      "frameEmbedded": false,
+      "sha256": "a23f7e83c9503b42067ec25dbd8090560376165532ef159f03ae98afab9323bf"
     },
     {
       "id": "shield",
@@ -74,8 +74,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment2",
-      "frameEmbedded": true,
-      "sha256": "2620f45f52f5aae49b71fccdb619765dd88b30c063a304e95034720041ba0a45"
+      "frameEmbedded": false,
+      "sha256": "b91eb7eab986d20d31e1658a75fdaa4e484d372933cd7b2644f3617eccbac0a3"
     },
     {
       "id": "gloves",
@@ -92,8 +92,104 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment2",
-      "frameEmbedded": true,
-      "sha256": "cfd130e2b439f8341e28478cb8a6d3553c326dbd73f4b1a6a0524c58648615fe"
+      "frameEmbedded": false,
+      "sha256": "35d3611d4dd8bc5ab8160e75c364a04f82deb3086f41760c0978685064ae86f2"
+    },
+    {
+      "id": "item-T058-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T058-S1-1.webp",
+      "alt": {
+        "ja": "個人防護具 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "個人防護具 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T058-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T058-S1-2.webp",
+      "alt": {
+        "ja": "1"
+      },
+      "caption": {
+        "ja": "1"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T058-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T058-S1-3.webp",
+      "alt": {
+        "ja": "2"
+      },
+      "caption": {
+        "ja": "2"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T058-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T058-S1-4.webp",
+      "alt": {
+        "ja": "3"
+      },
+      "caption": {
+        "ja": "3"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T058-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T058-S1-5.webp",
+      "alt": {
+        "ja": "4"
+      },
+      "caption": {
+        "ja": "4"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T058-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T058-S1-6.webp",
+      "alt": {
+        "ja": ""
+      },
+      "caption": {
+        "ja": ""
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],
@@ -202,5 +298,12 @@
       "position": "first"
     }
   ],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T058-S1-1",
+    "row0": "item-T058-S1-2",
+    "row1": "item-T058-S1-3",
+    "row2": "item-T058-S1-4",
+    "row3": "item-T058-S1-5",
+    "row4": "item-T058-S1-6"
+  }
 }

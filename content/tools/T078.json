@@ -38,8 +38,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "emergency",
-      "frameEmbedded": true,
-      "sha256": "926f1c68c75a410f1b61b91dd48c755868d98e39f5784a66b7dcdceed8a50356"
+      "frameEmbedded": false,
+      "sha256": "794c43a3bffe64bb877eeabad34b185f4d8f78606fab20528da93a04b1b054d4"
     },
     {
       "id": "bvm",
@@ -56,8 +56,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "emergency",
-      "frameEmbedded": true,
-      "sha256": "234d9ce722614f3310fca635020b165e036904237343d5d76a4aaf1b649e2b62"
+      "frameEmbedded": false,
+      "sha256": "c245bfcf6c323be73da08b0d3a49e4071c1ec8e99412672ae597bc11eef25fcc"
     }
   ],
   "referenceIds": [

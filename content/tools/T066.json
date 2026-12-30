@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "ae3254a359cb2ec0ef71f157306e89fb56d24fbac1f9e5342204a4030f752d0b"
+      "frameEmbedded": false,
+      "sha256": "19e71e9558e9e22468c37852bd185970c000ee51af12cf5a3df7b3a5f2ea7b2b"
     },
     {
       "id": "cane_walk",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "fc65a81648998ae635ddcff019b5b44832045aa81f0af1d31129b71963209b5d"
+      "frameEmbedded": false,
+      "sha256": "54b1a01c332ded6c02f66513591af9cf44b81d5de1bee7d7fe41715ec487807c"
     },
     {
       "id": "walker",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "mobility",
-      "frameEmbedded": true,
-      "sha256": "f6053aa7a8ce96c25d6cdf288e06f51bd4f505939ce53bfffb9bfff5e6792170"
+      "frameEmbedded": false,
+      "sha256": "ebbf217064e5140802c745d9c199c88ab79fb55e06a8e6702ebf9b6442bd2ba7"
     },
     {
       "id": "walker_pose",
@@ -91,8 +91,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "04d26ceb614f10db7d65855215181619d7315aba4f7bc9bc96e8c0f6e2736938"
+      "frameEmbedded": false,
+      "sha256": "ad43f8b057c1b7a18617025f84ed0a6e896cb826f9bde561c3751447a63abe1b"
     }
   ],
   "referenceIds": [],

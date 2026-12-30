@@ -36,8 +36,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "77f4e6d138444ccce706bb9d7dc355702177daa61a8935762ed899a0aa8a3343"
+      "frameEmbedded": false,
+      "sha256": "5a8d695d4479a259badaccb71759a51acc2384d424ff2da9cccff7b92bd4f25d"
     },
     {
       "id": "body_front",
@@ -54,8 +54,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "observation",
-      "frameEmbedded": true,
-      "sha256": "94fb5c42f6140746c7abdc9a099ef7650088ebd493108cbd9a215b132ef5296d"
+      "frameEmbedded": false,
+      "sha256": "ceb6e26fce45718b2d9ef8e43858372456877b88daa1f6e3485bae5a413ce09c"
     }
   ],
   "referenceIds": [],

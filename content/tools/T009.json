@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "woundcare",
-      "frameEmbedded": true,
-      "sha256": "e84329bc3b135616ee4af8658bea3d2620c4590f8dddd20cbd1b51f2100d07cb"
+      "frameEmbedded": false,
+      "sha256": "f63c2a96067ae695ca573079fb70352874d5836131afd2ede805804cc858f728"
     },
     {
       "id": "gauze_spot",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "woundcare",
-      "frameEmbedded": true,
-      "sha256": "054a3bbb1646e9458a392fd2ef2aef690a9dcb6c1b06dc893f71c0cdfae2e90f"
+      "frameEmbedded": false,
+      "sha256": "38195f2bead6c4680582672de4f239f0e76f239e9446a1ccdb3edd406fa0bafd"
     },
     {
       "id": "gauze_large",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "woundcare",
-      "frameEmbedded": true,
-      "sha256": "883974ad827bab81eeff53eb8e3b02a20035787e1009f5b96d22fb7de00892cc"
+      "frameEmbedded": false,
+      "sha256": "91ce36eec71415916f49c424f4d5e11ab46a0deb4914918460d758d155adb70e"
     },
     {
       "id": "gauze_wet",
@@ -91,8 +91,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "woundcare",
-      "frameEmbedded": true,
-      "sha256": "9b60ece0d5ec79cee69ec98820a41a6ee8177c31d3354347f207f127adcaac9e"
+      "frameEmbedded": false,
+      "sha256": "451b82de275b628afef3c5b13b9c8bce8e9102d58a93774f291bf5c9d221e340"
     }
   ],
   "referenceIds": [],

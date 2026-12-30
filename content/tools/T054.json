@@ -96,8 +96,88 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "1adf3bdf4b5f201837f98082bbbea0d33855cf58cee9755cd79bba014b42741d"
+      "frameEmbedded": false,
+      "sha256": "d096357f00a8d8a4ffd7705656eac0b6a562f3fe147dda97fff545fba688bf6f"
+    },
+    {
+      "id": "item-T054-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T054-S1-1.webp",
+      "alt": {
+        "ja": "点滴滴下数計算 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "点滴滴下数計算 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T054-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T054-S1-2.webp",
+      "alt": {
+        "ja": "輸液量"
+      },
+      "caption": {
+        "ja": "輸液量"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T054-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T054-S1-3.webp",
+      "alt": {
+        "ja": "輸液セット（1mLあたり滴数）：20滴/mL（一般用）"
+      },
+      "caption": {
+        "ja": "輸液セット（1mLあたり滴数）：20滴/mL（一般用）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T054-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T054-S1-4.webp",
+      "alt": {
+        "ja": "輸液セット（1mLあたり滴数）：60滴/mL（微量用・小児用）"
+      },
+      "caption": {
+        "ja": "輸液セット（1mLあたり滴数）：60滴/mL（微量用・小児用）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T054-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T054-S1-5.webp",
+      "alt": {
+        "ja": "投与時間"
+      },
+      "caption": {
+        "ja": "投与時間"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],
@@ -197,5 +277,11 @@
       "position": "after"
     }
   ],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T054-S1-1",
+    "vol": "item-T054-S1-2",
+    "dpm=20": "item-T054-S1-3",
+    "dpm=60": "item-T054-S1-4",
+    "min": "item-T054-S1-5"
+  }
 }

@@ -1,3 +1,4 @@
+import hashlib
 # -*- coding: utf-8 -*-
 """
 指示書 v4.0：四角枠イラスト（117点）を各ツールに割り当てる。content_v1.py の後に実行する。
@@ -17,7 +18,7 @@ def asset(aid):
     a = A[aid]
     d = {"id": aid, "kind": "image", "publicPath": f"/img/v4/{aid}.webp", "alt": L(a["alt"]), "caption": L(a["jaLabel"]),
          "isPhoto": False, "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前", "approvalId": None, "clinicalReviewed": False,
-         "group": a["group"], "frameEmbedded": True, "sha256": a.get("sha256")}  # 第2回納品（新画風）は全点が枠入り
+         "group": a["group"], "frameEmbedded": aid.startswith("wound_detail_"), "sha256": hashlib.sha256(open(os.path.join(ROOT, "apps", "web", "public", "img", "v4", f"{aid}.webp"), "rb").read()).hexdigest()}  # 第3回納品は枠・文字なし（白背景）。SITE-wound（創傷の外観）は生成拒否のため旧画像＝枠入りのまま
     if aid.startswith("skin_tone_"):
         n = int(aid.rsplit("_", 1)[1]); d["skinTone"] = str((n - 1) % 4 + 1)
     return d
@@ -35,7 +36,7 @@ STOOL = [f"stool_{i}" for i in range(1, 8)]
 FLUID = ["fluid_clear", "fluid_light", "fluid_pale", "fluid_gold", "fluid_amber", "fluid_pink", "fluid_brown", "fluid_green"]
 POSTURE = ["supine", "lateral", "prone", "raised", "edge_sit", "stand", "walker_pose", "wheelchair_pose"]
 MOBILITY = ["sit", "stand_up", "transfer", "cane_walk", "walker", "wheelchair", "eat", "brush"]
-FOOD = ["regular", "bite_size", "minced", "puree", "pudding", "thick_spoon", "drink"]  # thin_spoon は不適合素材のため停止（作り直し後に戻す）
+FOOD = ["regular", "bite_size", "minced", "puree", "pudding", "thick_spoon", "thin_spoon", "drink"]  # thin_spoon は第3回でスプーン描写に作り直し済み
 NOT_SCALE = "外観の観察例。図だけで判定しないでください。"
 SKIN_NOTE = "肌の色によって発赤・暗色変化の見え方が変わる例。熱感・硬さ・痛み・指押しでの消退も確認してください。"
 
@@ -89,7 +90,7 @@ ASSIGN = {
   "T079": dict(gallery=[G("体格", ["body_female_slender", "body_female_average", "body_female_larger", "body_male_slender", "body_male_average", "body_male_larger"], "見た目で体格を判断せず、身長・体重を測って計算します。", pos="after")]),
   "T081": dict(gallery=[G("食事の例", ["regular", "bite_size", "minced", "puree"], pos="after")]),
   "T082": dict(gallery=[G("食事形態・飲み物の例", FOOD, "外観だけで分類しないでください。")]),
-  "T083": dict(gallery=[G("飲み物・食事動作", ["thick_spoon", "drink", "eat"], pos="after")]),
+  "T083": dict(gallery=[G("飲み物・食事動作", ["thin_spoon", "thick_spoon", "drink", "eat"], pos="after")]),
   "T093": dict(gallery=[G("移動の方法", ["cane_walk", "walker"], pos="after")]),
   "T098": dict(gallery=[G("観察", ["eye"], pos="after")]),
   "T100": dict(gallery=[G("観察・ケア", ["mouth", "brush"], pos="after")]),

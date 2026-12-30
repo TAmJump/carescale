@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "observation",
-      "frameEmbedded": true,
-      "sha256": "303e2ccec6a91c6eca171ed5b08d19aca4113021c6c2cfb0ad92aef85f10477b"
+      "frameEmbedded": false,
+      "sha256": "89fb3ba8ea0b9568970e274794a48868ead01752d67d36186dc0e8f25f8179f3"
     },
     {
       "id": "ankle",
@@ -55,8 +55,88 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "observation",
-      "frameEmbedded": true,
-      "sha256": "f1229bf2b8c42c31f12a1cfb5d8a5bfdfdeab2668cd3a169b6073767c4c5c8de"
+      "frameEmbedded": false,
+      "sha256": "190438af85617a674c4fef93dce4b861ab6617487b3449905b2787c8af0a8220"
+    },
+    {
+      "id": "item-T008-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T008-S1-1.webp",
+      "alt": {
+        "ja": "浮腫・圧痕 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "浮腫・圧痕 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T008-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T008-S1-2.webp",
+      "alt": {
+        "ja": "1+"
+      },
+      "caption": {
+        "ja": "1+"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T008-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T008-S1-3.webp",
+      "alt": {
+        "ja": "2+"
+      },
+      "caption": {
+        "ja": "2+"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T008-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T008-S1-4.webp",
+      "alt": {
+        "ja": "3+"
+      },
+      "caption": {
+        "ja": "3+"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T008-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T008-S1-5.webp",
+      "alt": {
+        "ja": "4+"
+      },
+      "caption": {
+        "ja": "4+"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],
@@ -170,5 +250,11 @@
       "position": "after"
     }
   ],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T008-S1-1",
+    "row0": "item-T008-S1-2",
+    "row1": "item-T008-S1-3",
+    "row2": "item-T008-S1-4",
+    "row3": "item-T008-S1-5"
+  }
 }

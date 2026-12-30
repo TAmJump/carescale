@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "062b515a4b197dae5834a7ea027ff7eb8f5a05db69127363b231237259e66a07"
+      "frameEmbedded": false,
+      "sha256": "3835d59dd75cc8c68f80a30cbe1732b534c51d985f5a4181f5021ac5dd972105"
     },
     {
       "id": "lateral",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "4d2e3d09d457e7fbe423b73786c6bac643e2b5648b477840acfcb8eff051353f"
+      "frameEmbedded": false,
+      "sha256": "667b2a3de574ce97ef95c310545fe6185d7c0bac8ad31a668d20b6d43870dd72"
     },
     {
       "id": "edge_sit",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "posture",
-      "frameEmbedded": true,
-      "sha256": "a7be1238cf510a1db9476c9c2e13094cab1ab2782708888e9dbcc4a7bb3d5094"
+      "frameEmbedded": false,
+      "sha256": "71ae57fc1987a13a709210440720eae49024928ed641be133b47abcd3c1b582b"
     }
   ],
   "referenceIds": [],

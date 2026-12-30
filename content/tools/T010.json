@@ -37,7 +37,7 @@
       "clinicalReviewed": false,
       "group": "wound",
       "frameEmbedded": true,
-      "sha256": "bedbdb8f3acc2baf8acadf4b4d7148b3f7a3ba6384067c94ea3f3dbcdd8d92e4"
+      "sha256": "948e2be62d76bdb114d1c8ed6ea3e31e9297e3338110bb2ee57978c51637afc9"
     },
     {
       "id": "wound_detail_slough",
@@ -55,7 +55,7 @@
       "clinicalReviewed": false,
       "group": "wound",
       "frameEmbedded": true,
-      "sha256": "dd2a880823fc50148aadfd9467cf44634ca4e3650771916ac2556ab0bd0c7707"
+      "sha256": "059ddf16cab2d0672c4444935209b37b81164205f9751cd0297f88b2835f0395"
     },
     {
       "id": "wound_detail_eschar",
@@ -73,7 +73,7 @@
       "clinicalReviewed": false,
       "group": "wound",
       "frameEmbedded": true,
-      "sha256": "28eb60821e79506093417eeb34c2878640d5cd6d37af574f2d02658c8c54d9e7"
+      "sha256": "c8d8e97002c31d91d12881f7bb10c4cbb6deb049e15f19469c90a32172bad458"
     },
     {
       "id": "wound_detail_red_surround",
@@ -91,7 +91,7 @@
       "clinicalReviewed": false,
       "group": "wound",
       "frameEmbedded": true,
-      "sha256": "02f5afc56aed03a540d3ae415204a1373c7e78e8d3b90d905b156553fd365921"
+      "sha256": "ef67c5a4f4aeb5b1f0592f50b346d399c7db17cd3144dbd6baa63a3ddeae32df"
     }
   ],
   "referenceIds": [],

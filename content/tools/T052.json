@@ -36,8 +36,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment2",
-      "frameEmbedded": true,
-      "sha256": "f70b1db155653e05f8ca97705a1d589fd0823943c2ee2faeecd34ff0cdf80997"
+      "frameEmbedded": false,
+      "sha256": "f1f7b9565c10c3d9639b8298e4ebae425db67ddfca78a812bee607c8d6913896"
     },
     {
       "id": "syringe",
@@ -54,8 +54,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "f72bf86b5e02aa36253d80dd1f2dc23bb4c04c0d14f0d82393f6e02676c96d50"
+      "frameEmbedded": false,
+      "sha256": "2fa67f394307ed29da7ca43f8133e4dff7944a8c50b4e6a4e29164a41e9441e7"
     },
     {
       "id": "specimen_cup",
@@ -72,8 +72,120 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment2",
-      "frameEmbedded": true,
-      "sha256": "96fe2c31377694bd51e867f3efc6f8f2f05007184667f3ff1a9d26862f33b492"
+      "frameEmbedded": false,
+      "sha256": "b979974a197a86ea43d21f85e4837029a7f9ee530c5b770ade9a478aa9e25cd5"
+    },
+    {
+      "id": "item-T052-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T052-S1-1.webp",
+      "alt": {
+        "ja": "採血管種類 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "採血管種類 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T052-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T052-S1-2.webp",
+      "alt": {
+        "ja": "血清用（凝固促進剤・分離剤）"
+      },
+      "caption": {
+        "ja": "血清用（凝固促進剤・分離剤）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T052-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T052-S1-3.webp",
+      "alt": {
+        "ja": "クエン酸ナトリウム（3.2%）"
+      },
+      "caption": {
+        "ja": "クエン酸ナトリウム（3.2%）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T052-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T052-S1-4.webp",
+      "alt": {
+        "ja": "EDTA（Ethylenediaminetetraacetic acid：エチレンジアミン四酢酸）"
+      },
+      "caption": {
+        "ja": "EDTA（Ethylenediaminetetraacetic acid：エチレンジアミン四酢酸）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T052-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T052-S1-5.webp",
+      "alt": {
+        "ja": "ヘパリン"
+      },
+      "caption": {
+        "ja": "ヘパリン"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T052-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T052-S1-6.webp",
+      "alt": {
+        "ja": "フッ化ナトリウム（解糖阻止剤）"
+      },
+      "caption": {
+        "ja": "フッ化ナトリウム（解糖阻止剤）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T052-S1-7",
+      "kind": "image",
+      "publicPath": "/img/items/T052-S1-7.webp",
+      "alt": {
+        "ja": "血液培養ボトル（好気・嫌気）"
+      },
+      "caption": {
+        "ja": "血液培養ボトル（好気・嫌気）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [
@@ -189,5 +301,13 @@
       }
     }
   ],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T052-S1-1",
+    "row0": "item-T052-S1-2",
+    "row1": "item-T052-S1-3",
+    "row2": "item-T052-S1-4",
+    "row3": "item-T052-S1-5",
+    "row4": "item-T052-S1-6",
+    "row5": "item-T052-S1-7"
+  }
 }

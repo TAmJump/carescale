@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "fluid",
-      "frameEmbedded": true,
-      "sha256": "969a70606d4b007d310ef28719029230dd7e8a672cd96c9c0e22913d352c4bd2"
+      "frameEmbedded": false,
+      "sha256": "22ec3cd4dc707713fc3fd5ee3a294c592582809bea52a6623a6b66ada21f8a89"
     },
     {
       "id": "fluid_green",
@@ -55,8 +55,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "fluid",
-      "frameEmbedded": true,
-      "sha256": "10c05a1deadee4a1e3237ccbc24a5793d6e32aec8fbe10ee2e3dc522a5bca707"
+      "frameEmbedded": false,
+      "sha256": "afce72b234cb22fe01a602470de5ae05582d5f0a2e7b191496bb5a35c0cb903a"
     },
     {
       "id": "fluid_brown",
@@ -73,8 +73,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "fluid",
-      "frameEmbedded": true,
-      "sha256": "adb4010ea38ee1792530760e2c5a66cda20d95361966d5ef6aaa3bfb2cbbe3b4"
+      "frameEmbedded": false,
+      "sha256": "86689db9bfa424f3060d90d7b760378541189a1265c161617c996ce21364ec94"
     },
     {
       "id": "fluid_pink",
@@ -91,8 +91,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "fluid",
-      "frameEmbedded": true,
-      "sha256": "8e590a30002e463fab91377fe77a71ff4a4f7c1046d515b988be5e5df4a042ed"
+      "frameEmbedded": false,
+      "sha256": "bd5e16012f430f6966c8b5bb951e10d5b7a3f58c46112e3e014ea5035a35588f"
     }
   ],
   "referenceIds": [],

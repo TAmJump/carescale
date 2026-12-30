@@ -121,8 +121,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "body",
-      "frameEmbedded": true,
-      "sha256": "3e2f1054f35acbac96eb40a7e654632158eeeaff285a1a0c94f68e8ff32f032e"
+      "frameEmbedded": false,
+      "sha256": "e8ccf397ee2be2083021e29db612737271a6fd9e789fd3133119f6afc5192194"
     },
     {
       "id": "body_female_average",
@@ -139,8 +139,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "body",
-      "frameEmbedded": true,
-      "sha256": "e538b0ede2419da419614686bb0e25ab197571d9e4ae77e6ad106b11e226a030"
+      "frameEmbedded": false,
+      "sha256": "095c4349e1a3cfca41d47853dfe2d1052d341be5e186146d82ec58821cd2b286"
     },
     {
       "id": "body_female_larger",
@@ -157,8 +157,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "body",
-      "frameEmbedded": true,
-      "sha256": "202d1cf862cbc052aa88616c3380905ab0edb4306e9a1f5ca7863c88cd2d2336"
+      "frameEmbedded": false,
+      "sha256": "84cb5e2144631e55b9faa607d004e014b76d9bfd09cc0616ad5c296b68e941e1"
     },
     {
       "id": "body_male_slender",
@@ -175,8 +175,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "body",
-      "frameEmbedded": true,
-      "sha256": "7107421d8dc6fe6b9190885ba9c221bbe895e9b9196ec76af3f81974acbd782f"
+      "frameEmbedded": false,
+      "sha256": "98470284605fb5449ed59318cccbab0dd8a1901c5a99cf661365f8e9f922acca"
     },
     {
       "id": "body_male_average",
@@ -193,8 +193,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "body",
-      "frameEmbedded": true,
-      "sha256": "3396aede4afcc99735a122ceca054fc292d25143125783597a32b022c01a4f22"
+      "frameEmbedded": false,
+      "sha256": "07145157062f1f3bc633bc119224e86995dfd05da0fa5b8f449720b7f57a5e8f"
     },
     {
       "id": "body_male_larger",
@@ -211,8 +211,56 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "body",
-      "frameEmbedded": true,
-      "sha256": "87ea390df18492471de10301898b0e2f5bc9f9017cb894d4170a4f83ad7502be"
+      "frameEmbedded": false,
+      "sha256": "2f72ed3af2c0533127dd2335dd36f09179b0e3ac34f881c61738f2b0b510fb1c"
+    },
+    {
+      "id": "item-T079-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T079-S1-1.webp",
+      "alt": {
+        "ja": "BMI（Body Mass Index：体格指数） を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "BMI（Body Mass Index：体格指数） を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T079-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T079-S1-2.webp",
+      "alt": {
+        "ja": "体重"
+      },
+      "caption": {
+        "ja": "体重"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T079-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T079-S1-3.webp",
+      "alt": {
+        "ja": "身長"
+      },
+      "caption": {
+        "ja": "身長"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [
@@ -335,7 +383,11 @@
       "ja": "BMIは身長と体重だけから出す目安で、筋肉と脂肪を区別しません。筋肉質の人は高く、筋肉が落ちた高齢者は低く出やすく、浮腫・腹水・妊娠・切断肢があると正しく評価できません。体脂肪率・腹囲・体重の変化・食事量と合わせて判断してください。"
     }
   ],
-  "itemImages": {},
+  "itemImages": {
+    "hero": "item-T079-S1-1",
+    "wt": "item-T079-S1-2",
+    "ht": "item-T079-S1-3"
+  },
   "ageRange": {
     "note": {
       "ja": "成人の判定基準です。小児は成長曲線・肥満度で評価します。"

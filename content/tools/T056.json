@@ -36,8 +36,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "emergency",
-      "frameEmbedded": true,
-      "sha256": "7526b291c50cad8e683771724559322cec4fd89a666292e40fd2c540bea7bbcf"
+      "frameEmbedded": false,
+      "sha256": "ae7f55c3b767c732631859af4489ab21a0ab12eea65e5694270c6744193f7cba"
     },
     {
       "id": "syringe",
@@ -54,8 +54,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "f72bf86b5e02aa36253d80dd1f2dc23bb4c04c0d14f0d82393f6e02676c96d50"
+      "frameEmbedded": false,
+      "sha256": "2fa67f394307ed29da7ca43f8133e4dff7944a8c50b4e6a4e29164a41e9441e7"
     }
   ],
   "referenceIds": [

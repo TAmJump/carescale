@@ -38,8 +38,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "fd695583cb7bab2c739687112b3ede59de6fc48cd4de60d16df3a9a2ac6427a6"
+      "frameEmbedded": false,
+      "sha256": "e8ca795a0a792873a7255b75dfa25dd6e2167ec45efb3ed2dc9643cda79d2ecf"
     },
     {
       "id": "thermometer",
@@ -56,8 +56,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "dbd152b4d7ea52e3ae1a709b1f9e4c308a586024011ee7b9b9d61f8f61964f6f"
+      "frameEmbedded": false,
+      "sha256": "d14bb80c3fbb390c64c7e154f6a78c5cdc8c070b3c169c7190c92f1e6c87f0bb"
     },
     {
       "id": "pulse_ox",
@@ -74,8 +74,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "af4c48b2d11f2b5529da2761906533f0f0abeb28e9577d1eb1544a200cf48c78"
+      "frameEmbedded": false,
+      "sha256": "8c5582bf63d542b41c6d987eab0ea0f118d7d6ce447a90c139539aa68f5f76cf"
     },
     {
       "id": "stethoscope",
@@ -92,8 +92,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "equipment",
-      "frameEmbedded": true,
-      "sha256": "77f4e6d138444ccce706bb9d7dc355702177daa61a8935762ed899a0aa8a3343"
+      "frameEmbedded": false,
+      "sha256": "5a8d695d4479a259badaccb71759a51acc2384d424ff2da9cccff7b92bd4f25d"
     },
     {
       "id": "person_3",
@@ -110,8 +110,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "ab3dec387d570b6d1101a7e0ccbb78fd65b8e6c62dab6e5042eeef0ba5cd9ccf"
+      "frameEmbedded": false,
+      "sha256": "7f1e5f0e8b72bfc14376905aaa663ae6b2ff2d50344930afc21f1da68331fc9b"
     },
     {
       "id": "person_4",
@@ -128,8 +128,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "829047f94286c8172a03b915c5ed73b9dd79334413521cd686f59d3511be22ad"
+      "frameEmbedded": false,
+      "sha256": "9205a3183de22d89529b63016d9ff257f23b454c711a0b6bdbada866a2f41e45"
     },
     {
       "id": "person_5",
@@ -146,8 +146,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "81278cce8db75d243445349eac72700bab7875dc041eeef34ebf6e760c350ac8"
+      "frameEmbedded": false,
+      "sha256": "0e53bb14cbd3cb6ba90f067fc145f0e854c54a069162d3be11247bec121b8924"
     },
     {
       "id": "person_6",
@@ -164,8 +164,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "people",
-      "frameEmbedded": true,
-      "sha256": "3fea3efe8396b297337e5d1f0b30c8f613fffd7b9847278589bade32ab8dfe3e"
+      "frameEmbedded": false,
+      "sha256": "17158cdc9e396f27c4e7fafcc63c83e649c29b6b06dbb6a4867f81856a19ec6f"
     },
     {
       "id": "item-T023-S1-1",
@@ -178,10 +178,10 @@
         "ja": "成人バイタル早見 を使う場面（代表イメージ）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T023-S1-2",
@@ -194,10 +194,10 @@
         "ja": "脈拍"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T023-S1-3",
@@ -210,10 +210,10 @@
         "ja": "呼吸数"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T023-S1-4",
@@ -226,10 +226,10 @@
         "ja": "SpO2（経皮的動脈血酸素飽和度）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T023-S1-5",
@@ -242,10 +242,10 @@
         "ja": "体温（腋窩）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     },
     {
       "id": "item-T023-S1-6",
@@ -258,10 +258,10 @@
         "ja": "血圧（診察室）"
       },
       "isPhoto": false,
-      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
       "approvalId": null,
       "clinicalReviewed": false,
-      "frameEmbedded": true
+      "frameEmbedded": false
     }
   ],
   "referenceIds": [],

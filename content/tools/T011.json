@@ -37,8 +37,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "wound2",
-      "frameEmbedded": true,
-      "sha256": "f02523f7d9aed4c12652aa161b6e33a93f003fdb533f92a98592fb9dcfff7097",
+      "frameEmbedded": false,
+      "sha256": "5d2fea4b14b649cda7cbc001662e433847a70b89236719c48191e36e429d1d90",
       "skinTone": "1"
     },
     {
@@ -56,8 +56,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "wound2",
-      "frameEmbedded": true,
-      "sha256": "2a9fbb03b7074de6cad24351af774b83b4f19ba78241dd04d25cc15725005cc3",
+      "frameEmbedded": false,
+      "sha256": "40371d11358f0760ed06ba3553b05e599dfc9e67beb8f6dd5acdbf33b1372069",
       "skinTone": "2"
     },
     {
@@ -75,8 +75,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "wound2",
-      "frameEmbedded": true,
-      "sha256": "019bf720c4c3b7dec79002d48c7d32064214a121928a93e91ce5a476fab52a60",
+      "frameEmbedded": false,
+      "sha256": "62d8aa27fd395e8b67871d36fabdae38549da1aef34c6a0d734980099b562d82",
       "skinTone": "3"
     },
     {
@@ -94,8 +94,8 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "wound2",
-      "frameEmbedded": true,
-      "sha256": "45090c5fe4796882964436e00a089ca868a9d351e5690c2ca41599274d0857ee",
+      "frameEmbedded": false,
+      "sha256": "1ee5123ee6ddb1d0ad173972bedbb7dd755559e2ba8ff9003f6e4e3a2080fbb7",
       "skinTone": "4"
     }
   ],

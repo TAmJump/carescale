@@ -101,7 +101,120 @@
     ],
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "item-T059-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T059-S1-1.webp",
+      "alt": {
+        "ja": "MMT（Manual Muscle Testing：徒手筋力テスト） を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "MMT（Manual Muscle Testing：徒手筋力テスト） を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T059-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T059-S1-2.webp",
+      "alt": {
+        "ja": "筋力の段階：5（Normal）強い抵抗に抗して全可動域を動かせる"
+      },
+      "caption": {
+        "ja": "筋力の段階：5（Normal）強い抵抗に抗して全可動域を動かせる"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T059-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T059-S1-3.webp",
+      "alt": {
+        "ja": "筋力の段階：4（Good）ある程度の抵抗に抗して動かせる"
+      },
+      "caption": {
+        "ja": "筋力の段階：4（Good）ある程度の抵抗に抗して動かせる"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T059-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T059-S1-4.webp",
+      "alt": {
+        "ja": "筋力の段階：3（Fair）重力に抗して全可動域を動かせる"
+      },
+      "caption": {
+        "ja": "筋力の段階：3（Fair）重力に抗して全可動域を動かせる"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T059-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T059-S1-5.webp",
+      "alt": {
+        "ja": "筋力の段階：2（Poor）重力を除けば全可動域を動かせる"
+      },
+      "caption": {
+        "ja": "筋力の段階：2（Poor）重力を除けば全可動域を動かせる"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T059-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T059-S1-6.webp",
+      "alt": {
+        "ja": "筋力の段階：1（Trace）筋の収縮は見られるが関節は動かない"
+      },
+      "caption": {
+        "ja": "筋力の段階：1（Trace）筋の収縮は見られるが関節は動かない"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    },
+    {
+      "id": "item-T059-S1-7",
+      "kind": "image",
+      "publicPath": "/img/items/T059-S1-7.webp",
+      "alt": {
+        "ja": "筋力の段階：0（Zero）筋の収縮も見られない"
+      },
+      "caption": {
+        "ja": "筋力の段階：0（Zero）筋の収縮も見られない"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 医学イラスト再制作）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": false
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "日本リハビリテーション医学会／原著／利用条件",
   "rights": {
@@ -168,5 +281,13 @@
     "approvedAssetIds": []
   },
   "gallery": [],
-  "itemImages": {}
+  "itemImages": {
+    "hero": "item-T059-S1-1",
+    "mmt=5": "item-T059-S1-2",
+    "mmt=4": "item-T059-S1-3",
+    "mmt=3": "item-T059-S1-4",
+    "mmt=2": "item-T059-S1-5",
+    "mmt=1": "item-T059-S1-6",
+    "mmt=0": "item-T059-S1-7"
+  }
 }
