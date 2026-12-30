@@ -48,6 +48,30 @@ NEW = {
      ["O型", "○", "○", "○", "○"], ["A型", "×", "○", "×", "○"], ["B型", "×", "×", "○", "○"], ["AB型", "×", "×", "×", "○"]],
      note="血漿は赤血球と逆で、AB型の血漿が全ての型に輸血できます。RhDは血漿では原則問題になりません。血小板は原則ABO同型。RhD陰性の方、特に妊娠の可能性のある方にはRhD陰性の製剤が望ましい（施設の手順に従う）。")),
 }
+def sec(h, body, table=None):
+    d = {"heading": L(h), "body": [L(x) for x in body]}
+    if table: d["table"] = table
+    return d
+ABO_TABLE = tbl(["受ける人", "血漿にある抗体", "受けられる赤血球"], [
+    ["O型", "抗A・抗B", "O型だけ"], ["A型", "抗B", "A型・O型"], ["B型", "抗A", "B型・O型"], ["AB型", "なし", "全ての型"]])
+S_BASIC = sec("抗原と抗体", [
+    "赤血球の表面にあるのが「抗原」（目印）、血漿の中にあるのが「抗体」（その目印を攻撃するもの）。",
+    "受ける人の血漿に、入ってくる赤血球の抗原を攻撃する抗体があると、赤血球が壊される（溶血性の輸血副作用）。命に関わる。"])
+S_RBC = sec("赤血球輸血の考え方", [
+    "受ける人の「抗体」が、入れる赤血球の「抗原」を攻撃しないかで決まる。",
+    "O型の赤血球にはA抗原もB抗原もないので、誰の抗体にも攻撃されない。全ての型に輸血できる。",
+    "AB型の人は抗Aも抗Bも持っていないので、全ての型の赤血球を受けられる。"], ABO_TABLE)
+S_PLASMA = sec("血漿輸血は向きが逆", [
+    "血漿製剤では、入れる側の「抗体」が、受ける人の赤血球の「抗原」を攻撃する。",
+    "抗体を持たないAB型の血漿は全ての型に輸血できる。抗A・抗Bを持つO型の血漿はO型の人だけ。"])
+S_RH = sec("RhDは少し違う", [
+    "RhD陰性の人は、もともとは抗D抗体を持っていない。",
+    "陽性の血液が入ったり、陽性の赤ちゃんを妊娠したりすると抗D抗体ができ、2回目以降に強く攻撃するようになる。だから陰性の人には陰性の血液を使う。陽性の人は陰性の血液も受けられる。"])
+S_BOMBAY = sec("ボンベイ型が特別な理由", [
+    "誰でも持っているH抗原（A・B抗原の土台）がなく、H抗原への抗体を持っている。",
+    "O型の赤血球にもH抗原があるため、O型も含めて普通の血液を全て攻撃する。同じボンベイ型の血液しか輸血できない。"])
+EXPLAIN = {"T102": [S_BASIC, S_RBC, S_PLASMA, S_RH, S_BOMBAY], "T103": [S_BASIC, S_RBC, S_RH], "T104": [S_BASIC, S_PLASMA, sec("血小板", ["血小板製剤も原則はABO同型。RhD陰性の方、特に妊娠の可能性のある方には、抗D抗体ができないようRhD陰性の製剤が望ましい（施設の手順に従う）。"])]}
+
 for tid, d in NEW.items():
     t = copy.deepcopy(base)
     t.update({"id": tid, "slug": d["slug"], "title": L(d["title"]), "summary": L(d["summary"]), "aliases": d["aliases"],
@@ -58,5 +82,6 @@ for tid, d in NEW.items():
     t["ledger"] = {**t.get("ledger", {}), "holder": "JCCLS／日本赤十字社 輸血情報／施設の輸血手順" if tid != "T101" else "JCCLS", "status": "原典・権利未確認", "links": [], "action": "原典・版の照合と監修"}
     t["referenceIds"] = []; t["quickView"]["referenceIds"] = []
     t.pop("ageRange", None)
+    t["explainer"] = EXPLAIN.get(tid, [])
     json.dump(t, open(os.path.join(TOOLS, f"{tid}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 print("added", list(NEW))

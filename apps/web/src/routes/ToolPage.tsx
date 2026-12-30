@@ -6,6 +6,7 @@ import { FLAGS } from "../lib/flags";
 import { FavButton, Level, Loading, PageHead } from "../components/ui";
 import QuickView from "../components/QuickView";
 import Gallery from "../components/Gallery";
+import Explainer from "../components/Explainer";
 import TargetPicker, { AgeNotice } from "../components/TargetPicker";
 import { canPrint } from "@carescale/schema";
 import { settings, useSettings } from "../lib/store";
@@ -80,6 +81,7 @@ export default function ToolPage() {
           {tool.target && <> ／ 対象 {tool.target.ja}</>}
         </p>
       </section>
+      <Explainer tool={tool} />
       {tool.cautions.map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}
       <Gallery tool={tool} position="after" />
 

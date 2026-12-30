@@ -54,6 +54,18 @@ export default function ToolScreen() {
         {tool.quickView?.type === "placeholder" && <T small muted>正式な図版は承認後に収録します。※画面イメージで、分類基準の表示例ではありません。</T>}
         <T small muted>版 {tool.standardEdition ?? tool.contentVersion} ／ 出典 {refs.length ? refs.map((r) => r.title.split("｜")[0]).filter((x, i, a) => a.indexOf(x) === i).join("、") : tool.status === "demo" ? "なし（架空データ）" : "照合中"} ／ 監修 {tool.clinicalReview.status === "approved" ? tool.clinicalReview.reviewedAt : "未監修"}</T>
       </Card>
+      {tool.explainer?.length ? (
+        <Card>
+          <T b muted>しくみ</T>
+          {tool.explainer.map((x, i) => (
+            <View key={i} style={{ gap: 4, paddingTop: i ? 10 : 0, borderTopWidth: i ? 1 : 0, borderTopColor: C.line }}>
+              <T b>{x.heading.ja}</T>
+              {x.body.map((b, j) => <T key={j}>{b.ja}</T>)}
+              {x.table && x.table.rows.map((r, k) => <T key={"r" + k} small>{x.table!.columns.map((c, m) => `${c.ja}：${r[m] ?? ""}`).join("　")}</T>)}
+            </View>
+          ))}
+        </Card>
+      ) : null}
       <Gallery tool={tool} position="after" />
       {tool.permissions.measureLocal && <Btn title="大きさを測る（試作）" onPress={() => router.push(`/tool/${tool.id}/measure`)} />}
       {tool.printCard?.enabled && <Btn title="カードを作る・印刷（Web版で開く）" onPress={() => Linking.openURL("https://care.115en.com/cards")} />}

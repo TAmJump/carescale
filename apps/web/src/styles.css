@@ -439,3 +439,8 @@ small.formal { display: block; color: var(--ink); opacity: .72; font-size: 13px;
 .result-extras { grid-template-columns: 1fr; gap: 0; }
 .result-extras dt { font-size: 13px; color: var(--muted); margin-top: 4px; }
 .result-extras dd { font-size: 16px; white-space: nowrap; }
+
+.explainer-sec + .explainer-sec { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
+.explainer h3 { font-size: 17px; margin: 0 0 6px; }
+.explainer p { margin: 0 0 6px; font-size: 16px; line-height: 1.7; }
+.explainer .tablewrap { margin-top: 8px; }

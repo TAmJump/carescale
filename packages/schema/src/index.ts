@@ -202,6 +202,8 @@ export const Tool = z.object({
   })).default([]),
   // v4.0 対象年齢（対象選択の年齢と照合して注意を出す。保存しない）
   ageRange: z.object({ min: z.number().optional(), max: z.number().optional(), note: Localized }).optional(),
+  // しくみの説明（早見表のすぐ下に、閉じずに表示する）
+  explainer: z.array(z.object({ heading: Localized, body: z.array(Localized).default([]), table: TableBlock.optional() })).default([]),
   sourceVerified: z.boolean().default(false), // 原典・版の照合済み
   regulatoryReview: z.object({ status: z.enum(["pending", "completed", "not_required"]), note: z.string().optional() }).default({ status: "pending" }), // 医療機器該当性の確認
   clinicalReview: z.object({
