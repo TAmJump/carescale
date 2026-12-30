@@ -149,3 +149,15 @@ describe("v4.0 auto suggestion", () => {
     expect(Math.max(...o.map((p) => p.x)) - Math.min(...o.map((p) => p.x))).toBeGreaterThan(55);
   });
 });
+
+describe("BMI extras", () => {
+  it("adds standard weight and normal range for the entered height", async () => {
+    const fs = await import("node:fs");
+    const t = (await import("../packages/schema/src/index")).Tool.parse(JSON.parse(fs.readFileSync("content/tools/T079.json", "utf8")));
+    const { evaluate } = await import("../packages/core/src/index");
+    const r = evaluate(t, { wt: 72, ht: 175 });
+    expect(r.value).toBe(23.5);
+    expect(r.extras?.[0].value).toBe("67.4 kg");
+    expect(r.extras?.[1].value).toBe("56.7〜76.6 kg 未満");
+  });
+});

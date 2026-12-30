@@ -434,3 +434,8 @@ img.framed { border: 2px solid var(--brand); border-radius: 6px; box-sizing: bor
 small.formal { display: block; color: var(--ink); opacity: .72; font-size: 13px; line-height: 1.4; font-weight: 600; }
 .pagehead-t small.formal { font-size: 14px; margin: 2px 0 2px; }
 .pc-formal { display: block; font-size: 5pt; font-weight: 500; line-height: 1.2; color: #555; }
+.result-extras { margin: 6px 0 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; font-size: 14px; }
+.result-extras dd { margin: 0; font-weight: 800; }
+.result-extras { grid-template-columns: 1fr; gap: 0; }
+.result-extras dt { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.result-extras dd { font-size: 16px; white-space: nowrap; }

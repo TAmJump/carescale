@@ -19,6 +19,7 @@ export interface Result {
   missing: string[]; // 未入力の必須項目
   unassessable: string[]; // 測定不能・適用不可の項目
   errors: string[];
+  extras?: { label: string; value: string }[]; // 補足の計算結果（例：BMI の標準体重・普通体重の範囲）
 }
 
 const empty = (): Result => ({ status: "ok", missing: [], unassessable: [], errors: [] });
@@ -175,6 +176,14 @@ export function evaluate(tool: Tool, values: Values): Result {
       r.value = round(x, f.decimals);
       r.unit = f.unit;
       applyBand(r, band(f.bands, r.value));
+      if (f.name === "bmi") {
+        // 入力した身長での標準体重（BMI 22）と普通体重の範囲（BMI 18.5以上25未満）。日本肥満学会の基準
+        const h2 = (a.heightCm / 100) ** 2;
+        r.extras = [
+          { label: "標準体重（BMI 22）", value: `${round(22 * h2, 1)} kg` },
+          { label: "普通体重の範囲（BMI 18.5以上25未満）", value: `${round(18.5 * h2, 1)}〜${round(25 * h2, 1)} kg 未満` },
+        ];
+      }
       return r;
     }
   }

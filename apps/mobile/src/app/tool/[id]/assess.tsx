@@ -114,6 +114,7 @@ export default function Assess() {
               {result.label && <T b style={{ fontSize: 18 }}>{result.label}</T>}
             </View>
             {result.note && <T small>{result.note}</T>}
+            {result.extras?.map((x) => <T key={x.label} small>{x.label}　<T b small>{x.value}</T></T>)}
           </Level>
         ) : result?.status === "incomplete" ? (
           <T muted>未入力：{labels(result.missing)}{"\n"}すべての必須項目が入力されるまで結果は表示しません。</T>

@@ -124,6 +124,7 @@ export default function Assess() {
               {result.label && <b>{result.label}</b>}
             </div>
             {result.note && <p className="small">{result.note}</p>}
+            {result.extras && <dl className="dl result-extras">{result.extras.map((x) => [<dt key={x.label}>{x.label}</dt>, <dd key={x.label + "v"}>{x.value}</dd>])}</dl>}
           </Level>
         ) : result?.status === "incomplete" ? (
           <div className="result-pending"><b>未入力 {result.missing.length}項目</b><span className="result-missing">（{labels(result.missing)}）</span><br /><small>すべて入力すると結果を表示します。</small></div>
