@@ -370,6 +370,408 @@
       "group": "woundcare",
       "frameEmbedded": true,
       "sha256": "a750414a7905c4cc7b0486f9018a482880c04b46bd6bb9abd930bebca6499748"
+    },
+    {
+      "id": "heel_protection",
+      "kind": "image",
+      "publicPath": "/img/v4/heel_protection.webp",
+      "alt": {
+        "ja": "踵保護具"
+      },
+      "caption": {
+        "ja": "踵保護具"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "a750414a7905c4cc7b0486f9018a482880c04b46bd6bb9abd930bebca6499748"
+    },
+    {
+      "id": "item-T003-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S1-1.webp",
+      "alt": {
+        "ja": "ブレーデンスケール を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "ブレーデンスケール を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S1-2.webp",
+      "alt": {
+        "ja": "知覚の認知：1 全く知覚なし"
+      },
+      "caption": {
+        "ja": "知覚の認知：1 全く知覚なし"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S1-3.webp",
+      "alt": {
+        "ja": "知覚の認知：2 重度の障害あり"
+      },
+      "caption": {
+        "ja": "知覚の認知：2 重度の障害あり"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S1-4.webp",
+      "alt": {
+        "ja": "知覚の認知：3 軽度の障害あり"
+      },
+      "caption": {
+        "ja": "知覚の認知：3 軽度の障害あり"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S1-5.webp",
+      "alt": {
+        "ja": "知覚の認知：4 障害なし"
+      },
+      "caption": {
+        "ja": "知覚の認知：4 障害なし"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S1-6.webp",
+      "alt": {
+        "ja": "湿潤：1 常に湿っている"
+      },
+      "caption": {
+        "ja": "湿潤：1 常に湿っている"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S1-7",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S1-7.webp",
+      "alt": {
+        "ja": "湿潤：2 たいてい湿っている"
+      },
+      "caption": {
+        "ja": "湿潤：2 たいてい湿っている"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S1-8",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S1-8.webp",
+      "alt": {
+        "ja": "湿潤：3 時々湿っている"
+      },
+      "caption": {
+        "ja": "湿潤：3 時々湿っている"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S2-1",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S2-1.webp",
+      "alt": {
+        "ja": "湿潤：4 めったに湿っていない"
+      },
+      "caption": {
+        "ja": "湿潤：4 めったに湿っていない"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S2-2",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S2-2.webp",
+      "alt": {
+        "ja": "活動性：1 臥床"
+      },
+      "caption": {
+        "ja": "活動性：1 臥床"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S2-3",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S2-3.webp",
+      "alt": {
+        "ja": "活動性：2 座位可能"
+      },
+      "caption": {
+        "ja": "活動性：2 座位可能"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S2-4",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S2-4.webp",
+      "alt": {
+        "ja": "活動性：3 時々歩行可能"
+      },
+      "caption": {
+        "ja": "活動性：3 時々歩行可能"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S2-5",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S2-5.webp",
+      "alt": {
+        "ja": "活動性：4 歩行可能"
+      },
+      "caption": {
+        "ja": "活動性：4 歩行可能"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S2-6",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S2-6.webp",
+      "alt": {
+        "ja": "可動性：1 全く体動なし"
+      },
+      "caption": {
+        "ja": "可動性：1 全く体動なし"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S2-7",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S2-7.webp",
+      "alt": {
+        "ja": "可動性：2 非常に限られる"
+      },
+      "caption": {
+        "ja": "可動性：2 非常に限られる"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S2-8",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S2-8.webp",
+      "alt": {
+        "ja": "可動性：3 やや限られる"
+      },
+      "caption": {
+        "ja": "可動性：3 やや限られる"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S3-1",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S3-1.webp",
+      "alt": {
+        "ja": "可動性：4 自由に体動する"
+      },
+      "caption": {
+        "ja": "可動性：4 自由に体動する"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S3-2",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S3-2.webp",
+      "alt": {
+        "ja": "栄養状態：1 不良"
+      },
+      "caption": {
+        "ja": "栄養状態：1 不良"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S3-3",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S3-3.webp",
+      "alt": {
+        "ja": "栄養状態：2 やや不良"
+      },
+      "caption": {
+        "ja": "栄養状態：2 やや不良"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S3-4",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S3-4.webp",
+      "alt": {
+        "ja": "栄養状態：3 良好"
+      },
+      "caption": {
+        "ja": "栄養状態：3 良好"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S3-5",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S3-5.webp",
+      "alt": {
+        "ja": "栄養状態：4 非常に良好"
+      },
+      "caption": {
+        "ja": "栄養状態：4 非常に良好"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S3-6",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S3-6.webp",
+      "alt": {
+        "ja": "摩擦とずれ：1 問題あり"
+      },
+      "caption": {
+        "ja": "摩擦とずれ：1 問題あり"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S3-7",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S3-7.webp",
+      "alt": {
+        "ja": "摩擦とずれ：2 潜在的に問題あり"
+      },
+      "caption": {
+        "ja": "摩擦とずれ：2 潜在的に問題あり"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T003-S3-8",
+      "kind": "image",
+      "publicPath": "/img/items/T003-S3-8.webp",
+      "alt": {
+        "ja": "摩擦とずれ：3 問題なし"
+      },
+      "caption": {
+        "ja": "摩擦とずれ：3 問題なし"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
     }
   ],
   "referenceIds": [
@@ -508,5 +910,31 @@
       "ja": "成人が対象です。小児はブレーデンQなど小児用の尺度を使います。"
     },
     "min": 18
+  },
+  "itemImages": {
+    "hero": "item-T003-S1-1",
+    "sensory=1": "item-T003-S1-2",
+    "sensory=2": "item-T003-S1-3",
+    "sensory=3": "item-T003-S1-4",
+    "sensory=4": "item-T003-S1-5",
+    "moisture=1": "item-T003-S1-6",
+    "moisture=2": "item-T003-S1-7",
+    "moisture=3": "item-T003-S1-8",
+    "moisture=4": "item-T003-S2-1",
+    "activity=1": "item-T003-S2-2",
+    "activity=2": "item-T003-S2-3",
+    "activity=3": "item-T003-S2-4",
+    "activity=4": "item-T003-S2-5",
+    "mobility=1": "item-T003-S2-6",
+    "mobility=2": "item-T003-S2-7",
+    "mobility=3": "item-T003-S2-8",
+    "mobility=4": "item-T003-S3-1",
+    "nutrition=1": "item-T003-S3-2",
+    "nutrition=2": "item-T003-S3-3",
+    "nutrition=3": "item-T003-S3-4",
+    "nutrition=4": "item-T003-S3-5",
+    "friction=1": "item-T003-S3-6",
+    "friction=2": "item-T003-S3-7",
+    "friction=3": "item-T003-S3-8"
   }
 }

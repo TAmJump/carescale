@@ -705,6 +705,226 @@
       "group": "people",
       "frameEmbedded": true,
       "sha256": "48ed430325ddb74f022178caf0f3133a028e9f3d59cc6e929a4d027929e27ce9"
+    },
+    {
+      "id": "bp_cuff",
+      "kind": "image",
+      "publicPath": "/img/v4/bp_cuff.webp",
+      "alt": {
+        "ja": "血圧計"
+      },
+      "caption": {
+        "ja": "血圧計"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "fd695583cb7bab2c739687112b3ede59de6fc48cd4de60d16df3a9a2ac6427a6"
+    },
+    {
+      "id": "thermometer",
+      "kind": "image",
+      "publicPath": "/img/v4/thermometer.webp",
+      "alt": {
+        "ja": "体温計"
+      },
+      "caption": {
+        "ja": "体温計"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "dbd152b4d7ea52e3ae1a709b1f9e4c308a586024011ee7b9b9d61f8f61964f6f"
+    },
+    {
+      "id": "pulse_ox",
+      "kind": "image",
+      "publicPath": "/img/v4/pulse_ox.webp",
+      "alt": {
+        "ja": "パルスオキシメータ"
+      },
+      "caption": {
+        "ja": "パルスオキシメータ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "af4c48b2d11f2b5529da2761906533f0f0abeb28e9577d1eb1544a200cf48c78"
+    },
+    {
+      "id": "stethoscope",
+      "kind": "image",
+      "publicPath": "/img/v4/stethoscope.webp",
+      "alt": {
+        "ja": "聴診器"
+      },
+      "caption": {
+        "ja": "聴診器"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "77f4e6d138444ccce706bb9d7dc355702177daa61a8935762ed899a0aa8a3343"
+    },
+    {
+      "id": "person_1",
+      "kind": "image",
+      "publicPath": "/img/v4/person_1.webp",
+      "alt": {
+        "ja": "乳幼児"
+      },
+      "caption": {
+        "ja": "乳幼児"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "people",
+      "frameEmbedded": true,
+      "sha256": "26b02a1b1e6584e7e48f80fe42b11bb869440bf7c21ec3aaaa8366be00fb63ed"
+    },
+    {
+      "id": "person_2",
+      "kind": "image",
+      "publicPath": "/img/v4/person_2.webp",
+      "alt": {
+        "ja": "小児"
+      },
+      "caption": {
+        "ja": "小児"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "people",
+      "frameEmbedded": true,
+      "sha256": "48ed430325ddb74f022178caf0f3133a028e9f3d59cc6e929a4d027929e27ce9"
+    },
+    {
+      "id": "item-T024-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T024-S1-1.webp",
+      "alt": {
+        "ja": "小児バイタル早見 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "小児バイタル早見 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T024-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T024-S1-2.webp",
+      "alt": {
+        "ja": "新生児（〜28日）"
+      },
+      "caption": {
+        "ja": "新生児（〜28日）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T024-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T024-S1-3.webp",
+      "alt": {
+        "ja": "乳児（〜1歳）"
+      },
+      "caption": {
+        "ja": "乳児（〜1歳）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T024-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T024-S1-4.webp",
+      "alt": {
+        "ja": "幼児（1〜2歳）"
+      },
+      "caption": {
+        "ja": "幼児（1〜2歳）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T024-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T024-S1-5.webp",
+      "alt": {
+        "ja": "就学前（3〜5歳）"
+      },
+      "caption": {
+        "ja": "就学前（3〜5歳）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T024-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T024-S1-6.webp",
+      "alt": {
+        "ja": "学童（6〜11歳）"
+      },
+      "caption": {
+        "ja": "学童（6〜11歳）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T024-S1-7",
+      "kind": "image",
+      "publicPath": "/img/items/T024-S1-7.webp",
+      "alt": {
+        "ja": "思春期（12〜15歳）"
+      },
+      "caption": {
+        "ja": "思春期（12〜15歳）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
     }
   ],
   "referenceIds": [],
@@ -852,5 +1072,14 @@
     },
     "min": 0,
     "max": 15
+  },
+  "itemImages": {
+    "hero": "item-T024-S1-1",
+    "row0": "item-T024-S1-2",
+    "row1": "item-T024-S1-3",
+    "row2": "item-T024-S1-4",
+    "row3": "item-T024-S1-5",
+    "row4": "item-T024-S1-6",
+    "row5": "item-T024-S1-7"
   }
 }

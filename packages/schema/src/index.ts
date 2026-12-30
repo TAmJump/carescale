@@ -202,6 +202,8 @@ export const Tool = z.object({
   })).default([]),
   // v4.0 対象年齢（対象選択の年齢と照合して注意を出す。保存しない）
   ageRange: z.object({ min: z.number().optional(), max: z.number().optional(), note: Localized }).optional(),
+  // 項目ごとのイメージ画像。キー：hero／fieldId=value（選択肢）／fieldId（項目）／row{n}（表の行）／ノードID（確認の手順）／point{n}
+  itemImages: z.record(z.string(), z.string()).default({}), // キー → assets[].id
   // しくみの説明（早見表のすぐ下に、閉じずに表示する）
   explainer: z.array(z.object({ heading: Localized, body: z.array(Localized).default([]), table: TableBlock.optional() })).default([]),
   sourceVerified: z.boolean().default(false), // 原典・版の照合済み
@@ -283,6 +285,13 @@ export function canPdf(t: Tool): boolean {
 }
 
 // ホームの頻用ショートカット（v1.1）。先頭から順に、公開済みのツールを開く
+/** 新画風のホーム・ナビ用画像（第2回納品）。カテゴリ → 画像 */
+export const HOME_ICON: Record<string, string> = {
+  skin: "/img/v4/home_skin.webp", excretion: "/img/v4/home_excretion.webp", circulation: "/img/v4/home_circulation.webp",
+  neuro: "/img/v4/home_neuro.webp", lab: "/img/v4/home_lab.webp", emergency: "/img/v4/home_emergency.webp",
+  rehab: "/img/v4/home_rehab.webp", nutrition: "/img/v4/home_nutrition.webp", special: "/img/v4/home_special.webp",
+  pupil: "/img/v4/quick_pupil.webp", pain: "/img/v4/quick_pain.webp",
+};
 export const SHORTCUTS: { key: string; label: string; glyph: string; icon: string; ids: string[] }[] = [
   { key: "pressure", label: "褥瘡", glyph: "▤", icon: "skin", ids: ["T001", "T002", "DEMO-001"] },
   { key: "stool", label: "便の性状", glyph: "◉", icon: "excretion", ids: ["T013", "DEMO-002"] },
@@ -331,4 +340,10 @@ export function splitTitle(title: string): [string, string] {
   const m = title.match(/^(.+?)（(.+)）$/);
   if (m && /[A-Za-z]/.test(m[2]) && !/[（）]/.test(m[1])) return [m[1], m[2]];
   return [title, ""];
+}
+
+/** 項目のイメージ画像（なければ undefined） */
+export function itemImage(tool: Tool, key: string) {
+  const id = tool.itemImages?.[key];
+  return id ? tool.assets.find((a) => a.id === id) : undefined;
 }

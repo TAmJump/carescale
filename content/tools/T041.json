@@ -209,5 +209,6 @@
     "templateVersion": "1",
     "approvedAssetIds": []
   },
-  "gallery": []
+  "gallery": [],
+  "itemImages": {}
 }

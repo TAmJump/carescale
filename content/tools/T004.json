@@ -263,6 +263,200 @@
       "group": "woundcare",
       "frameEmbedded": true,
       "sha256": "a750414a7905c4cc7b0486f9018a482880c04b46bd6bb9abd930bebca6499748"
+    },
+    {
+      "id": "heel_protection",
+      "kind": "image",
+      "publicPath": "/img/v4/heel_protection.webp",
+      "alt": {
+        "ja": "踵保護具"
+      },
+      "caption": {
+        "ja": "踵保護具"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "a750414a7905c4cc7b0486f9018a482880c04b46bd6bb9abd930bebca6499748"
+    },
+    {
+      "id": "item-T004-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T004-S1-1.webp",
+      "alt": {
+        "ja": "OHスケール（大浦・堀田スケール） を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "OHスケール（大浦・堀田スケール） を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T004-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T004-S1-2.webp",
+      "alt": {
+        "ja": "自力体位変換：できる"
+      },
+      "caption": {
+        "ja": "自力体位変換：できる"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T004-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T004-S1-3.webp",
+      "alt": {
+        "ja": "自力体位変換：どちらでもない"
+      },
+      "caption": {
+        "ja": "自力体位変換：どちらでもない"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T004-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T004-S1-4.webp",
+      "alt": {
+        "ja": "自力体位変換：できない"
+      },
+      "caption": {
+        "ja": "自力体位変換：できない"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T004-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T004-S1-5.webp",
+      "alt": {
+        "ja": "病的骨突出（仙骨部）：なし"
+      },
+      "caption": {
+        "ja": "病的骨突出（仙骨部）：なし"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T004-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T004-S1-6.webp",
+      "alt": {
+        "ja": "病的骨突出（仙骨部）：軽度・中等度"
+      },
+      "caption": {
+        "ja": "病的骨突出（仙骨部）：軽度・中等度"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T004-S1-7",
+      "kind": "image",
+      "publicPath": "/img/items/T004-S1-7.webp",
+      "alt": {
+        "ja": "病的骨突出（仙骨部）：高度"
+      },
+      "caption": {
+        "ja": "病的骨突出（仙骨部）：高度"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T004-S1-8",
+      "kind": "image",
+      "publicPath": "/img/items/T004-S1-8.webp",
+      "alt": {
+        "ja": "浮腫：なし"
+      },
+      "caption": {
+        "ja": "浮腫：なし"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T004-S2-1",
+      "kind": "image",
+      "publicPath": "/img/items/T004-S2-1.webp",
+      "alt": {
+        "ja": "浮腫：あり"
+      },
+      "caption": {
+        "ja": "浮腫：あり"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T004-S2-2",
+      "kind": "image",
+      "publicPath": "/img/items/T004-S2-2.webp",
+      "alt": {
+        "ja": "関節拘縮：なし"
+      },
+      "caption": {
+        "ja": "関節拘縮：なし"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T004-S2-3",
+      "kind": "image",
+      "publicPath": "/img/items/T004-S2-3.webp",
+      "alt": {
+        "ja": "関節拘縮：あり"
+      },
+      "caption": {
+        "ja": "関節拘縮：あり"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
     }
   ],
   "referenceIds": [],
@@ -366,5 +560,18 @@
       "skinFilter": false,
       "position": "after"
     }
-  ]
+  ],
+  "itemImages": {
+    "hero": "item-T004-S1-1",
+    "turn=0": "item-T004-S1-2",
+    "turn=1.5": "item-T004-S1-3",
+    "turn=3": "item-T004-S1-4",
+    "bone=0": "item-T004-S1-5",
+    "bone=1.5": "item-T004-S1-6",
+    "bone=3": "item-T004-S1-7",
+    "edema=0": "item-T004-S1-8",
+    "edema=3": "item-T004-S2-1",
+    "contract=0": "item-T004-S2-2",
+    "contract=1": "item-T004-S2-3"
+  }
 }

@@ -1,6 +1,6 @@
 import { Link, useNavigate } from "react-router";
 import { useState } from "react";
-import { CATEGORY_LABEL, SHORTCUTS } from "@carescale/schema";
+import { CATEGORY_LABEL, SHORTCUTS, HOME_ICON } from "@carescale/schema";
 import { useContent } from "../lib/content";
 import { settings, useSettings, type RoleSetting } from "../lib/store";
 import { Loading, ToolRow } from "../components/ui";
@@ -49,11 +49,11 @@ export default function Home() {
                 const t = sc.ids.map((id) => tools.find((x) => x.id === id)).find(Boolean);
                 return t ? (
                   <Link key={sc.key} to={`/tool/${t.id}`} className="tile">
-                    <img className="ticon" src={`/img/cat/${sc.icon}.png`} alt="" /><span>{sc.label}</span>
+                    <img className="ticon" src={HOME_ICON[sc.icon] ?? `/img/cat/${sc.icon}.png`} alt="" /><span>{sc.label}</span>
                   </Link>
                 ) : (
                   <div key={sc.key} className="tile tile-empty" aria-disabled>
-                    <img className="ticon" src={`/img/cat/${sc.icon}.png`} alt="" /><span>{sc.label}</span><small>準備中</small>
+                    <img className="ticon" src={HOME_ICON[sc.icon] ?? `/img/cat/${sc.icon}.png`} alt="" /><span>{sc.label}</span><small>準備中</small>
                   </div>
                 );
               })}
@@ -65,7 +65,7 @@ export default function Home() {
             <div className="tiles">
               {Object.entries(CATEGORY_LABEL).map(([id, c]) => (
                 <Link key={id} to={`/category/${id}`} className={"tile" + (counts[id] ? "" : " tile-empty")}>
-                  <img className="ticon" src={`/img/cat/${c.icon}.png`} alt="" />
+                  <img className="ticon" src={HOME_ICON[id] ?? `/img/cat/${c.icon}.png`} alt="" />
                   <span>{c.ja}</span>
                   <small>{counts[id] ? `${counts[id]}件` : "準備中"}</small>
                 </Link>

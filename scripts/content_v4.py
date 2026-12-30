@@ -17,7 +17,7 @@ def asset(aid):
     a = A[aid]
     d = {"id": aid, "kind": "image", "publicPath": f"/img/v4/{aid}.webp", "alt": L(a["alt"]), "caption": L(a["jaLabel"]),
          "isPhoto": False, "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前", "approvalId": None, "clinicalReviewed": False,
-         "group": a["group"], "frameEmbedded": a.get("frameEmbedded") is not False, "sha256": a.get("sha256")}
+         "group": a["group"], "frameEmbedded": True, "sha256": a.get("sha256")}  # 第2回納品（新画風）は全点が枠入り
     if aid.startswith("skin_tone_"):
         n = int(aid.rsplit("_", 1)[1]); d["skinTone"] = str((n - 1) % 4 + 1)
     return d

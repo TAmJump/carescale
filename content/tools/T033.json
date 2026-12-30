@@ -75,6 +75,102 @@
       "group": "emergency",
       "frameEmbedded": true,
       "sha256": "d73ad837d98f0261085f9e594a7924a5dbe234043f908c22f82f58c8c8d1b925"
+    },
+    {
+      "id": "item-T033-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T033-S1-1.webp",
+      "alt": {
+        "ja": "酸素デバイス比較 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "酸素デバイス比較 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T033-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T033-S1-2.webp",
+      "alt": {
+        "ja": "鼻カニューレ"
+      },
+      "caption": {
+        "ja": "鼻カニューレ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T033-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T033-S1-3.webp",
+      "alt": {
+        "ja": "簡易酸素マスク"
+      },
+      "caption": {
+        "ja": "簡易酸素マスク"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T033-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T033-S1-4.webp",
+      "alt": {
+        "ja": "リザーバー付きマスク"
+      },
+      "caption": {
+        "ja": "リザーバー付きマスク"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T033-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T033-S1-5.webp",
+      "alt": {
+        "ja": "ベンチュリーマスク"
+      },
+      "caption": {
+        "ja": "ベンチュリーマスク"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T033-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T033-S1-6.webp",
+      "alt": {
+        "ja": "高流量鼻カニューレ"
+      },
+      "caption": {
+        "ja": "高流量鼻カニューレ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
     }
   ],
   "referenceIds": [],
@@ -186,5 +282,13 @@
       "skinFilter": false,
       "position": "first"
     }
-  ]
+  ],
+  "itemImages": {
+    "hero": "item-T033-S1-1",
+    "row0": "item-T033-S1-2",
+    "row1": "item-T033-S1-3",
+    "row2": "item-T033-S1-4",
+    "row3": "item-T033-S1-5",
+    "row4": "item-T033-S1-6"
+  }
 }

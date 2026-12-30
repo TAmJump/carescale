@@ -22,7 +22,120 @@
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "item-T025-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T025-S1-1.webp",
+      "alt": {
+        "ja": "年齢別呼吸数 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "年齢別呼吸数 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T025-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T025-S1-2.webp",
+      "alt": {
+        "ja": "乳児"
+      },
+      "caption": {
+        "ja": "乳児"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T025-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T025-S1-3.webp",
+      "alt": {
+        "ja": "幼児（1〜2歳）"
+      },
+      "caption": {
+        "ja": "幼児（1〜2歳）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T025-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T025-S1-4.webp",
+      "alt": {
+        "ja": "就学前"
+      },
+      "caption": {
+        "ja": "就学前"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T025-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T025-S1-5.webp",
+      "alt": {
+        "ja": "学童"
+      },
+      "caption": {
+        "ja": "学童"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T025-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T025-S1-6.webp",
+      "alt": {
+        "ja": "思春期・成人"
+      },
+      "caption": {
+        "ja": "思春期・成人"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T025-S1-7",
+      "kind": "image",
+      "publicPath": "/img/items/T025-S1-7.webp",
+      "alt": {
+        "ja": "高齢者"
+      },
+      "caption": {
+        "ja": "高齢者"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "日本循環器学会／日本呼吸器学会／JRC／原典・施設資料",
   "rights": {
@@ -115,5 +228,14 @@
     "templateVersion": "1",
     "approvedAssetIds": []
   },
-  "gallery": []
+  "gallery": [],
+  "itemImages": {
+    "hero": "item-T025-S1-1",
+    "row0": "item-T025-S1-2",
+    "row1": "item-T025-S1-3",
+    "row2": "item-T025-S1-4",
+    "row3": "item-T025-S1-5",
+    "row4": "item-T025-S1-6",
+    "row5": "item-T025-S1-7"
+  }
 }

@@ -1,6 +1,6 @@
 import { Link, useParams } from "react-router";
 import { useState } from "react";
-import { CATEGORY_LABEL, ROLE_LABEL, type Tool } from "@carescale/schema";
+import { CATEGORY_LABEL, ROLE_LABEL, type Tool, itemImage } from "@carescale/schema";
 import { useTool } from "../lib/content";
 import { FLAGS } from "../lib/flags";
 import { FavButton, Level, Loading, PageHead } from "../components/ui";
@@ -65,6 +65,9 @@ export default function ToolPage() {
       />
       {tool.status === "demo" && <Level level="caution">架空のデモデータです。実際の評価には使用できません。</Level>}
       {tool.status === "review" && <Level level="caution">確認版：医療監修・利用許諾の手続き前の内容です。原典・施設の基準と照らして使ってください。</Level>}
+      {itemImage(tool, "hero") && (
+        <figure className="tool-hero"><img src={itemImage(tool, "hero")!.publicPath} alt={itemImage(tool, "hero")!.alt.ja} /></figure>
+      )}
       {(tool.ageRange || tool.gallery.some((g) => g.skinFilter)) && <TargetPicker skin={tool.gallery.some((g) => g.skinFilter)} />}
       <AgeNotice tool={tool} />
       <Gallery tool={tool} position="first" />

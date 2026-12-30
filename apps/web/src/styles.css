@@ -444,3 +444,19 @@ small.formal { display: block; color: var(--ink); opacity: .72; font-size: 13px;
 .explainer h3 { font-size: 17px; margin: 0 0 6px; }
 .explainer p { margin: 0 0 6px; font-size: 16px; line-height: 1.7; }
 .explainer .tablewrap { margin-top: 8px; }
+
+/* 第2回納品（新画風）：ナビ・設定の画像アイコン、項目ごとのイメージ */
+.tabs a img { width: 26px; height: 26px; object-fit: contain; margin-bottom: 1px; }
+.tabs a:not(.active) img { opacity: .75; }
+.iconbtn-img img { width: 26px; height: 26px; object-fit: contain; }
+.tool-hero { margin: 0; display: flex; justify-content: center; }
+.tool-hero img { width: 100%; max-width: 240px; aspect-ratio: 1 / 1; object-fit: contain; }
+.choice-img { justify-content: flex-start; gap: 12px; }
+.choice-img small { margin-left: auto; }
+.choice-thumb { width: 64px; height: 64px; object-fit: contain; flex: none; }
+.field-img { width: 100%; max-width: 220px; aspect-ratio: 1 / 1; object-fit: contain; display: block; margin: 4px 0 8px; }
+.flow-img { width: 100%; max-width: 240px; aspect-ratio: 1 / 1; object-fit: contain; display: block; margin: 0 auto 8px; }
+.row-thumb { display: block; width: 56px; height: 56px; object-fit: contain; margin-bottom: 4px; }
+.has-thumb { display: flex; align-items: center; gap: 10px; }
+.li-thumb { width: 48px; height: 48px; object-fit: contain; flex: none; }
+.pcard .row-thumb, .pcard .li-thumb { display: none; }

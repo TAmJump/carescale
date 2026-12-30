@@ -253,6 +253,22 @@
       "group": "stool",
       "frameEmbedded": true,
       "sha256": "b0bfc34f7245a28e035912b9bbc6a8123534c2d1ba0fb5bbc8320f17d8a58045"
+    },
+    {
+      "id": "item-T013-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T013-S1-1.webp",
+      "alt": {
+        "ja": "ブリストル便形状スケール を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "ブリストル便形状スケール を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
     }
   ],
   "referenceIds": [
@@ -427,5 +443,8 @@
     "templateVersion": "1",
     "approvedAssetIds": []
   },
-  "gallery": []
+  "gallery": [],
+  "itemImages": {
+    "hero": "item-T013-S1-1"
+  }
 }

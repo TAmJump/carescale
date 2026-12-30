@@ -2,13 +2,15 @@ import { Link, useParams } from "react-router";
 import { useMemo, useState } from "react";
 import { evaluate, NA, UNKNOWN, type Value, type Values } from "@carescale/core";
 import type { Tool } from "@carescale/schema";
+import { itemImage } from "@carescale/schema";
 import { useTool } from "../lib/content";
 import { Level, Loading, PageHead } from "../components/ui";
 import NotFound from "./NotFound";
 
 // 入力・結果はこの画面のメモリ上だけで扱う。URL・ストレージ・送信に出さない。
 
-function FieldInput({ f, v, set }: { f: Tool["fields"][number]; v: Value | undefined; set: (v: Value | undefined) => void }) {
+function FieldInput({ f, v, set, tool }: { f: Tool["fields"][number]; v: Value | undefined; set: (v: Value | undefined) => void; tool: Tool }) {
+  const img = (k: string) => itemImage(tool, k);
   const special = (
     <div className="special">
       {f.unknownAllowed && <button className={"chip" + (v === UNKNOWN ? " on" : "")} aria-pressed={v === UNKNOWN} onClick={() => set(v === UNKNOWN ? undefined : UNKNOWN)}>測定不能</button>}
@@ -21,6 +23,7 @@ function FieldInput({ f, v, set }: { f: Tool["fields"][number]; v: Value | undef
         {f.label.ja}{f.required && <span className="req" aria-label="必須">*</span>}
         {v === undefined && <span className="unset">未評価</span>}
       </legend>
+      {img(f.id) && <img className="field-img" src={img(f.id)!.publicPath} alt="" />}
       {f.help && <p className="small muted">{f.help.ja}</p>}
       {f.type === "enum" && (() => {
         // 数字だけのような短い選択肢（NRS 0〜10 など）のときだけ格子に並べる。長い文言は縦に1行ずつ。
@@ -28,7 +31,8 @@ function FieldInput({ f, v, set }: { f: Tool["fields"][number]; v: Value | undef
         return (
           <div className={"choices" + (short && f.choices!.length > 6 ? " choices-grid" : "")} role="radiogroup" aria-label={f.label.ja}>
             {f.choices!.map((c) => (
-              <button key={String(c.value)} role="radio" aria-checked={v === c.value} className={"choice" + (v === c.value ? " on" : "")} onClick={() => set(v === c.value ? undefined : c.value)}>
+              <button key={String(c.value)} role="radio" aria-checked={v === c.value} className={"choice" + (v === c.value ? " on" : "") + (img(`${f.id}=${c.value}`) ? " choice-img" : "")} onClick={() => set(v === c.value ? undefined : c.value)}>
+                {img(`${f.id}=${c.value}`) && <img className="choice-thumb" src={img(`${f.id}=${c.value}`)!.publicPath} alt="" />}
                 <span>{c.label.ja}</span>
                 {c.score !== undefined && !short && <small>{c.score}点</small>}
               </button>
@@ -71,6 +75,7 @@ function FlowRunner({ tool }: { tool: Tool }) {
         <Level level={node.end.level}><b>{node.end.message.ja}</b></Level>
       ) : (
         <div className="card">
+          {itemImage(tool, node.id) && <img className="flow-img" src={itemImage(tool, node.id)!.publicPath} alt="" />}
           <p className="q">{node.text.ja}</p>
           <div className="choices">{node.options.map((o, i) => <button key={i} className="choice" onClick={() => setPath([...path, o.next])}>{o.label.ja}</button>)}</div>
         </div>
@@ -112,7 +117,7 @@ export default function Assess() {
       {tool.status === "review" && <Level level="caution">確認版（監修前）：結果は原典・施設の基準と照らして確認してください。</Level>}
       {tool.cautions.filter(() => tool.type === "CALC").map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}
       {tool.fields.filter((f) => !f.showIf || values[f.showIf.fieldId] === f.showIf.equals).map((f) => (
-        <FieldInput key={f.id} f={f} v={values[f.id]} set={(v) => setValues((p) => ({ ...p, [f.id]: v }))} />
+        <FieldInput key={f.id} tool={tool} f={f} v={values[f.id]} set={(v) => setValues((p) => ({ ...p, [f.id]: v }))} />
       ))}
 
       <div className="result" aria-live="polite">

@@ -306,7 +306,7 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "wound",
-      "frameEmbedded": false,
+      "frameEmbedded": true,
       "sha256": "bedbdb8f3acc2baf8acadf4b4d7148b3f7a3ba6384067c94ea3f3dbcdd8d92e4"
     },
     {
@@ -324,7 +324,7 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "wound",
-      "frameEmbedded": false,
+      "frameEmbedded": true,
       "sha256": "dd2a880823fc50148aadfd9467cf44634ca4e3650771916ac2556ab0bd0c7707"
     },
     {
@@ -342,7 +342,7 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "wound",
-      "frameEmbedded": false,
+      "frameEmbedded": true,
       "sha256": "28eb60821e79506093417eeb34c2878640d5cd6d37af574f2d02658c8c54d9e7"
     },
     {
@@ -360,7 +360,7 @@
       "approvalId": null,
       "clinicalReviewed": false,
       "group": "wound",
-      "frameEmbedded": false,
+      "frameEmbedded": true,
       "sha256": "02f5afc56aed03a540d3ae415204a1373c7e78e8d3b90d905b156553fd365921"
     }
   ],
@@ -517,5 +517,6 @@
         "ja": "外観の観察例。図だけで判定しないでください。"
       }
     }
-  ]
+  ],
+  "itemImages": {}
 }

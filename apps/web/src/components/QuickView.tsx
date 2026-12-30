@@ -1,4 +1,5 @@
 import type { Tool } from "@carescale/schema";
+import { itemImage } from "@carescale/schema";
 
 // 早見表（v1.1）。入力なしで「パッと見て、比べる」ための表示。
 // compact=true は印刷カード用（文字・余白を詰める）。
@@ -9,7 +10,7 @@ function TableQV({ tool, compact }: { tool: Tool; compact?: boolean }) {
     <div className="tablewrap">
     <table className={"qv-table" + (compact ? " compact" : "")}>
       <thead><tr>{t.columns.map((c, i) => <th key={i} scope="col">{c.ja}</th>)}</tr></thead>
-      <tbody>{t.rows.map((r, i) => <tr key={i}>{r.map((c, j) => (j === 0 ? <th key={j} scope="row">{c}</th> : <td key={j}>{c}</td>))}</tr>)}</tbody>
+      <tbody>{t.rows.map((r, i) => <tr key={i}>{r.map((c, j) => (j === 0 ? <th key={j} scope="row">{itemImage(tool, `row${i}`) && <img className="row-thumb" src={itemImage(tool, `row${i}`)!.publicPath} alt="" />}{c}</th> : <td key={j}>{c}</td>))}</tr>)}</tbody>
     </table>
     </div>
   );
@@ -52,7 +53,7 @@ export default function QuickView({ tool, compact }: { tool: Tool; compact?: boo
           <div key={f.id} className="qv-field">
             <b>{f.label.ja}{f.showIf ? "（該当時）" : ""}</b>
             {f.choices ? (
-              <ul>{f.choices.map((c) => <li key={String(c.value)}>{c.label.ja}{c.score !== undefined && !c.label.ja.startsWith(String(c.score)) && !c.label.ja.startsWith("+" + c.score) ? `（${c.score}点）` : ""}</li>)}</ul>
+              <ul>{f.choices.map((c) => <li key={String(c.value)} className={itemImage(tool, `${f.id}=${c.value}`) ? "has-thumb" : undefined}>{itemImage(tool, `${f.id}=${c.value}`) && <img className="li-thumb" src={itemImage(tool, `${f.id}=${c.value}`)!.publicPath} alt="" />}{c.label.ja}{c.score !== undefined && !c.label.ja.startsWith(String(c.score)) && !c.label.ja.startsWith("+" + c.score) ? `（${c.score}点）` : ""}</li>)}</ul>
             ) : <span className="muted">{f.unit ?? ""}</span>}
           </div>
         ))}
@@ -69,7 +70,7 @@ export default function QuickView({ tool, compact }: { tool: Tool; compact?: boo
     const qs = tool.flow.nodes.filter((n) => !n.end);
     return (
       <ol className="qv-steps qv-flow">
-        {qs.map((n) => <li key={n.id}><span>{n.text.ja}</span></li>)}
+        {qs.map((n) => <li key={n.id} className={itemImage(tool, n.id) ? "has-thumb" : undefined}>{itemImage(tool, n.id) && <img className="li-thumb" src={itemImage(tool, n.id)!.publicPath} alt="" />}<span>{n.text.ja}</span></li>)}
       </ol>
     );
   }

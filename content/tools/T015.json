@@ -21,7 +21,120 @@
     "kind": "none",
     "validated": false
   },
-  "assets": [],
+  "assets": [
+    {
+      "id": "item-T015-S1-1",
+      "kind": "image",
+      "publicPath": "/img/items/T015-S1-1.webp",
+      "alt": {
+        "ja": "便の量・排便評価 を使う場面（代表イメージ）"
+      },
+      "caption": {
+        "ja": "便の量・排便評価 を使う場面（代表イメージ）"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T015-S1-2",
+      "kind": "image",
+      "publicPath": "/img/items/T015-S1-2.webp",
+      "alt": {
+        "ja": "回数"
+      },
+      "caption": {
+        "ja": "回数"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T015-S1-3",
+      "kind": "image",
+      "publicPath": "/img/items/T015-S1-3.webp",
+      "alt": {
+        "ja": "量"
+      },
+      "caption": {
+        "ja": "量"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T015-S1-4",
+      "kind": "image",
+      "publicPath": "/img/items/T015-S1-4.webp",
+      "alt": {
+        "ja": "形状"
+      },
+      "caption": {
+        "ja": "形状"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T015-S1-5",
+      "kind": "image",
+      "publicPath": "/img/items/T015-S1-5.webp",
+      "alt": {
+        "ja": "色・混入物"
+      },
+      "caption": {
+        "ja": "色・混入物"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T015-S1-6",
+      "kind": "image",
+      "publicPath": "/img/items/T015-S1-6.webp",
+      "alt": {
+        "ja": "随伴症状"
+      },
+      "caption": {
+        "ja": "随伴症状"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    },
+    {
+      "id": "item-T015-S1-7",
+      "kind": "image",
+      "publicPath": "/img/items/T015-S1-7.webp",
+      "alt": {
+        "ja": "方法"
+      },
+      "caption": {
+        "ja": "方法"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 新画風）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "frameEmbedded": true
+    }
+  ],
   "referenceIds": [],
   "sourceCandidates": "Bristol原著／消化器・泌尿器関連学会／施設資料",
   "rights": {
@@ -111,5 +224,14 @@
     "templateVersion": "1",
     "approvedAssetIds": []
   },
-  "gallery": []
+  "gallery": [],
+  "itemImages": {
+    "hero": "item-T015-S1-1",
+    "row0": "item-T015-S1-2",
+    "row1": "item-T015-S1-3",
+    "row2": "item-T015-S1-4",
+    "row3": "item-T015-S1-5",
+    "row4": "item-T015-S1-6",
+    "row5": "item-T015-S1-7"
+  }
 }

@@ -4,24 +4,30 @@ import { Pressable, Text, TextInput, View } from "react-native";
 import { Stack, router, useLocalSearchParams } from "expo-router";
 import { evaluate, NA, UNKNOWN, type Value, type Values } from "@carescale/core";
 import type { Tool } from "@carescale/schema";
+import { itemImage } from "@carescale/schema";
+import { Image } from "expo-image";
+import { ASSETS } from "../../../content/assets";
 import { useTool } from "../../../lib/content";
 import { C, R } from "../../../lib/theme";
 import { Btn, Card, Chip, Empty, Level, Screen, T } from "../../../components/ui";
 
 // 入力・結果はこの画面のメモリ上だけ。保存・送信しない。
 
-function Choice({ label, sub, on, onPress, compact }: { label: string; sub?: string; on: boolean; onPress: () => void; compact?: boolean }) {
+function Choice({ label, sub, on, onPress, compact, img }: { label: string; sub?: string; on: boolean; onPress: () => void; compact?: boolean; img?: number }) {
   return (
     <Pressable accessibilityRole="radio" accessibilityState={{ checked: on }} onPress={onPress}
       style={{ minHeight: 52, minWidth: compact ? 52 : undefined, flexGrow: compact ? 1 : undefined, borderWidth: on ? 2 : 1, borderColor: on ? C.red : C.line, backgroundColor: on ? C.redBg : C.white, borderRadius: 12, paddingHorizontal: 14, flexDirection: "row", alignItems: "center", justifyContent: compact ? "center" : "space-between" }}>
-      <Text style={{ fontWeight: "700", fontSize: 16, color: C.ink }}>{label}</Text>
-      {sub && <Text style={{ color: C.muted }}>{sub}</Text>}
+      {img ? <Image source={img} style={{ width: 60, height: 60, marginVertical: 6, marginRight: 10 }} contentFit="contain" /> : null}
+      <Text style={{ fontWeight: "700", fontSize: 16, color: C.ink, flexShrink: 1, flex: compact ? undefined : 1 }}>{label}</Text>
+      {sub && <Text style={{ color: C.muted, marginLeft: 8 }}>{sub}</Text>}
     </Pressable>
   );
 }
 
-function FieldInput({ f, v, set }: { f: Tool["fields"][number]; v: Value | undefined; set: (v: Value | undefined) => void }) {
-  const many = (f.choices?.length ?? 0) > 6;
+function FieldInput({ f, v, set, tool }: { f: Tool["fields"][number]; v: Value | undefined; set: (v: Value | undefined) => void; tool: Tool }) {
+  // 数字だけのような短い選択肢（NRS など）のときだけ横に並べる。長い文言は縦に1行ずつ
+  const many = (f.choices?.length ?? 0) > 6 && (f.choices ?? []).every((c) => c.label.ja.length <= 3);
+  const img = (k: string) => { const a = itemImage(tool, k); return a?.publicPath ? ASSETS[a.publicPath] : undefined; };
   return (
     <View style={{ borderWidth: 1, borderColor: C.line, borderRadius: R, padding: 14, gap: 8 }}>
       <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
@@ -32,7 +38,7 @@ function FieldInput({ f, v, set }: { f: Tool["fields"][number]; v: Value | undef
       {f.help && <T small muted>{f.help.ja}</T>}
       {f.type === "enum" && (
         <View style={many ? { flexDirection: "row", flexWrap: "wrap", gap: 8 } : { gap: 8 }}>
-          {f.choices!.map((c) => <Choice key={String(c.value)} compact={many} label={c.label.ja} sub={!many && c.score !== undefined ? `${c.score}点` : undefined} on={v === c.value} onPress={() => set(v === c.value ? undefined : c.value)} />)}
+          {f.choices!.map((c) => <Choice key={String(c.value)} compact={many} img={img(`${f.id}=${c.value}`)} label={c.label.ja} sub={!many && c.score !== undefined ? `${c.score}点` : undefined} on={v === c.value} onPress={() => set(v === c.value ? undefined : c.value)} />)}
         </View>
       )}
       {f.type === "boolean" && (
@@ -103,7 +109,7 @@ export default function Assess() {
       {tool.status === "demo" && <Level level="caution">架空のデモデータです。</Level>}
       {tool.status === "review" && <Level level="caution">確認版（監修前）：結果は原典・施設の基準と照らして確認してください。</Level>}
       {tool.type === "CALC" && tool.cautions.map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}
-      {tool.fields.filter((f) => !f.showIf || values[f.showIf.fieldId] === f.showIf.equals).map((f) => <FieldInput key={f.id} f={f} v={values[f.id]} set={(v) => setValues((p) => ({ ...p, [f.id]: v }))} />)}
+      {tool.fields.filter((f) => !f.showIf || values[f.showIf.fieldId] === f.showIf.equals).map((f) => <FieldInput key={f.id} tool={tool} f={f} v={values[f.id]} set={(v) => setValues((p) => ({ ...p, [f.id]: v }))} />)}
 
       <Card style={{ borderColor: C.ink }}>
         {result?.status === "ok" ? (
