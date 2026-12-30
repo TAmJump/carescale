@@ -10,6 +10,9 @@ import { ASSETS } from "../content/assets";
 import { CAT } from "../content/cat";
 import { H, List, RoleFilter, Screen, T } from "../components/ui";
 
+const QC = ["#e8577e", "#6b9ac4", "#4caf8e", "#9a7cc9", "#e2a04f", "#5b8bd0"];
+const CATBG: Record<string, string> = { excretion: "#eef5fb", circulation: "#eef8f3", neuro: "#f3eefa", lab: "#fdf3ea", rehab: "#eef3f7", nutrition: "#fdf8ea", special: "#f4f0fb", emergency: "#fdf0f0" };
+
 export default function Home() {
   const { manifest } = useContent();
   const st = useSettings();
@@ -32,27 +35,30 @@ export default function Home() {
       <RoleFilter />
       <H>すぐに確認</H>
       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
-        {SHORTCUTS.map((sc) => {
+        {SHORTCUTS.map((sc, i) => {
           const t = sc.ids.map((id) => manifest.tools.find((x) => x.id === id)).find(Boolean);
           return (
-            <Pressable key={sc.key} disabled={!t} onPress={() => t && router.push(`/tool/${t.id}`)} style={{ width: `${100 / (cols === 4 ? 6 : 3) - 2}%`, flexGrow: 1, minHeight: 88, borderWidth: 1, borderColor: C.line, borderRadius: R, alignItems: "center", justifyContent: "center", padding: 8 }}>
-              <Image source={(HOME_ICON[sc.icon] && ASSETS[HOME_ICON[sc.icon]]) || CAT[sc.icon]} style={{ width: 36, height: 36, opacity: t ? 1 : 0.3 }} contentFit="contain" />
-              <T b style={{ color: t ? C.ink : C.muted, fontSize: 15 }}>{sc.label}</T>
-              {!t && <T small muted>準備中</T>}
+            <Pressable key={sc.key} disabled={!t} onPress={() => t && router.push(`/tool/${t.id}`)} style={{ width: cols >= 3 ? "32%" : "48.5%", minHeight: 52, borderWidth: 1, borderColor: C.line, borderLeftWidth: 4, borderLeftColor: QC[i % QC.length], borderRadius: 12, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: 12, opacity: t ? 1 : 0.5 }}>
+              <T b style={{ fontSize: 15 }}>{sc.label}</T>
+              <Text style={{ color: C.muted, fontSize: 18 }}>{t ? "›" : ""}</Text>
             </Pressable>
           );
         })}
       </View>
-      <H>評価ツール</H>
+      <H>カテゴリから探す</H>
       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 10 }}>
         {Object.entries(CATEGORY_LABEL).map(([id, c]) => {
           const n = visible.filter((t) => t.category === id).length;
           return (
             <Link key={id} href={`/category/${id}`} asChild>
-              <Pressable style={{ width: `${100 / cols - 3}%`, flexGrow: 1, minHeight: 108, borderWidth: 1, borderColor: C.line, borderRadius: R, alignItems: "center", justifyContent: "center", padding: 10, gap: 2 }}>
-                <Image source={(HOME_ICON[id] && ASSETS[HOME_ICON[id]]) || CAT[c.icon]} style={{ width: 40, height: 40, opacity: n ? 1 : 0.3 }} contentFit="contain" />
-                <T b style={{ color: n ? C.ink : C.muted, textAlign: "center" }}>{c.ja}</T>
-                <T small muted>{n ? `${n}件` : "準備中"}</T>
+              <Pressable style={{ width: cols >= 3 ? "32%" : "48.5%", minHeight: 96, borderWidth: 1, borderColor: C.line, borderRadius: 14, flexDirection: "row", alignItems: "center", justifyContent: "space-between", padding: 12, gap: 6, opacity: n ? 1 : 0.5 }}>
+                <View style={{ flex: 1, gap: 2 }}>
+                  <T b style={{ fontSize: 15 }}>{c.ja}</T>
+                  <T small muted>{n ? `${n}件` : "準備中"}</T>
+                </View>
+                <View style={{ width: 68, height: 68, borderRadius: 14, overflow: "hidden", backgroundColor: CATBG[id] ?? "#fdf0f4" }}>
+                  <Image source={(HOME_ICON[id] && ASSETS[HOME_ICON[id]]) || CAT[c.icon]} style={{ width: 68, height: 68, transform: [{ scale: 1.14 }] }} contentFit="cover" />
+                </View>
               </Pressable>
             </Link>
           );

@@ -270,12 +270,12 @@
     "approvedAssetIds": []
   },
   "gallery": [],
+  "itemImages": {},
   "ageRange": {
     "note": {
       "ja": "乳幼児が対象です。年長児・成人はGCSを使ってください。"
     },
     "min": 0,
     "max": 4
-  },
-  "itemImages": {}
+  }
 }

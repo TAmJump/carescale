@@ -61,6 +61,17 @@ export function Level({ level, children }: { level?: "info" | "caution" | "alert
   );
 }
 
+/** 確認版・デモの表示（ベージュの帯ではなく、小さなタグ＋1行） */
+export function StatusNote({ tool, text }: { tool: Tool; text?: string }) {
+  if (tool.status !== "review" && tool.status !== "demo") return null;
+  return (
+    <p className="status-note">
+      <span className="status-tag">{tool.status === "demo" ? "デモ" : "確認版"}</span>
+      {text ?? (tool.status === "demo" ? "架空のデモデータです。実際の評価には使えません。" : "医療監修・利用許諾の手続き前の内容です。原典・施設の基準と照らして使ってください。")}
+    </p>
+  );
+}
+
 export function Loading({ state }: { state: { status: string; error?: string } }) {
   if (state.status === "error") return <div className="empty">{state.error}</div>;
   return <div className="empty">読み込み中…</div>;

@@ -35,7 +35,7 @@ STOOL = [f"stool_{i}" for i in range(1, 8)]
 FLUID = ["fluid_clear", "fluid_light", "fluid_pale", "fluid_gold", "fluid_amber", "fluid_pink", "fluid_brown", "fluid_green"]
 POSTURE = ["supine", "lateral", "prone", "raised", "edge_sit", "stand", "walker_pose", "wheelchair_pose"]
 MOBILITY = ["sit", "stand_up", "transfer", "cane_walk", "walker", "wheelchair", "eat", "brush"]
-FOOD = ["regular", "bite_size", "minced", "puree", "pudding", "thick_spoon", "thin_spoon", "drink"]
+FOOD = ["regular", "bite_size", "minced", "puree", "pudding", "thick_spoon", "drink"]  # thin_spoon は不適合素材のため停止（作り直し後に戻す）
 NOT_SCALE = "外観の観察例。図だけで判定しないでください。"
 SKIN_NOTE = "肌の色によって発赤・暗色変化の見え方が変わる例。熱感・硬さ・痛み・指押しでの消退も確認してください。"
 
@@ -89,7 +89,7 @@ ASSIGN = {
   "T079": dict(gallery=[G("体格", ["body_female_slender", "body_female_average", "body_female_larger", "body_male_slender", "body_male_average", "body_male_larger"], "見た目で体格を判断せず、身長・体重を測って計算します。", pos="after")]),
   "T081": dict(gallery=[G("食事の例", ["regular", "bite_size", "minced", "puree"], pos="after")]),
   "T082": dict(gallery=[G("食事形態・飲み物の例", FOOD, "外観だけで分類しないでください。")]),
-  "T083": dict(gallery=[G("飲み物・食事動作", ["thin_spoon", "thick_spoon", "drink", "eat"], pos="after")]),
+  "T083": dict(gallery=[G("飲み物・食事動作", ["thick_spoon", "drink", "eat"], pos="after")]),
   "T093": dict(gallery=[G("移動の方法", ["cane_walk", "walker"], pos="after")]),
   "T098": dict(gallery=[G("観察", ["eye"], pos="after")]),
   "T100": dict(gallery=[G("観察・ケア", ["mouth", "brush"], pos="after")]),
@@ -131,7 +131,7 @@ for f in sorted(glob.glob(os.path.join(TOOLS, "T*.json"))):
     t = json.load(open(f, encoding="utf-8"))
     tid = t["id"]
     # 旧 v2 画像は外す
-    t["assets"] = [a for a in t.get("assets", []) if not (a.get("publicPath") or "").startswith("/img/draft/")]
+    t["assets"] = [a for a in t.get("assets", []) if not (a.get("publicPath") or "").startswith(("/img/draft/", "/img/v4/"))]
     t["gallery"] = []
     t.pop("ageRange", None)
     t.setdefault("permissions", {})["measureLocal"] = False
@@ -155,6 +155,8 @@ for f in sorted(glob.glob(os.path.join(TOOLS, "T*.json"))):
         mn, mx, note = AGE[tid]
         t["ageRange"] = {"note": L(note), **({"min": mn} if mn is not None else {}), **({"max": mx} if mx is not None else {})}
     t["quickView"] = qv
+    # 便の形：評価の選択肢（タイプ1〜7）にも同じ stool_1〜7 を使う（早見表と評価で同じ画像）
+    t["itemImages"] = {f"type={k}": f"stool_{k}" for k in range(1, 8)} if tid == "T013" else {}
     # 便の型：画像は一般的な形状例。評価の選択肢（原典の型）とは分けて表示する
     if tid == "T013":
         t["limits"] = [L("形だけで病気や原因は判断できない")]

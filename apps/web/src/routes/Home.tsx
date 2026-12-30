@@ -44,30 +44,25 @@ export default function Home() {
         <>
           <section>
             <h2 className="h2">すぐに確認</h2>
-            <div className="tiles tiles-quick">
-              {SHORTCUTS.map((sc) => {
+            <div className="quick-list">
+              {SHORTCUTS.map((sc, i) => {
                 const t = sc.ids.map((id) => tools.find((x) => x.id === id)).find(Boolean);
                 return t ? (
-                  <Link key={sc.key} to={`/tool/${t.id}`} className="tile">
-                    <img className="ticon" src={HOME_ICON[sc.icon] ?? `/img/cat/${sc.icon}.png`} alt="" /><span>{sc.label}</span>
-                  </Link>
+                  <Link key={sc.key} to={`/tool/${t.id}`} className={"quick-item q" + i}><span>{sc.label}</span><i aria-hidden>›</i></Link>
                 ) : (
-                  <div key={sc.key} className="tile tile-empty" aria-disabled>
-                    <img className="ticon" src={HOME_ICON[sc.icon] ?? `/img/cat/${sc.icon}.png`} alt="" /><span>{sc.label}</span><small>準備中</small>
-                  </div>
+                  <div key={sc.key} className={"quick-item q" + i + " is-empty"} aria-disabled><span>{sc.label}</span><small>準備中</small></div>
                 );
               })}
             </div>
             <Link to="/cards" className="btn cardbtn">カードを作る・印刷</Link>
           </section>
           <section>
-            <h2 className="h2">評価ツール</h2>
-            <div className="tiles">
+            <h2 className="h2">カテゴリから探す</h2>
+            <div className="cat-grid">
               {Object.entries(CATEGORY_LABEL).map(([id, c]) => (
-                <Link key={id} to={`/category/${id}`} className={"tile" + (counts[id] ? "" : " tile-empty")}>
-                  <img className="ticon" src={HOME_ICON[id] ?? `/img/cat/${c.icon}.png`} alt="" />
-                  <span>{c.ja}</span>
-                  <small>{counts[id] ? `${counts[id]}件` : "準備中"}</small>
+                <Link key={id} to={`/category/${id}`} className={"cat-card cat-" + id + (counts[id] ? "" : " is-empty")}>
+                  <span className="cat-text"><b>{c.ja}</b><small>{counts[id] ? `${counts[id]}件` : "準備中"}</small></span>
+                  <span className="cat-img"><img src={HOME_ICON[id] ?? `/img/cat/${c.icon}.png`} alt="" /></span>
                 </Link>
               ))}
             </div>

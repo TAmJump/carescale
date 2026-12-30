@@ -162,11 +162,11 @@
     "approvedAssetIds": []
   },
   "gallery": [],
+  "itemImages": {},
   "ageRange": {
     "note": {
       "ja": "成人の参考指標です。小児では基準が異なります。"
     },
     "min": 16
-  },
-  "itemImages": {}
+  }
 }

@@ -12,7 +12,7 @@ n = 0
 for f in sorted(glob.glob(os.path.join(ROOT, "content", "tools", "T*.json"))):
     t = json.load(open(f, encoding="utf-8"))
     t["assets"] = [a for a in t["assets"] if not (a.get("publicPath") or "").startswith("/img/items/")]
-    t["itemImages"] = {}
+    t["itemImages"] = {k: v for k, v in (t.get("itemImages") or {}).items() if not v.startswith("item-")}
     for m in by.get(t["id"], []):
         aid = "item-" + m["imageId"]
         label = m["label"]

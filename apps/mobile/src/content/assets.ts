@@ -178,7 +178,6 @@ export const ASSETS: Record<string, number> = {
   "/img/v4/puree.webp": require("../../assets/content/img/v4/puree.webp"),
   "/img/v4/pudding.webp": require("../../assets/content/img/v4/pudding.webp"),
   "/img/v4/thick_spoon.webp": require("../../assets/content/img/v4/thick_spoon.webp"),
-  "/img/v4/thin_spoon.webp": require("../../assets/content/img/v4/thin_spoon.webp"),
   "/img/v4/drink.webp": require("../../assets/content/img/v4/drink.webp"),
   "/img/v4/feeding_tube.webp": require("../../assets/content/img/v4/feeding_tube.webp"),
   "/img/v4/age_female_child.webp": require("../../assets/content/img/v4/age_female_child.webp"),

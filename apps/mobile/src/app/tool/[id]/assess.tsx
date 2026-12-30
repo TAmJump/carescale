@@ -9,7 +9,7 @@ import { Image } from "expo-image";
 import { ASSETS } from "../../../content/assets";
 import { useTool } from "../../../lib/content";
 import { C, R } from "../../../lib/theme";
-import { Btn, Card, Chip, Empty, Level, Screen, T } from "../../../components/ui";
+import { Btn, Card, Chip, Empty, Level, StatusNote, Screen, T } from "../../../components/ui";
 
 // 入力・結果はこの画面のメモリ上だけ。保存・送信しない。
 
@@ -106,8 +106,7 @@ export default function Assess() {
   return (
     <Screen>
       <Stack.Screen options={{ title: splitTitle(tool.title.ja)[0] }} />
-      {tool.status === "demo" && <Level level="caution">架空のデモデータです。</Level>}
-      {tool.status === "review" && <Level level="caution">確認版（監修前）：結果は原典・施設の基準と照らして確認してください。</Level>}
+      <StatusNote status={tool.status} />
       {tool.type === "CALC" && tool.cautions.map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}
       {tool.fields.filter((f) => !f.showIf || values[f.showIf.fieldId] === f.showIf.equals).map((f) => <FieldInput key={f.id} tool={tool} f={f} v={values[f.id]} set={(v) => setValues((p) => ({ ...p, [f.id]: v }))} />)}
 

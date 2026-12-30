@@ -52,10 +52,21 @@ const LV = {
 export function Level({ level = "info", children }: { level?: "info" | "caution" | "alert"; children: ReactNode }) {
   const l = LV[level];
   return (
-    <View style={[s.level, { backgroundColor: l.bg, borderColor: l.line }]} accessible accessibilityLabel={l.word}>
+    <View style={[s.level, { backgroundColor: C.white, borderColor: C.line, borderLeftWidth: 4, borderLeftColor: l.mark }]} accessible accessibilityLabel={l.word}>
       <View style={[s.mark, { backgroundColor: l.mark }]}><Text style={{ color: C.white, fontWeight: "900", fontSize: 12 }}>{l.ch}</Text></View>
       <View style={{ flex: 1, gap: 4 }}>{typeof children === "string" ? <T>{children}</T> : children}</View>
     </View>
+  );
+}
+
+/** 確認版・デモの表示（色付きの帯ではなく、小さなタグ＋1行） */
+export function StatusNote({ status, text }: { status: string; text?: string }) {
+  if (status !== "review" && status !== "demo") return null;
+  return (
+    <Text style={{ fontSize: 13, lineHeight: 20, color: C.muted }}>
+      <Text style={{ color: C.redD, fontWeight: "800" }}>{status === "demo" ? "［デモ］ " : "［確認版］ "}</Text>
+      {text ?? (status === "demo" ? "架空のデモデータです。実際の評価には使用できません。" : "監修前の内容です。原典・施設の基準と照らして使ってください。")}
+    </Text>
   );
 }
 

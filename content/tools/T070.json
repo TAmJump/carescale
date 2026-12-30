@@ -349,11 +349,11 @@
     "approvedAssetIds": []
   },
   "gallery": [],
+  "itemImages": {},
   "ageRange": {
     "note": {
       "ja": "成人が対象です。"
     },
     "min": 16
-  },
-  "itemImages": {}
+  }
 }

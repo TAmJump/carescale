@@ -152,6 +152,7 @@
     "approvedAssetIds": []
   },
   "gallery": [],
+  "itemImages": {},
   "cautions": [],
   "explainer": [
     {
@@ -257,6 +258,5 @@
         }
       ]
     }
-  ],
-  "itemImages": {}
+  ]
 }

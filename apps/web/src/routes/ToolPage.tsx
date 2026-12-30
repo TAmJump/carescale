@@ -3,7 +3,7 @@ import { useState } from "react";
 import { CATEGORY_LABEL, ROLE_LABEL, type Tool, itemImage } from "@carescale/schema";
 import { useTool } from "../lib/content";
 import { FLAGS } from "../lib/flags";
-import { FavButton, Level, Loading, PageHead } from "../components/ui";
+import { FavButton, Level, Loading, PageHead, StatusNote } from "../components/ui";
 import QuickView from "../components/QuickView";
 import Gallery from "../components/Gallery";
 import Explainer from "../components/Explainer";
@@ -63,11 +63,13 @@ export default function ToolPage() {
         sub={`${CATEGORY_LABEL[tool.category].ja} · ${tool.roles.map((r) => ROLE_LABEL[r]).join("・")}向け · 版 ${tool.standardEdition ?? tool.contentVersion}`}
         right={<FavButton id={tool.id} />}
       />
-      {tool.status === "demo" && <Level level="caution">架空のデモデータです。実際の評価には使用できません。</Level>}
-      {tool.status === "review" && <Level level="caution">確認版：医療監修・利用許諾の手続き前の内容です。原典・施設の基準と照らして使ってください。</Level>}
-      {itemImage(tool, "hero") && (
-        <figure className="tool-hero"><img src={itemImage(tool, "hero")!.publicPath} alt={itemImage(tool, "hero")!.alt.ja} /></figure>
-      )}
+      <div className="tool-intro">
+        <div>
+          <p className="tool-summary">{tool.summary.ja}</p>
+          <StatusNote tool={tool} />
+        </div>
+        {itemImage(tool, "hero") && <span className="framecrop tool-hero-s"><img src={itemImage(tool, "hero")!.publicPath} alt="" /></span>}
+      </div>
       {(tool.ageRange || tool.gallery.some((g) => g.skinFilter)) && <TargetPicker skin={tool.gallery.some((g) => g.skinFilter)} />}
       <AgeNotice tool={tool} />
       <Gallery tool={tool} position="first" />
@@ -84,10 +86,6 @@ export default function ToolPage() {
           {tool.target && <> ／ 対象 {tool.target.ja}</>}
         </p>
       </section>
-      <Explainer tool={tool} />
-      {tool.cautions.map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}
-      <Gallery tool={tool} position="after" />
-
       <div className="qv-actions">
         <button className="btn" aria-expanded={details} onClick={() => setDetails((v) => !v)}>{details ? "詳しい基準を閉じる" : "詳しい基準"}</button>
         {hasInput && (
@@ -103,6 +101,10 @@ export default function ToolPage() {
           </button>
         )}
       </div>
+      <Explainer tool={tool} />
+      {tool.cautions.map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}
+      <Gallery tool={tool} position="after" />
+
 
       {details && <div className="tool-grid">
         <div className="stack">

@@ -445,6 +445,13 @@
   },
   "gallery": [],
   "itemImages": {
+    "type=1": "stool_1",
+    "type=2": "stool_2",
+    "type=3": "stool_3",
+    "type=4": "stool_4",
+    "type=5": "stool_5",
+    "type=6": "stool_6",
+    "type=7": "stool_7",
     "hero": "item-T013-S1-1"
   }
 }
