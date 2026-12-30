@@ -469,9 +469,9 @@ tool("T078", summary=L("成人の一次救命処置（BLS）の流れ"),
 # ========== 栄養・嚥下・疼痛 ==========
 tool("T079", summary=L("BMI（体格指数）を計算する"),
   fields=[num("wt","体重","kg",1,300,0.1),num("ht","身長","cm",50,250,0.1)],
-  formula={"kind":"named","name":"bmi","args":{"weightKg":"wt","heightCm":"ht"},"decimals":1,"unit":"kg/m²","bands":[band(None,18.49,"低体重（18.5未満）","caution"),band(18.5,24.99,"普通体重（18.5以上25未満）"),band(25,29.99,"肥満（1度）","caution"),band(30,34.99,"肥満（2度）","caution"),band(35,39.99,"肥満（3度）","alert"),band(40,None,"肥満（4度）","alert")],"validated":False},
-  observationPoints=[L("計算式：体重（kg）÷ 身長（m）÷ 身長（m）"),L("日本肥満学会の判定基準。高齢者では目標とするBMIの範囲が異なる")],
-  testCases=[tc("22",{"wt":63.6,"ht":170},score=22,label="普通体重（18.5以上25未満）"),tc("17.6",{"wt":45,"ht":160},score=17.6,label="低体重（18.5未満）")])
+  formula={"kind":"named","name":"bmi","args":{"weightKg":"wt","heightCm":"ht"},"decimals":1,"unit":"kg/m²","bands":[band(None,18.49,"低体重（BMI 18.5未満）","caution"),band(18.5,24.99,"普通体重（BMI 18.5以上25未満）"),band(25,29.99,"肥満1度（BMI 25以上30未満）","caution"),band(30,34.99,"肥満2度（BMI 30以上35未満）","caution"),band(35,39.99,"肥満3度（BMI 35以上40未満）","alert"),band(40,None,"肥満4度（BMI 40以上）","alert")],"validated":False},
+  observationPoints=[L("計算式：体重（kg）÷ 身長（m）÷ 身長（m）"),L("（ ）内の数字はBMIの値で、体重（kg）ではない。例：身長175cmで普通体重はおよそ56.7〜76.5kg"),L("日本肥満学会の判定基準。普通体重の範囲（BMI 18.5以上25未満）はWHO（世界保健機関）と同じ。WHOはBMI 25以上を「過体重」、30以上を「肥満」とするが、日本ではBMI 25以上を「肥満」とする"),L("高齢者では目標とするBMIの範囲が異なる")],
+  testCases=[tc("22",{"wt":63.6,"ht":170},score=22,label="普通体重（BMI 18.5以上25未満）"),tc("17.6",{"wt":45,"ht":160},score=17.6,label="低体重（BMI 18.5未満）")])
 tool("T080", summary=L("高齢者の栄養状態を6項目でスクリーニングする（MNA-SF）。14点満点"),
   fields=[enum("A","A 過去3か月で食欲不振・消化器の問題・そしゃく/嚥下困難などで食事量が減った",[("0","著しい減少",0),("1","中等度の減少",1),("2","減少なし",2)]),
           enum("B","B 過去3か月の体重の減少",[("0","3kg以上の減少",0),("1","分からない",1),("2","1〜3kgの減少",2),("3","減少なし",3)]),
