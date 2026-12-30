@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "MMSE"
+    "ja": "MMSE（Mini-Mental State Examination：ミニメンタルステート検査）"
   },
   "summary": {
     "ja": "認知機能の評価（MMSE）。11領域・30点満点"

@@ -5,7 +5,7 @@
   "type": "FLOW",
   "status": "review",
   "title": {
-    "ja": "ABCDE観察"
+    "ja": "ABCDE（Airway・Breathing・Circulation・Dysfunction of CNS・Exposure：気道・呼吸・循環・中枢神経・全身）観察"
   },
   "summary": {
     "ja": "ABCDEの順に系統的に観察する"
@@ -22,6 +22,78 @@
     "validated": false
   },
   "assets": [
+    {
+      "id": "pulse_ox",
+      "kind": "image",
+      "publicPath": "/img/v4/pulse_ox.webp",
+      "alt": {
+        "ja": "パルスオキシメータ"
+      },
+      "caption": {
+        "ja": "パルスオキシメータ"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "af4c48b2d11f2b5529da2761906533f0f0abeb28e9577d1eb1544a200cf48c78"
+    },
+    {
+      "id": "bp_cuff",
+      "kind": "image",
+      "publicPath": "/img/v4/bp_cuff.webp",
+      "alt": {
+        "ja": "血圧計"
+      },
+      "caption": {
+        "ja": "血圧計"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "fd695583cb7bab2c739687112b3ede59de6fc48cd4de60d16df3a9a2ac6427a6"
+    },
+    {
+      "id": "oxygen_mask",
+      "kind": "image",
+      "publicPath": "/img/v4/oxygen_mask.webp",
+      "alt": {
+        "ja": "酸素マスク"
+      },
+      "caption": {
+        "ja": "酸素マスク"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "equipment",
+      "frameEmbedded": true,
+      "sha256": "139b778ca3ec35fe2b568df9b5c324f45ce5fd394044118be898870ac5e94b0c"
+    },
+    {
+      "id": "penlight",
+      "kind": "image",
+      "publicPath": "/img/v4/penlight.webp",
+      "alt": {
+        "ja": "ペンライト"
+      },
+      "caption": {
+        "ja": "ペンライト"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "emergency",
+      "frameEmbedded": true,
+      "sha256": "ec328c989a2a0f6084534feb6e71d14c7e01e634896e87a6095c033b7905fd23"
+    },
     {
       "id": "pulse_ox",
       "kind": "image",
@@ -291,7 +363,7 @@
       {
         "id": "b",
         "text": {
-          "ja": "B（呼吸）：呼吸数・SpO2・呼吸の仕方に異常は？"
+          "ja": "B（呼吸）：呼吸数・SpO2（経皮的動脈血酸素飽和度）・呼吸の仕方に異常は？"
         },
         "options": [
           {
@@ -311,7 +383,7 @@
       {
         "id": "c",
         "text": {
-          "ja": "C（循環）：脈拍・血圧・皮膚の冷感・CRT・出血に異常は？"
+          "ja": "C（循環）：脈拍・血圧・皮膚の冷感・CRT（Capillary Refill Time：毛細血管再充満時間）・出血に異常は？"
         },
         "options": [
           {

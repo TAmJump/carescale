@@ -1,3 +1,4 @@
+import { splitTitle } from "@carescale/schema";
 import { Link, useParams } from "react-router";
 import { useCallback, useEffect, useRef, useState, type PointerEvent as RPE } from "react";
 import { measureWound, outlineFromMask, quadFromMask, regionGrow, type Pt, type RGBAImage } from "@carescale/core";
@@ -127,7 +128,7 @@ export default function Measure() {
 
   return (
     <div className="stack measure">
-      <PageHead title="大きさを測る（試作）" sub={tool.title.ja} />
+      <PageHead title="大きさを測る（試作）" sub={splitTitle(tool.title.ja)[0]} />
       <Level level="caution">
         <b>推定・要確認。</b>校正マーカーと、あなたが確認した輪郭から平面上の大きさを推定します。曲面・深さ・ポケットは測れません。
         記録には定規などの実測を使い、施設の手順に従ってください。画像も結果も保存しません。

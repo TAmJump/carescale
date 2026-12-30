@@ -22,16 +22,20 @@ function FieldInput({ f, v, set }: { f: Tool["fields"][number]; v: Value | undef
         {v === undefined && <span className="unset">未評価</span>}
       </legend>
       {f.help && <p className="small muted">{f.help.ja}</p>}
-      {f.type === "enum" && (
-        <div className={"choices" + ((f.choices?.length ?? 0) > 6 ? " choices-grid" : "")} role="radiogroup" aria-label={f.label.ja}>
-          {f.choices!.map((c) => (
-            <button key={String(c.value)} role="radio" aria-checked={v === c.value} className={"choice" + (v === c.value ? " on" : "")} onClick={() => set(v === c.value ? undefined : c.value)}>
-              <span>{c.label.ja}</span>
-              {c.score !== undefined && (f.choices!.length <= 6) && <small>{c.score}点</small>}
-            </button>
-          ))}
-        </div>
-      )}
+      {f.type === "enum" && (() => {
+        // 数字だけのような短い選択肢（NRS 0〜10 など）のときだけ格子に並べる。長い文言は縦に1行ずつ。
+        const short = f.choices!.every((c) => c.label.ja.length <= 3);
+        return (
+          <div className={"choices" + (short && f.choices!.length > 6 ? " choices-grid" : "")} role="radiogroup" aria-label={f.label.ja}>
+            {f.choices!.map((c) => (
+              <button key={String(c.value)} role="radio" aria-checked={v === c.value} className={"choice" + (v === c.value ? " on" : "")} onClick={() => set(v === c.value ? undefined : c.value)}>
+                <span>{c.label.ja}</span>
+                {c.score !== undefined && !short && <small>{c.score}点</small>}
+              </button>
+            ))}
+          </div>
+        );
+      })()}
       {f.type === "boolean" && (
         <div className="choices" role="radiogroup" aria-label={f.label.ja}>
           {[true, false].map((b) => (
@@ -122,18 +126,18 @@ export default function Assess() {
             {result.note && <p className="small">{result.note}</p>}
           </Level>
         ) : result?.status === "incomplete" ? (
-          <div className="result-pending">未入力：{labels(result.missing)}<br /><small>すべての必須項目が入力されるまで結果は表示しません。</small></div>
+          <div className="result-pending"><b>未入力 {result.missing.length}項目</b><span className="result-missing">（{labels(result.missing)}）</span><br /><small>すべて入力すると結果を表示します。</small></div>
         ) : result?.status === "not_assessable" ? (
           <Level level="caution"><b>評価不能の項目があります</b><br />{labels(result.unassessable)}<br /><small>測定不能・適用不可を0点として扱うことはしません。合計点は表示しません。</small></Level>
         ) : result?.status === "invalid" ? (
           <Level level="alert">{result.errors.join(" / ")}</Level>
         ) : null}
-        <div className="row">
-          <button className="btn" onClick={() => setValues({})}>リセット</button>
-          <Link className="btn btn-ghost" to={`/tool/${tool.id}`}>基準に戻る</Link>
-        </div>
-        <p className="small muted">結果は保存されません。画面を離れると消えます。</p>
       </div>
+      <div className="row">
+        <button className="btn" onClick={() => setValues({})}>リセット</button>
+        <Link className="btn btn-ghost" to={`/tool/${tool.id}`}>基準に戻る</Link>
+      </div>
+      <p className="small muted">結果は保存されません。画面を離れると消えます。</p>
     </div>
   );
 }

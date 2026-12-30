@@ -148,7 +148,7 @@
   },
   "cautions": [
     {
-      "ja": "酸素投与中は火気厳禁。CO2がたまりやすい方（COPDなど）は指示された目標SpO2を守ってください。"
+      "ja": "酸素投与中は火気厳禁。CO2がたまりやすい方（COPD（Chronic Obstructive Pulmonary Disease：慢性閉塞性肺疾患）など）は指示された目標SpO2（経皮的動脈血酸素飽和度）を守ってください。"
     }
   ],
   "observationPoints": [],

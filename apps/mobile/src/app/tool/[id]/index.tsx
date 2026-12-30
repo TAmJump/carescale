@@ -3,7 +3,7 @@ import { Modal, Pressable, ScrollView, Text, View, useWindowDimensions } from "r
 import { Image } from "expo-image";
 import { Stack, router, useLocalSearchParams } from "expo-router";
 import { useAudioPlayer, useAudioPlayerStatus } from "expo-audio";
-import { CATEGORY_LABEL, ROLE_LABEL, type Tool } from "@carescale/schema";
+import { CATEGORY_LABEL, ROLE_LABEL, type Tool, splitTitle } from "@carescale/schema";
 import { useTool } from "../../../lib/content";
 import { ASSETS } from "../../../content/assets";
 import { C } from "../../../lib/theme";
@@ -40,7 +40,8 @@ export default function ToolScreen() {
 
   return (
     <Screen>
-      <Stack.Screen options={{ title: tool.title.ja, headerRight: () => <FavButton id={tool.id} /> }} />
+      <Stack.Screen options={{ title: splitTitle(tool.title.ja)[0], headerRight: () => <FavButton id={tool.id} /> }} />
+      {splitTitle(tool.title.ja)[1] ? <T small style={{ opacity: 0.75 }}>{splitTitle(tool.title.ja)[1]}</T> : null}
       <T small muted>{CATEGORY_LABEL[tool.category].ja} · {tool.roles.map((r) => ROLE_LABEL[r]).join("・")}向け · 版 {tool.standardEdition ?? tool.contentVersion}</T>
       {tool.status === "demo" && <Level level="caution">架空のデモデータです。実際の評価には使用できません。</Level>}
       {tool.status === "review" && <Level level="caution">確認版：医療監修・利用許諾の手続き前の内容です。原典・施設の基準と照らして使ってください。</Level>}

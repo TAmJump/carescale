@@ -415,3 +415,22 @@ img.framed { border: 2px solid var(--brand); border-radius: 6px; box-sizing: bor
 .measure-mm label { display: inline-flex; align-items: center; gap: 4px; font-size: 14px; }
 .measure-mm input { width: 72px; min-height: 40px; border: 1px solid var(--line); border-radius: 8px; padding: 0 8px; }
 .measure-out dd { font-weight: 800; font-size: 18px; }
+
+/* 評価画面：下に固定する結果欄は小さく（画面の1/3を超えない） */
+.result { max-height: 34vh; overflow: auto; padding: 10px 12px; gap: 6px; }
+.result-pending { font-size: 14px; line-height: 1.5; }
+.result-pending b { color: var(--ink); }
+.result-missing { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+.choice span { min-width: 0; overflow-wrap: anywhere; }
+
+/* 列の多い表：スマホでは列幅を確保して表の中だけ横スクロール（文字を縦に潰さない） */
+.tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.tablewrap th, .tablewrap td { min-width: 5.5em; }
+.tablewrap th:first-child, .tablewrap td:first-child { min-width: 6.5em; }
+.pcard .tablewrap { overflow: visible; }
+.pcard .tablewrap th, .pcard .tablewrap td { min-width: 0; }
+
+/* 正式名称（略語の元の名前）はタイトルの下に小さく */
+small.formal { display: block; color: var(--ink); opacity: .72; font-size: 13px; line-height: 1.4; font-weight: 600; }
+.pagehead-t small.formal { font-size: 14px; margin: 2px 0 2px; }
+.pc-formal { display: block; font-size: 5pt; font-weight: 500; line-height: 1.2; color: #555; }

@@ -8,7 +8,7 @@
     "ja": "高齢者口腔観察"
   },
   "summary": {
-    "ja": "高齢者の口腔の状態を8項目で評価する（OHAT-J）。0〜16点"
+    "ja": "高齢者の口腔の状態を8項目で評価する（OHAT-J：Oral Health Assessment Tool 日本語版）。0〜16点"
   },
   "roles": [
     "care",

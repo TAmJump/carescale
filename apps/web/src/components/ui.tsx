@@ -1,6 +1,6 @@
 import { Link, useNavigate } from "react-router";
 import type { Tool } from "@carescale/schema";
-import { CATEGORY_LABEL, ROLE_LABEL } from "@carescale/schema";
+import { CATEGORY_LABEL, ROLE_LABEL, TYPE_LABEL, splitTitle } from "@carescale/schema";
 import type { ReactNode } from "react";
 import { settings, useSettings } from "../lib/store";
 
@@ -9,10 +9,11 @@ export function ToolRow({ tool }: { tool: Tool }) {
     <Link to={`/tool/${tool.id}`} className="toolrow">
       <span className="toolrow-glyph" aria-hidden><img src={`/img/cat/${tool.icon ?? CATEGORY_LABEL[tool.category].icon}.png`} alt="" /></span>
       <span className="toolrow-body">
-        <b>{tool.title.ja}</b>
+        <b>{splitTitle(tool.title.ja)[0]}</b>
+        {splitTitle(tool.title.ja)[1] && <small className="formal">{splitTitle(tool.title.ja)[1]}</small>}
         <small>{tool.summary.ja}</small>
         <span className="toolrow-meta">
-          <span className="type">{tool.type}</span>
+          <span className="type">{TYPE_LABEL[tool.type]}</span>
           {tool.roles.map((r) => <span key={r} className="role">{ROLE_LABEL[r]}</span>)}
         </span>
       </span>
@@ -29,7 +30,8 @@ export function PageHead({ title, sub, right, back = true }: { title: string; su
         <button className="iconbtn" onClick={() => (history.length > 1 ? nav(-1) : nav("/"))} aria-label="戻る">‹</button>
       )}
       <div className="pagehead-t">
-        <h1>{title}</h1>
+        <h1>{splitTitle(title)[0]}</h1>
+        {splitTitle(title)[1] && <small className="formal">{splitTitle(title)[1]}</small>}
         {sub && <small>{sub}</small>}
       </div>
       {right}

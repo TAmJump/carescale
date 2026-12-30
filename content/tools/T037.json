@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "AVPU"
+    "ja": "AVPU（Alert・Voice・Pain・Unresponsive）"
   },
   "summary": {
     "ja": "4段階で意識を素早く確認する（AVPU）"

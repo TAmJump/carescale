@@ -1,3 +1,4 @@
+import { splitTitle } from "@carescale/schema";
 import { Link, useNavigate, useParams } from "react-router";
 import { useCallback, useEffect, useRef, useState, type PointerEvent as RPE } from "react";
 import { useTool } from "../lib/content";
@@ -137,7 +138,7 @@ export default function Compare() {
 
   return (
     <div className="stack compare">
-      <PageHead title="画像比較" sub={tool.title.ja} right={<button className="iconbtn" onClick={finish} aria-label="写真を破棄して終了">×</button>} />
+      <PageHead title="画像比較" sub={splitTitle(tool.title.ja)[0]} right={<button className="iconbtn" onClick={finish} aria-label="写真を破棄して終了">×</button>} />
       <p className="hint">写真はこの画面の中だけで使い、保存・送信しません。</p>
       {err && <Level level="caution">{err}</Level>}
 

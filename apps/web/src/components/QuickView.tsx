@@ -6,10 +6,12 @@ import type { Tool } from "@carescale/schema";
 function TableQV({ tool, compact }: { tool: Tool; compact?: boolean }) {
   const t = tool.table!;
   return (
+    <div className="tablewrap">
     <table className={"qv-table" + (compact ? " compact" : "")}>
       <thead><tr>{t.columns.map((c, i) => <th key={i} scope="col">{c.ja}</th>)}</tr></thead>
       <tbody>{t.rows.map((r, i) => <tr key={i}>{r.map((c, j) => (j === 0 ? <th key={j} scope="row">{c}</th> : <td key={j}>{c}</td>))}</tr>)}</tbody>
     </table>
+    </div>
   );
 }
 

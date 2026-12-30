@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "NEWS2"
+    "ja": "NEWS2（National Early Warning Score 2：早期警告スコア第2版）"
   },
   "summary": {
     "ja": "6つの生理学的指標で急変リスクを点数化する（NEWS2）"
@@ -67,7 +67,7 @@
     {
       "id": "scale",
       "label": {
-        "ja": "SpO2の評価に使うスケール"
+        "ja": "SpO2（経皮的動脈血酸素飽和度）の評価に使うスケール"
       },
       "type": "enum",
       "required": true,
@@ -329,7 +329,7 @@
     {
       "id": "cons",
       "label": {
-        "ja": "意識（ACVPU）"
+        "ja": "意識（ACVPU：Alert・Confusion・Voice・Pain・Unresponsive）"
       },
       "type": "enum",
       "required": true,

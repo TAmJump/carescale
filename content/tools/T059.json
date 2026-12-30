@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "MMT"
+    "ja": "MMT（Manual Muscle Testing：徒手筋力テスト）"
   },
   "summary": {
     "ja": "徒手筋力テスト（MMT）の段階"

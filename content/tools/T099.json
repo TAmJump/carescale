@@ -8,7 +8,7 @@
     "ja": "小児意識評価参照"
   },
   "summary": {
-    "ja": "乳幼児の意識レベル（乳幼児用GCS）"
+    "ja": "乳幼児の意識レベル（乳幼児用GCS（Glasgow Coma Scale：グラスゴー・コーマ・スケール））"
   },
   "roles": [
     "nurse",
@@ -244,7 +244,7 @@
   "icon": "pediatric",
   "cautions": [
     {
-      "ja": "年齢により使用する尺度が異なります（乳児用JCSなど）。施設で使う尺度を確認してください。"
+      "ja": "年齢により使用する尺度が異なります（乳児用JCS（Japan Coma Scale：ジャパン・コーマ・スケール）など）。施設で使う尺度を確認してください。"
     }
   ],
   "observationPoints": [],

@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "IADL"
+    "ja": "IADL（Instrumental Activities of Daily Living：手段的日常生活動作）"
   },
   "summary": {
     "ja": "手段的日常生活動作（IADL）を8項目で評価する（Lawtonの尺度）。各項目 自立1点"

@@ -7,6 +7,8 @@ export type Localized = z.infer<typeof Localized>;
 
 export const Role = z.enum(["care", "nurse", "ems"]); // 介護・看護・救急（表示対象の分類。業務権限の許可ではない）
 export const ToolType = z.enum(["VISUAL", "CHOICE", "CALC", "TABLE", "AUDIO", "FLOW"]);
+/** 画面に出す種類名（英語の内部名は出さない） */
+export const TYPE_LABEL: Record<z.infer<typeof ToolType>, string> = { VISUAL: "図で確認", CHOICE: "評価・点数", CALC: "計算", TABLE: "早見表", AUDIO: "音で確認", FLOW: "確認の手順" };
 export const ToolStatus = z.enum(["draft", "demo", "review", "published", "retired"]); // review＝内容入力済み・監修/許諾前の確認版
 export const Category = z.enum([
   "skin", "excretion", "circulation", "neuro", "lab", "rehab", "emergency", "nutrition", "special",
@@ -320,4 +322,11 @@ export function paperPrintable(p: PaperModel, deviceOk: boolean): { ok: boolean;
   if (p.QAStatus === "pending") return { ok: false, reason: "実機試験が済んでいないため、本印刷はまだできません。" };
   if (p.QAStatus === "device" && !deviceOk) return { ok: false, reason: "先に普通紙で試し刷りし、寸法を確認してください。" };
   return { ok: true };
+}
+
+/** 「DESIGN-R 2020（Depth・…：褥瘡状態評価スケール）」→ ["DESIGN-R 2020", "Depth・…：褥瘡状態評価スケール"]。正式名称が無ければ [title, ""] */
+export function splitTitle(title: string): [string, string] {
+  const m = title.match(/^(.+?)（(.+)）$/);
+  if (m && /[A-Za-z]/.test(m[2]) && !/[（）]/.test(m[1])) return [m[1], m[2]];
+  return [title, ""];
 }

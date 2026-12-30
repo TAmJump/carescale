@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "JCS"
+    "ja": "JCS（Japan Coma Scale：ジャパン・コーマ・スケール）"
   },
   "summary": {
     "ja": "日本で広く使われる意識レベルの評価（JCS：3-3-9度方式）"

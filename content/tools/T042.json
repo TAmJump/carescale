@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "NIHSS"
+    "ja": "NIHSS（National Institutes of Health Stroke Scale：米国国立衛生研究所 脳卒中スケール）"
   },
   "summary": {
     "ja": "脳卒中の神経症状の重さを15項目で評価する（NIHSS）。0〜42点"

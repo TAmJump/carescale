@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "RASS"
+    "ja": "RASS（Richmond Agitation-Sedation Scale：リッチモンド興奮・鎮静スケール）"
   },
   "summary": {
     "ja": "鎮静・興奮の程度（RASS）。+4〜−5の10段階"

@@ -5,10 +5,10 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "ACVPU"
+    "ja": "ACVPU（Alert・Confusion・Voice・Pain・Unresponsive）"
   },
   "summary": {
-    "ja": "AVPUに「新たな混乱（C）」を加えた意識の確認（NEWS2で使用）"
+    "ja": "AVPU（Alert・Voice・Pain・Unresponsive）に「新たな混乱（C）」を加えた意識の確認（NEWS2（National Early Warning Score 2：早期警告スコア第2版）で使用）"
   },
   "roles": [
     "nurse",

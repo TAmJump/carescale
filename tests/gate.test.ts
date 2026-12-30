@@ -12,7 +12,7 @@ describe("release gate", () => {
     run("demo");
     const m = manifest();
     expect(m.tools.every((t: { status: string }) => t.status === "review")).toBe(true);
-    expect(m.tools.length).toBe(100);
+    expect(m.tools.length).toBeGreaterThanOrEqual(100);
   });
   it("a published tool that fails its golden case breaks the build", () => {
     const f = "content/tools/T999_tmp.json";

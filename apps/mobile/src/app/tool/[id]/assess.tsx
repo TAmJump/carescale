@@ -1,3 +1,4 @@
+import { splitTitle } from "@carescale/schema";
 import { useMemo, useState } from "react";
 import { Pressable, Text, TextInput, View } from "react-native";
 import { Stack, router, useLocalSearchParams } from "expo-router";
@@ -87,7 +88,7 @@ export default function Assess() {
   if (tool.type === "FLOW" && tool.flow) {
     return (
       <Screen>
-        <Stack.Screen options={{ title: tool.title.ja }} />
+        <Stack.Screen options={{ title: splitTitle(tool.title.ja)[0] }} />
         {tool.cautions.map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}
         <FlowRunner tool={tool} />
       </Screen>
@@ -98,7 +99,7 @@ export default function Assess() {
 
   return (
     <Screen>
-      <Stack.Screen options={{ title: tool.title.ja }} />
+      <Stack.Screen options={{ title: splitTitle(tool.title.ja)[0] }} />
       {tool.status === "demo" && <Level level="caution">架空のデモデータです。</Level>}
       {tool.status === "review" && <Level level="caution">確認版（監修前）：結果は原典・施設の基準と照らして確認してください。</Level>}
       {tool.type === "CALC" && tool.cautions.map((c, i) => <Level key={i} level="caution">{c.ja}</Level>)}

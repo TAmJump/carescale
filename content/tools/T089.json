@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "CAM"
+    "ja": "CAM（Confusion Assessment Method：せん妄評価法）"
   },
   "summary": {
     "ja": "せん妄のスクリーニング（CAM）。4つの特徴の組み合わせで判定する"

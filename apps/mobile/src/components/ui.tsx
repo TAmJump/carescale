@@ -2,7 +2,7 @@ import { Pressable, ScrollView, StyleSheet, Text, View, type ViewStyle, type Sty
 import { Link, router } from "expo-router";
 import type { ReactNode } from "react";
 import type { Tool } from "@carescale/schema";
-import { CATEGORY_LABEL, ROLE_LABEL } from "@carescale/schema";
+import { CATEGORY_LABEL, ROLE_LABEL, TYPE_LABEL, splitTitle } from "@carescale/schema";
 import { C, R } from "../lib/theme";
 import { Image } from "expo-image";
 import { CAT } from "../content/cat";
@@ -87,10 +87,11 @@ export function ToolRow({ tool, last }: { tool: Tool; last?: boolean }) {
       <Pressable style={StyleSheet.flatten([s.row, last && { borderBottomWidth: 0 }])} accessibilityRole="link">
         <View style={s.glyph}><Image source={CAT[tool.icon ?? CATEGORY_LABEL[tool.category].icon]} style={{ width: 28, height: 28 }} contentFit="contain" /></View>
         <View style={{ flex: 1, gap: 2 }}>
-          <T b>{tool.title.ja}</T>
+          <T b>{splitTitle(tool.title.ja)[0]}</T>
+          {splitTitle(tool.title.ja)[1] ? <T small style={{ color: C.ink, opacity: 0.72 }}>{splitTitle(tool.title.ja)[1]}</T> : null}
           <T small muted>{tool.summary.ja}</T>
           <View style={{ flexDirection: "row", gap: 4, marginTop: 2, flexWrap: "wrap" }}>
-            <Text style={s.meta}>{tool.type}</Text>
+            <Text style={s.meta}>{TYPE_LABEL[tool.type]}</Text>
             {tool.roles.map((r) => <Text key={r} style={[s.meta, { backgroundColor: C.surface }]}>{ROLE_LABEL[r]}</Text>)}
           </View>
         </View>

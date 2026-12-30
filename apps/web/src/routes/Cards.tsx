@@ -1,6 +1,6 @@
 import { Link, useNavigate, useSearchParams } from "react-router";
 import { useEffect, useState } from "react";
-import { canPdf, canPrint, paperPrintable, type PaperModel, type Tool } from "@carescale/schema";
+import { canPdf, canPrint, paperPrintable, type PaperModel, type Tool, splitTitle } from "@carescale/schema";
 import { useContent } from "../lib/content";
 import { settings, useSettings } from "../lib/store";
 import { printer, usePrinter } from "../lib/printer";
@@ -201,7 +201,7 @@ export function PrintCard({ tool, size }: { tool: Tool; size: Size }) {
     <article className={"pcard pcard-" + size}>
       <header>
         <span className="pc-brand">s<b>やるゼ！</b></span>
-        <h3>{tool.title.ja.replace(/^デモ｜/, "")}</h3>
+        <h3>{splitTitle(tool.title.ja)[0]}{splitTitle(tool.title.ja)[1] && <small className="pc-formal">{splitTitle(tool.title.ja)[1]}</small>}</h3>
         {tool.status === "demo" && <span className="pc-demo">DEMO</span>}
         {tool.status === "review" && <span className="pc-demo">確認版</span>}
       </header>

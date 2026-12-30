@@ -5,7 +5,7 @@
   "type": "FLOW",
   "status": "review",
   "title": {
-    "ja": "FAST"
+    "ja": "FAST（Face・Arm・Speech・Time）"
   },
   "summary": {
     "ja": "脳卒中を疑うサインの確認（FAST）"
@@ -139,7 +139,7 @@
         "end": {
           "level": "info",
           "message": {
-            "ja": "FASTのサインはありません。めまい・視覚の異常があればBE-FASTも確認してください。"
+            "ja": "FASTのサインはありません。めまい・視覚の異常があればBE-FAST（Balance・Eyes・Face・Arm・Speech・Time）も確認してください。"
           }
         }
       }

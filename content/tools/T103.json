@@ -1,0 +1,206 @@
+{
+  "id": "T103",
+  "slug": "rbc-compatibility",
+  "category": "lab",
+  "type": "TABLE",
+  "status": "review",
+  "title": {
+    "ja": "赤血球輸血の適合（ABO式・RhD）",
+    "en": "赤血球輸血の適合（ABO式・RhD）"
+  },
+  "summary": {
+    "ja": "受血者の血液型ごとに、輸血できる赤血球製剤の血液型（○）を示す早見表"
+  },
+  "roles": [
+    "nurse",
+    "ems"
+  ],
+  "aliases": [
+    "輸血",
+    "適合",
+    "赤血球製剤",
+    "RBC",
+    "異型適合"
+  ],
+  "contentVersion": "1.0-review",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "JCCLS／採血関連ガイドライン／PMDA／機器添付文書",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false,
+    "measureLocal": false
+  },
+  "testCases": [],
+  "ledger": {
+    "status": "原典・権利未確認",
+    "holder": "JCCLS／日本赤十字社 輸血情報／施設の輸血手順",
+    "links": [],
+    "action": "原典・版の照合と監修",
+    "updatedAt": "2026-12-21"
+  },
+  "icon": "lab",
+  "table": {
+    "columns": [
+      {
+        "ja": "受血者＼製剤"
+      },
+      {
+        "ja": "O−"
+      },
+      {
+        "ja": "O＋"
+      },
+      {
+        "ja": "A−"
+      },
+      {
+        "ja": "A＋"
+      },
+      {
+        "ja": "B−"
+      },
+      {
+        "ja": "B＋"
+      },
+      {
+        "ja": "AB−"
+      },
+      {
+        "ja": "AB＋"
+      }
+    ],
+    "rows": [
+      [
+        "O−",
+        "○",
+        "×",
+        "×",
+        "×",
+        "×",
+        "×",
+        "×",
+        "×"
+      ],
+      [
+        "O＋",
+        "○",
+        "○",
+        "×",
+        "×",
+        "×",
+        "×",
+        "×",
+        "×"
+      ],
+      [
+        "A−",
+        "○",
+        "×",
+        "○",
+        "×",
+        "×",
+        "×",
+        "×",
+        "×"
+      ],
+      [
+        "A＋",
+        "○",
+        "○",
+        "○",
+        "○",
+        "×",
+        "×",
+        "×",
+        "×"
+      ],
+      [
+        "B−",
+        "○",
+        "×",
+        "×",
+        "×",
+        "○",
+        "×",
+        "×",
+        "×"
+      ],
+      [
+        "B＋",
+        "○",
+        "○",
+        "×",
+        "×",
+        "○",
+        "○",
+        "×",
+        "×"
+      ],
+      [
+        "AB−",
+        "○",
+        "×",
+        "○",
+        "×",
+        "○",
+        "×",
+        "○",
+        "×"
+      ],
+      [
+        "AB＋",
+        "○",
+        "○",
+        "○",
+        "○",
+        "○",
+        "○",
+        "○",
+        "○"
+      ]
+    ],
+    "note": {
+      "ja": "原則はABO・RhDとも同じ型（同型）を輸血します。○は異型でも輸血できる組み合わせで、緊急時など医師の判断と施設の手順によります。O−は全ての型に、AB＋は全ての型から受けられます。交差適合試験を必ず行ってください。"
+    }
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  },
+  "gallery": [],
+  "cautions": []
+}

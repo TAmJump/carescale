@@ -5,7 +5,7 @@
   "type": "TABLE",
   "status": "review",
   "title": {
-    "ja": "JTAS参照"
+    "ja": "JTAS（Japan Triage and Acuity Scale：緊急度判定支援システム）参照"
   },
   "summary": {
     "ja": "緊急度判定（JTAS）の5段階"

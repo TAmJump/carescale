@@ -1,3 +1,4 @@
+import { splitTitle } from "@carescale/schema";
 import { useNavigate, useParams } from "react-router";
 import { useTool } from "../lib/content";
 import { Loading } from "../components/ui";
@@ -14,7 +15,7 @@ export default function Quick() {
   return (
     <div className="quick-full" role="dialog" aria-label={`${tool.title.ja} 早見表`}>
       <div className="quick-bar">
-        <b>{tool.title.ja}</b>
+        <b>{splitTitle(tool.title.ja)[0]}</b>
         <button className="iconbtn" onClick={() => (history.length > 1 ? nav(-1) : nav(`/tool/${tool.id}`))} aria-label="閉じる">×</button>
       </div>
       <div className="quick-body"><QuickView tool={tool} /></div>

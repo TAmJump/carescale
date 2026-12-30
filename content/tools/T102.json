@@ -1,0 +1,156 @@
+{
+  "id": "T102",
+  "slug": "blood-type",
+  "category": "lab",
+  "type": "TABLE",
+  "status": "review",
+  "title": {
+    "ja": "血液型の分類（ABO式・Rh式）",
+    "en": "血液型の分類（ABO式・Rh式）"
+  },
+  "summary": {
+    "ja": "ABO式×RhD（8通り）と、まれな型・ABO以外の血液型の早見表"
+  },
+  "roles": [
+    "nurse",
+    "ems"
+  ],
+  "aliases": [
+    "血液型",
+    "ABO",
+    "Rh",
+    "亜型",
+    "ボンベイ",
+    "不規則抗体"
+  ],
+  "contentVersion": "1.0-review",
+  "fields": [],
+  "formula": {
+    "kind": "none",
+    "validated": false
+  },
+  "assets": [],
+  "referenceIds": [],
+  "sourceCandidates": "JCCLS／採血関連ガイドライン／PMDA／機器添付文書",
+  "rights": {
+    "status": "pending",
+    "approvalId": null
+  },
+  "clinicalReview": {
+    "status": "pending",
+    "reviewedAt": null,
+    "reviewerId": null
+  },
+  "permissions": {
+    "cameraLocal": false,
+    "aiReference": false,
+    "aiClinicalImage": false,
+    "measureLocal": false
+  },
+  "testCases": [],
+  "ledger": {
+    "status": "原典・権利未確認",
+    "holder": "JCCLS／日本赤十字社 輸血情報／施設の輸血手順",
+    "links": [],
+    "action": "原典・版の照合と監修",
+    "updatedAt": "2026-12-21"
+  },
+  "icon": "lab",
+  "table": {
+    "columns": [
+      {
+        "ja": "分類"
+      },
+      {
+        "ja": "内容"
+      },
+      {
+        "ja": "日本人の割合（目安）"
+      }
+    ],
+    "rows": [
+      [
+        "A型",
+        "赤血球にA抗原、血漿に抗B抗体",
+        "約40%"
+      ],
+      [
+        "O型",
+        "A・B抗原なし、血漿に抗A・抗B抗体",
+        "約30%"
+      ],
+      [
+        "B型",
+        "赤血球にB抗原、血漿に抗A抗体",
+        "約20%"
+      ],
+      [
+        "AB型",
+        "A・B抗原あり、抗A・抗B抗体なし",
+        "約10%"
+      ],
+      [
+        "RhD陽性（＋）",
+        "赤血球にD抗原がある",
+        "約99.5%"
+      ],
+      [
+        "RhD陰性（−）",
+        "D抗原がない。ABOと組み合わせて8通り（O−・O＋・A−・A＋・B−・B＋・AB−・AB＋）",
+        "約0.5%"
+      ],
+      [
+        "ABO亜型",
+        "A2・A3・Ax・Am、B3・Bx など。抗原が弱く、型の判定が難しいことがある",
+        "まれ"
+      ],
+      [
+        "cis-AB型",
+        "A・Bの遺伝子が同じ染色体にある。親子の血液型が通常の組み合わせにならないことがある",
+        "まれ"
+      ],
+      [
+        "ボンベイ型（Oh）",
+        "H抗原がない。O型を含む通常の血液は輸血できず、同じボンベイ型のみ",
+        "極めてまれ"
+      ],
+      [
+        "weak D・partial D",
+        "D抗原が弱い・一部が欠けている。輸血・妊娠時の扱いは検査結果と施設の手順による",
+        "まれ"
+      ],
+      [
+        "ABO・Rh以外の血液型",
+        "Kell・Duffy・Kidd・Diego・MNS など。輸血・妊娠で不規則抗体ができることがある",
+        "Di(a＋)は日本人に約10%"
+      ]
+    ],
+    "note": {
+      "ja": "輸血の前には、血液型検査・不規則抗体スクリーニング・交差適合試験を行います。表だけで輸血の可否を決めないでください。"
+    }
+  },
+  "observationPoints": [],
+  "quickView": {
+    "enabled": true,
+    "type": "table",
+    "panels": [],
+    "referenceIds": [],
+    "reviewedVersion": null,
+    "approvedAssetIds": []
+  },
+  "printCard": {
+    "enabled": true,
+    "printRightsApproved": false,
+    "redistributionApproved": false,
+    "paperSizes": [
+      "card",
+      "a6",
+      "a5"
+    ],
+    "colorRequired": false,
+    "templateVersion": "1",
+    "approvedAssetIds": []
+  },
+  "gallery": [],
+  "cautions": []
+}

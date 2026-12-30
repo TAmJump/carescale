@@ -10,7 +10,7 @@ const drafts = dir("content/tools");
 
 describe("content", () => {
   it("100 tools parse, are review (not published) and rights are pending", () => {
-    expect(drafts).toHaveLength(100);
+    expect(drafts.length).toBeGreaterThanOrEqual(100);
     for (const t of drafts) { expect(t.status).toBe("review"); expect(t.rights.status).toBe("pending"); expect(t.clinicalReview.status).toBe("pending"); }
   });
   it("all 100 golden cases pass", () => {

@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "OHスケール"
+    "ja": "OHスケール（大浦・堀田スケール）"
   },
   "summary": {
     "ja": "日本人高齢者の褥瘡発生リスクを4項目で評価する（OHスケール）"
@@ -174,6 +174,24 @@
     "validated": false
   },
   "assets": [
+    {
+      "id": "heel_protection",
+      "kind": "image",
+      "publicPath": "/img/v4/heel_protection.webp",
+      "alt": {
+        "ja": "踵保護具"
+      },
+      "caption": {
+        "ja": "踵保護具"
+      },
+      "isPhoto": false,
+      "copyright": "独自制作イラスト（sやるゼ！ 素材 v4.0）・医療監修前",
+      "approvalId": null,
+      "clinicalReviewed": false,
+      "group": "woundcare",
+      "frameEmbedded": true,
+      "sha256": "a750414a7905c4cc7b0486f9018a482880c04b46bd6bb9abd930bebca6499748"
+    },
     {
       "id": "heel_protection",
       "kind": "image",

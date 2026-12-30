@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "MEWS"
+    "ja": "MEWS（Modified Early Warning Score：修正早期警告スコア）"
   },
   "summary": {
     "ja": "簡易な早期警告スコア（MEWS）。5つの指標を点数化する"
@@ -201,7 +201,7 @@
     {
       "id": "avpu",
       "label": {
-        "ja": "意識（AVPU）"
+        "ja": "意識（AVPU：Alert・Voice・Pain・Unresponsive）"
       },
       "type": "enum",
       "required": true,

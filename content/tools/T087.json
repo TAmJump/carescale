@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "HDS-R"
+    "ja": "HDS-R（Hasegawa's Dementia Scale-Revised：改訂長谷川式簡易知能評価スケール）"
   },
   "summary": {
     "ja": "認知機能の簡易評価（改訂長谷川式簡易知能評価スケール：HDS-R）。30点満点"

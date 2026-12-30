@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "GCS"
+    "ja": "GCS（Glasgow Coma Scale：グラスゴー・コーマ・スケール）"
   },
   "summary": {
     "ja": "開眼・言語・運動の3つで意識を評価する（GCS）。3〜15点"

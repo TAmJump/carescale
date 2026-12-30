@@ -8,7 +8,7 @@
     "ja": "褥瘡ステージ分類"
   },
   "summary": {
-    "ja": "褥瘡（圧迫創傷）の段階を見比べる。NPIAPの分類に沿った観察の目安"
+    "ja": "褥瘡（圧迫創傷）の段階を見比べる。NPIAP（National Pressure Injury Advisory Panel：米国褥瘡諮問委員会）の分類に沿った観察の目安"
   },
   "roles": [
     "care",
@@ -60,7 +60,7 @@
         {
           "value": "DTI",
           "label": {
-            "ja": "深部損傷（DTI）疑い"
+            "ja": "深部損傷（DTI：Deep Tissue Injury）疑い"
           }
         }
       ]

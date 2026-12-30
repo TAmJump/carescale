@@ -5,7 +5,7 @@
   "type": "CHOICE",
   "status": "review",
   "title": {
-    "ja": "NRS疼痛"
+    "ja": "NRS（Numerical Rating Scale：数値評価スケール）疼痛"
   },
   "summary": {
     "ja": "痛みの強さを0〜10の数字で本人に答えてもらう（NRS）"
